@@ -63,3 +63,29 @@ def parse_event(obj):
     # Store only supplied keys. An explicit null clears an existing value.
     patch = {k: clean(k, data[k]) for k in FIELDS if k in data} if op != "delete" else {}
     return Event(event_id, customer, op, when, patch)
+
+
+def replay(events):
+    """Build one customer's versions from unique events in (UTC, event_id) order."""
+    versions = []
+    live = None
+    applied = 0
+    for event in events:
+        if event.op == "delete":
+            if live is None:
+                continue
+            row = None
+        else:
+            # Inserts start from all nulls. Updates inherit only from a live row.
+            base = live if event.op == "update" and live is not None else {}
+            row = {k: event.data.get(k, base.get(k)) for k in FIELDS}
+            if row == live:
+                continue
+
+        if live is not None:
+            versions[-1]["valid_to"] = event.changed_at
+        if row is not None:
+            versions.append(dict(row, valid_from=event.changed_at, valid_to=None))
+        live = row
+        applied += 1
+    return versions, applied

@@ -1,0 +1,1222 @@
+{"event_id": "evt_59b217c25a", "customer_id": "C02335", "op": "update", "changed_at": "2026-03-02T00:00:10Z", "data": {"plan": "FREE  ", "email": "quinn.okafor63@shop.example", "country": "FR"}}
+{"event_id": "evt_e90fb80ea6", "customer_id": "C02394", "op": "update", "changed_at": "2026-03-02T00:00:13Z", "data": {"name": "Hiro Lindqvist", "email": "hiro.lindqvist33@shop.example"}}
+{"event_id": "evt_916799c34d", "customer_id": "C00627", "op": "update", "changed_at": "2026-03-02T05:31:07+05:30", "data": {"country": "US"}}
+{"event_id": "evt_112c22aca5", "customer_id": "C01673", "op": "insert", "changed_at": "2026-03-02T00:04:02Z", "data": {"name": "Hiro Marlowe ", "email": "hiro.marlowe38@example.com", "country": " US", "plan": "pro"}}
+{"event_id": "evt_988fde1780", "customer_id": "C02140", "op": "update", "changed_at": "2026-03-02T00:05:55Z", "data": {"email": "uma.whitby63@shop.example"}}
+{"event_id": "evt_5fb45a0253", "customer_id": "C01222", "op": "update", "changed_at": "2026-03-02T01:08:18+01:00", "data": {"plan": "free", "name": "Elena Ferreira"}}
+{"event_id": "evt_78323ca45d", "customer_id": "C02204", "op": "update", "changed_at": 1772410156000, "data": {"email": "carla.ferreira13@example.com"}}
+{"event_id": "evt_f47bdd3af5", "customer_id": "C00032", "op": "update", "changed_at": "2026-03-02T00:09:51Z", "data": {"email": "carla.thorne77@mail.example"}}
+{"event_id": "evt_7da4105c3d", "customer_id": "C00620", "op": "insert", "changed_at": "2026-03-02T05:39:45+05:30", "data": {"name": "Sam Marlowe", "email": "sam.maRLOwe61@coRp.exampLe ", "country": "FR", "plan": "pro"}}
+{"event_id": "evt_984742a859", "customer_id": "C01715", "op": "update", "changed_at": "2026-03-02T00:13:00Z", "data": {"name": "Uma Petrov"}}
+{"event_id": "evt_36d3d30d6b", "customer_id": "C00336", "op": "update", "changed_at": "2026-03-02T00:13:18Z", "data": {"name": "Victor Dunmore ", "country": "GB"}}
+{"event_id": "evt_c18c10f784", "customer_id": "C00700", "op": "update", "changed_at": "2026-03-02T00:13:18Z", "data": {"name": "Ben Marlowe"}}
+{"event_id": "evt_9106f263fc", "customer_id": "C01865", "op": "update", "changed_at": "2026-03-02T05:48:20+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_54e1e405fe", "customer_id": "C01662", "op": "update", "changed_at": "2026-03-02T00:22:14Z", "data": {"name": "Yusuf Okafor"}}
+{"event_id": "evt_eece57a62f", "customer_id": "C01095", "op": "update", "changed_at": "2026-03-02T00:22:33Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_8c5d2a3bab", "customer_id": "C02157", "op": "insert", "changed_at": "2026-03-02T00:23:22Z", "data": {"name": "Rosa Hale ", "email": "  RosA.hAle59@Shop.eXampLe", "country": " AE", "plan": "free"}}
+{"event_id": "evt_7c6738d5ee", "customer_id": "C00766", "op": "", "changed_at": "2026-03-02T12:20:26Z", "data": {"plan": "free"}}
+{"event_id": "evt_df8e43c973", "customer_id": "C01332", "op": "delete", "changed_at": "2026-03-02T00:23:43Z"}
+{"event_id": "evt_9054ca1668", "customer_id": "C01436", "op": "update", "changed_at": "2026-03-02T00:26:04Z", "data": {"name": "Ben Okafor", "country": "AU"}}
+{"event_id": "evt_d27cfd75b3", "customer_id": "C02216", "op": "update", "changed_at": "2026-03-02T06:00:08+05:30", "data": {"country": "sg"}}
+{"event_id": "evt_fa349fd111", "customer_id": "C01004", "op": "update", "changed_at": "2026-03-02T06:00:32+05:30", "data": {"email": "  AshA.rahIm80@MAiL.eXample"}}
+{"event_id": "evt_b16095f343", "customer_id": "C01707", "op": "update", "changed_at": "2026-03-02T06:00:39+05:30", "data": {"email": "grace.kowal26@mail.example"}}
+{"event_id": "evt_09980cf82c", "customer_id": "C01191", "op": "update", "changed_at": "2026-03-02T05:05:18+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_ff41588683", "customer_id": "C00331", "op": "update", "changed_at": "2026-03-02T05:06:43+05:30", "data": {"country": "FR"}}
+{"event_id": "evt_636ae6e530", "customer_id": "C01616", "op": "update", "changed_at": "2026-03-02T00:40:59+00:00", "data": {"email": "noor.ferreira11@corp.example"}}
+{"event_id": "evt_545e687ab2", "customer_id": "C02026", "op": "update", "changed_at": "2026-03-02T00:42:57Z", "data": {"country": "AU"}}
+
+{"event_id": "evt_ce828aeca7", "customer_id": "C01402", "op": "insert", "changed_at": "2026-03-01T06:28:43Z", "data": {"name": "Noor Hale", "email": "noor.hale25@corp.example", "country": "SG", "plan": "FREE  "}}
+{"event_id": "evt_f461c2f1bd", "customer_id": "C01608", "op": "update", "changed_at": "2026-03-02T00:42:57Z", "data": {"name": "Mira Hale"}}
+{"event_id": "evt_32698dd725", "customer_id": "C01610", "op": "update", "changed_at": "2026-03-02T05:13:27+05:30", "data": {"country": "IN"}}
+{"event_id": "evt_57676701d4", "customer_id": "C00899", "op": "update", "changed_at": "2026-03-02T00:45:28Z", "data": {"plan": "enterprise", "name": "Rosa   Castell"}}
+{"event_id": "evt_4a3dba320a", "customer_id": "C01852", "op": "update", "changed_at": "2026-03-01T20:46:52-04:00", "data": {"email": "wen.marlowe8@shop.example"}}
+{"event_id": "evt_8572b7c901", "customer_id": "C02259", "op": "update", "changed_at": "2026-03-02T05:16:57+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_dc74e6c180", "customer_id": "C01533", "op": "update", "changed_at": "2026-03-02T01:51:01+01:00", "data": {"plan": "enterprise", "country": "AE"}}
+{"event_id": "evt_76d5ff380b", "customer_id": "C00155", "op": "update", "changed_at": "2026-03-02T05:22:09+05:30", "data": {"country": "FR"}}
+{"event_id": "evt_d4115e2d91", "customer_id": "C01264", "op": "update", "changed_at": "2026-03-02T00:55:50Z", "data": {"name": "Dev Quade"}}
+{"event_id": "evt_686dc398d2", "customer_id": "C01855", "op": "update", "changed_at": "2026-03-02T06:22:31+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_de7ad845a6", "customer_id": "C00229", "op": "insert", "changed_at": "2026-03-02T00:55:50Z", "data": {"name": "Ines Vance", "email": "ines.vance49@corp.example", "country": "Us", "plan": "BASIC  "}}
+{"event_id": "evt_2bea088bfc", "customer_id": "C02216", "op": "update", "changed_at": "2026-03-02T05:27:20+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_007cdffb81", "customer_id": "C00551", "op": "update", "changed_at": "2026-03-02T06:27:43+05:30", "data": {"email": "priya.vance4@corp.example"}}
+{"event_id": "evt_a67c2c725c", "customer_id": "C02059", "op": "update", "changed_at": "2026-03-02T06:27:47+05:30", "data": {"email": "liam.laurent26@mail.example", "name": "Kavya Castell"}}
+{"event_id": "evt_7a8fcc4d74", "customer_id": "C01910", "op": "update", "changed_at": "2026-03-02T06:28:15+05:30", "data": {"email": "tara.dunmore57@corp.example"}}
+{"event_id": "evt_3ec969fe1b", "customer_id": " C00513", "op": "update", "changed_at": "2026-03-02T06:29:28+05:30", "data": {"country": "SG"}}
+{"event_id": "evt_25c2a02dd1", "customer_id": "C01398", "op": "update", "changed_at": "2026-03-02T05:29:00+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_c4ab99c5d8", "customer_id": "C00147", "op": "insert", "changed_at": "2026-03-02T06:30:23+05:30", "data": {"name": "Dev Vance ", "email": "dev.vance43@corp.example", "country": "DE", "plan": " free "}}
+{"event_id": "evt_7e54d21151", "customer_id": "C01986", "op": "update", "changed_at": "2026-03-02T01:00:56Z", "data": {"country": "US"}}
+{"event_id": "evt_dffea26206", "customer_id": "C01357", "op": "update", "changed_at": "2026-03-02T01:09:44Z", "data": {"country": "GB", "name": "Asha   Castell"}}
+{"event_id": "evt_45f4946f76", "customer_id": "C00054", "op": "update", "changed_at": "2026-03-01T18:09:58-07:00", "data": {"name": "Omar Banerjee"}}
+{"event_id": "evt_071e49161b", "customer_id": "C01312", "op": "update", "changed_at": "2026-03-02T01:10:51Z", "data": {"email": null}}
+{"event_id": "evt_6c96baf73f", "customer_id": "C02339", "op": "update", "changed_at": "2026-03-02T01:11:02Z", "data": {"plan": "basic", "name": "Ben   Novak"}}
+{"event_id": "evt_80251eb223", "customer_id": "C01907", "op": "update", "changed_at": "2026-03-02T01:12:04Z", "data": {"name": "Ines Mbeki", "country": "SG"}}
+{"event_id": "evt_80a6d4749b", "customer_id": "C00235", "op": "insert", "changed_at": "2026-03-02T01:13:30Z", "data": {"name": "Dev   Rahim", "email": "dev.rahim37@mail.example", "country": "US", "plan": "Free"}}
+{"event_id": "evt_dfc5344de8", "customer_id": "C02048", "op": "update", "changed_at": "2026-03-02T01:14:06Z", "data": {"name": "  Hiro Petrov"}}
+{"event_id": "evt_0c8d3fe06b", "customer_id": "C02065", "op": "update", "changed_at": "2026-03-02T06:59:07+05:45", "data": {"plan": " enterprise "}}
+{"event_id": "evt_08d808ca9d", "customer_id": "C01656", "op": "update", "changed_at": 1772414089000, "data": {"country": "GB"}}
+{"event_id": "evt_56e8088e92", "customer_id": "C01449", "op": "update", "changed_at": "2026-03-02T01:15:35Z", "data": {"country": "DE"}}
+{"event_id": "evt_0e3a5590bc", "customer_id": "C00687", "op": "update", "changed_at": 1772414161000, "data": {"name": "Hiro Petrov", "country": "SG"}}
+{"event_id": "evt_46623a4338", "customer_id": "C01526", "op": "update", "changed_at": "2026-03-01T21:16:26-04:00", "data": {"country": "DE"}}
+{"event_id": "evt_56d7bdf024", "customer_id": "C00890", "op": "update", "changed_at": "2026-03-02T06:48:18+05:30", "data": {"country": "AU"}}
+{"event_id": "evt_d8a2dca4e1", "customer_id": "C00900", "op": "insert", "changed_at": "2026-03-02T01:20:38Z", "data": {"name": "Noor Banerjee", "email": "noor.banerjee61@corp.example", "country": "GB", "plan": "pro"}}
+{"event_id": "evt_1758539da7", "customer_id": "C02286", "op": "update", "changed_at": "2026-03-02T06:51:23+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_f704c29bb2", "customer_id": "C01586", "op": "update", "changed_at": "2026-03-01T18:22:20-07:00", "data": {"name": "Uma Mbeki"}}
+{"event_id": "evt_56dc60d158", "customer_id": "C02064", "op": "update", "changed_at": "2026-03-02T06:55:07+05:30", "data": {"email": "wen.petrov49@shop.example"}}
+{"event_id": "evt_4f7f01e284", "customer_id": "C00750", "op": "update", "changed_at": "2026-03-02T01:25:33Z", "data": {"email": "rosa.whitby53@mail.example"}}
+{"event_id": "evt_bf322ab82a", "customer_id": "C01340", "op": "update", "changed_at": "2026-03-02T01:25:49Z", "data": {"country": "SG", "email": "dev.dunmore5@corp.example"}}
+{"event_id": "evt_75e624c300", "customer_id": "C01418", "op": "update", "changed_at": "2026-03-02T01:30:23Z", "data": {"email": "farid.kowal50@corp.example"}}
+{"event_id": "evt_43e930f7fb", "customer_id": "C00876", "op": "update", "changed_at": "2026-03-02T01:31:05Z", "data": {"name": "Jonas Rahim"}}
+{"event_id": "evt_a77cb88860", "customer_id": "C00625", "op": "update", "changed_at": "2026-03-02T01:33:32Z", "data": {"plan": "pro"}}
+{"event_id": "evt_6a1db60567", "customer_id": "C01568", "op": "update", "changed_at": "2026-03-02T01:35:57Z", "data": {"plan": "FREE  "}}
+{"event_id": "evt_e6b47294d5", "customer_id": "C01491", "op": "update", "changed_at": "2026-03-02T01:42:26Z", "data": {"email": null}}
+{"event_id": "evt_d033c6d139", "customer_id": "C00657", "op": "update", "changed_at": "2026-03-02T01:36:03Z", "data": {"country": "ae", "name": "Ben Novak"}}
+{"event_id": "evt_640a1d77f2", "customer_id": "C01179", "op": "update", "changed_at": "2026-03-02T07:13:54+05:30", "data": {"email": "sam.rahim77@shop.example"}}
+{"event_id": "evt_fcc0558777", "customer_id": "C01555", "op": "update", "changed_at": "2026-03-02T01:43:56Z", "data": {"plan": "Basic"}}
+{"event_id": "evt_c73bd762bb", "customer_id": "C00750", "op": "update", "changed_at": 1772415865000, "data": {"email": "rosa.whitby75@mail.example", "plan": "free"}}
+{"event_id": "evt_4a31c58c92", "customer_id": "C02199", "op": "update", "changed_at": "2026-03-02T01:45:48Z", "data": {"country": "US"}}
+{"event_id": "evt_9282a8a390", "customer_id": "C00206", "op": "update", "changed_at": "2026-03-02T01:46:13Z", "data": {"country": " GB"}}
+{"event_id": "evt_fbd2235b71", "customer_id": "C01768", "op": "delete", "changed_at": "2026-03-02T01:46:32Z", "data": {"plan": "pro"}}
+{"event_id": "evt_5e3428a0c5", "customer_id": "C01657", "op": "update", "changed_at": "2026-03-02T01:46:38Z", "data": {"name": "Elena Mbeki "}}
+{"event_id": "evt_b6154159ee", "customer_id": "C01580", "op": "update", "changed_at": "2026-03-02T01:46:48Z", "data": {"country": "IN", "name": "  Omar Petrov"}}
+{"event_id": "evt_b8187c47a3", "customer_id": "C00645", "op": "update", "changed_at": "2026-03-02T01:46:52Z", "data": {"country": "GB"}}
+{"event_id": "evt_95693c5d99", "customer_id": "C00412", "op": "update", "changed_at": "2026-03-02T10:47:32+09:00", "data": {"email": "mira.castell15@corp.example", "name": "Uma Laurent", "country": "GB"}}
+{"event_id": "evt_9a9e802ecc", "customer_id": "C02256", "op": " Update", "changed_at": "2026-03-02T01:49:18Z", "data": {"email": "farid.rahim23@shop.example"}}
+{"event_id": "evt_0fbb26a0c7", "customer_id": "C00259", "op": "update", "changed_at": "2026-03-02T07:22:06+05:30", "data": {"name": "Tara Banerjee"}}
+{"event_id": "evt_4a632d1ddd", "customer_id": "C01773", "op": "update", "changed_at": "2026-03-02T01:51:36Z", "data": {"email": "kavya.iyer92@corp.example"}}
+{"event_id": "evt_5e303d7228", "customer_id": "C01467", "op": "update", "changed_at": "2026-03-02T01:53:30Z", "data": {"email": "carla.thorne18@mail.example", "country": "SG"}}
+{"event_id": "evt_4f9a787ecb", "customer_id": "C00551", "op": "update", "changed_at": "2026-03-02T01:58:11Z", "data": {"plan": "pro"}}
+{"event_id": "evt_b74a9be789", "customer_id": "C01484", "op": "update", "changed_at": "2026-03-02T01:58:21Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_eb2467763d", "customer_id": "C00558", "op": "update", "changed_at": "2026-03-02T07:28:37+05:30", "data": {"country": "SG"}}
+{"event_id": "evt_c847c07491", "customer_id": "C00111", "op": "update", "changed_at": "2026-03-02T07:28:55+05:30", "data": {"name": "Kavya Rahim", "plan": "free"}}
+{"event_id": "evt_900e6c5ba2", "customer_id": "C02170", "op": "update", "changed_at": "2026-03-02T01:59:34Z", "data": {"name": "  Hiro Hale"}}
+{"event_id": "evt_e46623f89c", "customer_id": "C02124", "op": "update", "changed_at": "2026-03-01T22:00:38-04:00", "data": {"email": "farid.vance29@shop.example", "plan": "Free"}}
+{"event_id": "evt_989fd16240", "customer_id": "C01433", "op": "update", "changed_at": "2026-03-02T02:00:57Z", "data": {"plan": "pro"}}
+{"event_id": "evt_c8318d86bc", "customer_id": "C01062", "op": "update", "changed_at": "2026-03-02T02:02:43Z", "data": {"plan": "pro"}}
+{"event_id": "evt_00bf299220", "customer_id": "C01908", "op": "update", "changed_at": 1772417044000, "data": {"email": "dev.castell51@mail.example"}}
+{"event_id": "evt_0fd8666893", "customer_id": "C02268", "op": " Update", "changed_at": "2026-03-02T02:05:53Z", "data": {"country": "FR"}}
+{"event_id": "evt_24efc72a38", "customer_id": "C01630", "op": "update", "changed_at": "2026-03-02T07:34:32+05:30", "data": {"email": "carla.quade91@shop.example"}}
+{"event_id": "evt_29a5ea35e2", "customer_id": "C01784", "op": "update", "changed_at": "2026-03-02T07:39:51+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_33a9f25c13", "customer_id": "C01762", "op": "update", "changed_at": "2026-03-02T07:39:58+05:30", "data": {"name": "Grace Hale", "plan": "enterprise"}}
+{"event_id": "evt_18a6d029a5", "customer_id": "C01608", "op": "update", "changed_at": "2026-03-02T07:36:48+05:30", "data": {"email": "mira.hale61@corp.example"}}
+{"event_id": "evt_abc82d8b7e", "customer_id": "C01751", "op": "update", "changed_at": "2026-03-01T17:46:34Z", "data": {"name": "Ben Dunmore", "plan": "free"}}
+{"event_id": "evt_0ee2eb0b6b", "customer_id": "C00468", "op": "UPDATE", "changed_at": "2026-03-02T02:11:27Z", "data": {"country": "AE"}}
+{"event_id": "evt_e1a6efd16d", "customer_id": "C00055", "op": "update", "changed_at": "2026-03-02T02:10:29Z", "data": {"plan": "enterprise", "name": "Noor Novak"}}
+{"event_id": "evt_7556aeca68", "customer_id": "C02157", "op": "update", "changed_at": "2026-03-02T02:12:19Z", "data": {"email": "  rosa.hAlE50@mAiL.eXaMpLe"}}
+{"event_id": "evt_b4e35309f4", "customer_id": "C01744", "op": "insert", "changed_at": 1772375176000, "data": {"name": "Priya Banerjee", "email": "priya.banerjee49@corp.example", "country": " IN", "plan": "enterprise"}}
+{"event_id": "evt_d496c4f403", "customer_id": "C01259", "op": "update", "changed_at": "2026-03-02T02:12:36Z", "data": {"email": "carla.castell86@shop.example", "name": "Jonas Banerjee", "country": "Au"}}
+{"event_id": "evt_c6dfe4ab94", "customer_id": "C00601", "op": "update", "changed_at": "2026-03-02T07:44:12+05:30", "data": {"country": "in ", "name": "  Jonas Vance"}}
+{"event_id": "evt_f0c89fe60d", "customer_id": "C01526", "op": "update", "changed_at": "2026-03-02T07:47:00+05:30", "data": {"plan": "basic", "country": " SG"}}
+{"event_id": "evt_17e8a51ba8", "customer_id": "C00532", "op": "update", "changed_at": 1772417582000, "data": {"name": "  Sam Lindqvist"}}
+{"event_id": "evt_b65be99dc2", "customer_id": "C00376", "op": "insert", "changed_at": "2026-03-02T02:18:18Z", "data": {"name": "Sam Novak", "email": "sam.novak17@shop.example", "country": "SG", "plan": "pro"}}
+{"event_id": "evt_cc4bd6d2f6", "customer_id": "C01279", "op": "update", "changed_at": "2026-03-02T02:18:29Z", "data": {"email": "elena.novak9@shop.example"}}
+{"event_id": "evt_ca3b1f2a72", "customer_id": "C02129", "op": "update", "changed_at": "2026-03-02T07:49:09+05:30", "data": {"country": "de"}}
+{"event_id": "evt_42fa852e57", "customer_id": "C01865", "op": "update", "changed_at": "2026-03-01T22:19:46-04:00", "data": {"country": "US", "name": "Ines Laurent"}}
+{"event_id": "evt_37cb338cf7", "customer_id": "C00737", "op": "insert", "changed_at": "2026-03-02T02:20:15Z", "data": {"name": "Jonas Sato", "email": "jonas.sato63@mail.example", "country": "AE", "plan": "enterprise"}}
+{"event_id": "evt_4270e1972f", "customer_id": "C00401", "op": "update", "changed_at": "2026-03-02T07:52:34+05:30", "data": {"plan": "pro", "country": "US", "email": "hiro.SAtO35@Mail.eXampLe "}}
+{"event_id": "evt_dcf6f02bef", "customer_id": "C01480", "op": "update", "changed_at": "2026-03-02T02:24:11Z", "data": {"email": "noor.hale13@corp.example"}}
+{"event_id": "evt_f95df648d1", "customer_id": "C01302", "op": "update", "changed_at": "2026-03-01T22:27:51-04:00", "data": {"plan": "basic"}}
+{"event_id": "evt_5265089a67", "customer_id": "C00354", "op": "update", "changed_at": "2026-03-02T08:17:02+05:45", "data": {"country": "IN"}}
+{"event_id": "evt_518fe0cd45", "customer_id": "C00402", "op": "update", "changed_at": "2026-03-02T08:02:29+05:30", "data": {"email": "wen.ferreira97@mail.example"}}
+{"event_id": "evt_801bb37f24", "customer_id": "C02059", "op": "update", "changed_at": 1772418841000, "data": {"plan": "pro"}}
+{"event_id": "evt_bd563579a8", "customer_id": "C02217", "op": "update", "changed_at": "2026-03-02T02:34:55Z", "data": {"country": "SG"}}
+{"event_id": "evt_7ddecdb75b", "customer_id": "C02179", "op": "update", "changed_at": "2026-03-01T16:50:14Z", "data": {"name": "Kavya Thorne"}}
+{"event_id": "evt_999d60d1df", "customer_id": "C01230", "op": "update", "changed_at": "2026-03-02T08:06:26+05:30", "data": {"plan": "PRO  "}}
+{"event_id": "evt_43ba01d8c5", "customer_id": "C00273", "op": "update", "changed_at": "2026-03-02T02:36:45Z", "data": {"plan": "basic", "email": " Hiro.saTo86@SHoP.exaMple  "}}
+{"event_id": "evt_f17aeaf5e1", "customer_id": "C01887", "op": "update", "changed_at": "2026-03-02T02:37:04Z", "data": {"name": "Jonas Vance", "email": "jonas.vance60@corp.example"}}
+{"event_id": "evt_a141fd4c1f", "customer_id": "C01267", "op": "update", "changed_at": "2026-03-02T08:10:59+05:30", "data": {"plan": " enterprise "}}
+{"event_id": "evt_ad2562aa3d", "customer_id": "C01442", "op": "update", "changed_at": 1772419336000, "data": {"plan": "free", "country": "SG"}}
+{"event_id": "evt_5d6805429f", "customer_id": "C00517", "op": "update", "changed_at": "2026-03-02T02:42:38Z", "data": {"name": "Jonas Castell", "country": " AE"}}
+{"event_id": "evt_9684af9344", "customer_id": "C02296", "op": "update", "changed_at": "2026-03-02T08:12:37+05:30", "data": {"country": "US"}}
+{"event_id": "evt_7323d0883c", "customer_id": "C01493", "op": "insert", "changed_at": "2026-03-02T02:42:58Z", "data": {"name": "Priya Novak", "email": "priya.novak2@corp.example", "country": "FR", "plan": "free"}}
+{"event_id": "evt_21ca76c1af", "customer_id": "C01337", "op": "update", "changed_at": "2026-03-02T02:43:25Z", "data": {"name": "Quinn Rahim"}}
+{"event_id": "evt_264828ec40", "customer_id": "C00365", "op": "update", "changed_at": "2026-03-01T22:51:23-04:00", "data": {"plan": "free"}}
+{"event_id": "evt_d2d0b676b9", "customer_id": "C00104", "op": "update", "changed_at": "2026-03-02T02:52:11Z", "data": {"country": "GB"}}
+{"event_id": "evt_870510084e", "customer_id": "C02284", "op": "delete", "changed_at": "2026-03-02T08:18:02+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_5e01f3ebb5", "customer_id": "C01134", "op": "update", "changed_at": "2026-03-02T02:53:01Z", "data": {"email": "ben.banerjee88@shop.example"}}
+{"event_id": "evt_09c6a4522c", "customer_id": "C01398", "op": "update", "changed_at": "2026-03-02T02:56:56Z", "data": {"country": "US"}}
+{"event_id": "evt_b883c39007", "customer_id": "C01022", "op": "update", "changed_at": "2026-03-02T08:27:45+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_3dd465dff0", "customer_id": "C01370", "op": "update", "changed_at": "2026-03-02T02:58:26Z", "data": {"name": "Sam Kowal"}}
+{"event_id": "evt_a6e77de1ca", "customer_id": "C01773", "op": "update", "changed_at": "2026-03-02T02:58:43Z", "data": {"name": "Rosa Lindqvist"}}
+{"event_id": "evt_3c910a2c37", "customer_id": "C01180", "op": "update", "changed_at": "2026-03-02T02:58:54Z", "data": {"name": "Hiro Thorne", "email": "hiro.thorne15@corp.example"}}
+{"event_id": "evt_208b09afa7", "customer_id": "C02319", "op": "update", "changed_at": "2026-03-02T02:59:05Z", "data": {"plan": "free"}}
+{"event_id": "evt_464d7f4acf", "customer_id": "C01052", "op": "update", "changed_at": 1772420347000, "data": {"plan": "pro"}}
+{"event_id": "evt_08a83f2864", "customer_id": "C01116", "op": "update", "changed_at": "2026-03-02T08:45:09+05:45", "data": {"email": "wen.vance31@mail.example", "country": "IN"}}
+{"event_id": "evt_3baf15e1f9", "customer_id": "c00652", "op": "update", "changed_at": "2026-03-02T03:59:18+01:00", "data": {"name": "Priya Dunmore"}}
+{"event_id": "evt_241ee37b35", "customer_id": "C00625", "op": "update", "changed_at": "2026-03-01T18:08:52Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_29338435d3", "customer_id": "C02128", "op": "insert", "changed_at": "2026-03-02T03:01:55Z", "data": {"name": "Rosa Quade", "email": "rOSA.quaDe53@shOp.exaMple ", "country": "AU", "plan": "pro"}}
+{"event_id": "evt_fc91688d4a", "customer_id": "C00562", "op": "update", "changed_at": "2026-03-02T08:32:10+05:30", "data": {"name": "Asha Banerjee"}}
+{"event_id": "evt_a6b1688d74", "customer_id": "C00868", "op": "update", "changed_at": "2026-03-02T03:03:06Z", "data": {"country": "GB"}}
+{"event_id": "evt_a0eb890245", "customer_id": " C01506", "op": "update", "changed_at": "2026-03-02T03:03:21Z", "data": {"plan": "pro"}}
+{"event_id": "evt_2ba4ac1a4a", "customer_id": "C01630", "op": "update", "changed_at": "2026-03-02T08:34:28+05:30", "data": {"country": "DE"}}
+{"event_id": "evt_568f6a45db", "customer_id": "C00933", "op": "insert", "changed_at": "2026-03-02T03:05:18Z", "data": {"name": "Ben Iyer", "email": "ben.iyer16@mail.example", "country": "US", "plan": "enterprise"}}
+{"event_id": "evt_f2fe8d01c0", "customer_id": "C01282", "op": "update", "changed_at": "2026-03-02T03:07:26Z", "data": {"plan": null}}
+{"event_id": "evt_507b6b8f06", "customer_id": "C00798", "op": "insert", "changed_at": "2026-03-02T03:10:02Z", "data": {"name": "Hiro Rahim", "email": "hiro.rahim52@corp.example", "country": "SG", "plan": "enterprise"}}
+{"event_id": "evt_2c968bfa2d", "customer_id": "C01771", "op": "update", "changed_at": 1772421201000, "data": {"name": "Hiro Quade"}}
+{"event_id": "evt_7b8db5b66d", "customer_id": "C02201", "op": "update", "changed_at": "2026-03-02T03:10:32Z", "data": {"email": "rosa.okafor38@mail.example", "plan": "pro"}}
+{"event_id": "evt_44e4768611", "customer_id": "C01990", "op": "update", "changed_at": "2026-03-02T04:13:21+01:00", "data": {"email": " kAvya.laUREnt75@example.coM  "}}
+{"event_id": "evt_39883ac49a", "customer_id": "C02139", "op": "update", "changed_at": "2026-03-02T03:14:16Z", "data": {"name": "Rosa Vance", "email": "RosA.vance34@MaIl.example"}}
+{"event_id": "evt_590b8969c6", "customer_id": "C00073", "op": "update", "changed_at": "2026-03-02T03:15:49Z", "data": {"plan": null}}
+{"event_id": "evt_8e77d7679f", "customer_id": "C00255", "op": " Update", "changed_at": "2026-03-02T12:14:43+09:00", "data": {"plan": " enterprise "}}
+{"event_id": "evt_1ddfcf228d", "customer_id": "C00476", "op": "update", "changed_at": "2026-03-02T08:46:39+05:30", "data": {"country": "US", "plan": "pro"}}
+{"event_id": "evt_78c6702d46", "customer_id": "C01356", "op": "update", "changed_at": "2026-03-02T03:17:30Z", "data": {"plan": "basic", "name": "Noor Iyer "}}
+{"event_id": "evt_bde216649c", "customer_id": "C00004", "op": "update", "changed_at": "2026-03-02T03:17:38Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_9dc190d045", "customer_id": "C01824", "op": "update", "changed_at": "2026-03-02T12:18:45+09:00", "data": {"name": "Priya Lindqvist"}}
+{"event_id": "evt_f300f561df", "customer_id": "C02085 ", "op": "update", "changed_at": "2026-03-02T03:18:56Z", "data": {"email": "omar.novak35@mail.example", "country": " AE"}}
+{"event_id": "evt_f31069f803", "customer_id": "C00275", "op": "update", "changed_at": "2026-03-02T03:22:28Z", "data": {"name": "  Uma Lindqvist"}}
+{"event_id": "evt_4d99f7065e", "customer_id": "C00092", "op": "update", "changed_at": "2026-03-02T08:54:21+05:30", "data": {"email": "tara.vance27@example.com", "country": "IN"}}
+{"event_id": "evt_b7dd62a515", "customer_id": "C00372", "op": "update", "changed_at": "2026-03-02T03:21:46Z", "data": {"email": "farid.marlowe14@shop.example"}}
+{"event_id": "evt_1bf26a194f", "customer_id": "C02035", "op": "update", "changed_at": "2026-03-02T08:55:10+05:30", "data": {"country": "US", "plan": "enterprise"}}
+{"event_id": "evt_1b68527f8f", "customer_id": "C00813", "op": "update", "changed_at": "2026-03-02T03:25:44Z", "data": {"name": "Victor Whitby "}}
+{"event_id": "evt_95159f0dc3", "customer_id": "C02193", "op": "update", "changed_at": "2026-03-02T03:27:19Z", "data": {"country": "FR"}}
+{"event_id": "evt_774d15fc13", "customer_id": "C01791", "op": "update", "changed_at": "2026-03-02T03:28:08Z", "data": {"country": "US"}}
+{"event_id": "evt_b706e34d8d", "customer_id": "C02129", "op": "update", "changed_at": "2026-03-02T03:28:30Z", "data": {"country": "us", "email": "mIRa.QUade77@CORp.example"}}
+{"event_id": "evt_d17da97703", "customer_id": "C01143", "op": "update", "changed_at": 1772422290000, "data": {"plan": "basic", "name": "Noor Marlowe"}}
+{"event_id": "evt_58855b35a8", "customer_id": "C00441", "op": "update", "changed_at": "2026-03-02T03:30:37+00:00", "data": {"name": "  Liam Petrov"}}
+{"event_id": "evt_5a5aa8e8e9", "customer_id": "C01045", "op": "insert", "changed_at": "2026-03-02T03:35:00Z", "data": {"name": "Liam Sato", "email": "liam.sato38@example.com", "country": "AU", "plan": "pro"}}
+{"event_id": "evt_ccd2fc8ad1", "customer_id": "C01491", "op": "update", "changed_at": "2026-03-02T03:35:46Z", "data": {"country": "US"}}
+{"event_id": "evt_a80cbb2f06", "customer_id": "C00791", "op": "update", "changed_at": "2026-03-02T03:35:51Z", "data": {"country": "SG", "name": "Farid Thorne"}}
+{"event_id": "evt_553c722d47", "customer_id": "C02312", "op": "update", "changed_at": 1772422554000, "data": {"plan": "enterprise"}}
+{"event_id": "evt_8df5162472", "customer_id": "C01652", "op": "update", "changed_at": "2026-03-01T23:38:55-04:00", "data": {"country": "US", "name": "Tara Castell"}}
+{"event_id": "evt_c1280a982a", "customer_id": "C01577", "op": "insert", "changed_at": "2026-03-02T03:40:36Z", "data": {"name": "Omar Mbeki", "email": "omar.mbeki8@shop.example", "country": "Au", "plan": "Pro"}}
+{"event_id": "evt_6d6b36425f", "customer_id": "C01035", "op": "update", "changed_at": "2026-03-02T09:15:50+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_dd006286c1", "customer_id": "C01035", "op": "update", "changed_at": "2026-03-02T03:45:50Z", "data": {"plan": "pro"}}
+{"event_id": "evt_b059ae77d6", "customer_id": "C02107", "op": "update", "changed_at": "2026-03-02T03:46:22Z", "data": {"plan": "pro"}}
+{"event_id": "evt_93fea98534", "customer_id": "C02206", "op": "update", "changed_at": "2026-03-02T03:47:59Z", "data": {"email": "hiro.novak26@mail.example"}}
+{"event_id": "evt_dec256dd16", "customer_id": "C01314", "op": "update", "changed_at": "2026-03-02T16:54:38+05:30", "data": {"name": "Ben Banerjee"}}
+{"event_id": "evt_faad108402", "customer_id": "C02320", "op": "update", "changed_at": "2026-03-02T03:48:35Z", "data": {"email": "tara.novak82@example.com"}}
+{"event_id": "evt_40e2f6ec77", "customer_id": "C01365", "op": "update", "changed_at": "2026-03-02T09:35:59+05:45", "data": {"email": "ines.whitby95@shop.example"}}
+{"event_id": "evt_491c52f8df", "customer_id": "C00672", "op": "insert", "changed_at": "2026-03-02T01:15:00+05:30", "data": {"name": "Yusuf Mbeki", "email": "yusuf.mbeki14@mail.example", "country": "GB", "plan": "free"}}
+{"event_id": "evt_42f72c3753", "customer_id": "C00558", "op": "update", "changed_at": "2026-03-02T03:52:32Z", "data": {"name": "  Yusuf Dunmore", "country": "fr ", "email": "yusuf.dunmore1@mail.example"}}
+{"event_id": "evt_b094f05118", "customer_id": "C00914", "op": "update", "changed_at": "2026-03-02T03:55:09Z", "data": {"name": "Priya   Castell"}}
+{"event_id": "evt_b76b362420", "customer_id": "C00751", "op": "update", "changed_at": "2026-03-02T03:55:40Z", "data": {"email": "quinn.vance21@corp.example"}}
+{"event_id": "evt_fe5e427198", "customer_id": "C01921", "op": "update", "changed_at": "2026-03-02T09:26:27+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_ec05179ed1", "customer_id": "C02319", "op": "update", "changed_at": "2026-03-02T09:27:13+05:30", "data": {"email": "yusuf.sato36@mail.example", "country": "AU"}}
+{"event_id": "evt_59fee2e335", "customer_id": "C01158", "op": "update", "changed_at": "2026-03-02T09:28:06+05:30", "data": {"country": "IN"}}
+{"event_id": "evt_c462ac852b", "customer_id": "C00162", "op": "update", "changed_at": "2026-03-02T03:58:46Z", "data": {"country": "DE", "name": "Grace Laurent"}}
+{"event_id": "evt_cb73afccc5", "customer_id": "C02363", "op": "insert", "changed_at": "2026-03-02T03:59:48Z", "data": {"name": "Grace Castell", "email": "grace.castell9@mail.example", "country": "SG", "plan": "pro"}}
+{"event_id": "evt_f617b9871b", "customer_id": "C00740", "op": "update", "changed_at": 1772424121000, "data": {"email": null}}
+{"event_id": "evt_3fd7d4963c", "customer_id": "C02297", "op": "update", "changed_at": "2026-03-02T09:31:24+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_96afdc75bf", "customer_id": "C00010", "op": "update", "changed_at": "2026-03-02T05:04:03+01:00", "data": {"name": "Carla Castell"}}
+{"event_id": "evt_1b68904587", "customer_id": "C00413", "op": "update", "changed_at": "2026-03-02T04:05:01Z", "data": {"plan": "pro"}}
+{"event_id": "evt_454c4b7d68", "customer_id": "C00413", "op": "update", "changed_at": "2026-03-02T07:46:35+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_99cddb1240", "customer_id": "C00133", "op": "insert", "changed_at": "2026-03-02T04:06:37Z", "data": {"name": "Liam Whitby", "email": "liam.whitby77@shop.example", "country": "AU", "plan": "Enterprise"}}
+{"event_id": "evt_15775e2e9a", "customer_id": "C00636", "op": "update", "changed_at": "2026-03-02T09:36:57+05:30", "data": {"name": "Dev Sato"}}
+{"event_id": "evt_24ccad2078", "customer_id": "C00566", "op": "update", "changed_at": "2026-03-02T04:07:16Z", "data": {"plan": "basic"}}
+{"event_id": "evt_c3cda1923a", "customer_id": "C01215", "op": "update", "changed_at": "2026-03-02T09:38:13+05:30", "data": {"name": "Tara Sato"}}
+{"event_id": "evt_ae9a6c0687", "customer_id": "C00528", "op": "update", "changed_at": "2026-03-02T04:13:15Z", "data": {"country": "US", "name": "Yusuf Kowal"}}
+{"event_id": "evt_c266177303", "customer_id": "C01956", "op": "update", "changed_at": "2026-03-02T09:43:44+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_c5b0eec08b", "customer_id": "C00282", "op": "update", "changed_at": "2026-03-02T09:45:45+05:30", "data": {"email": " wen.iyer59@sHop.eXAMple  ", "country": "AE"}}
+{"event_id": "evt_edd7936929", "customer_id": "C00466", "op": "update", "changed_at": "2026-03-02T09:45:52+05:30", "data": {"country": "AU"}}
+{"event_id": "evt_4ed342bd82", "customer_id": "C01745", "op": "update", "changed_at": "2026-03-02T04:16:51Z", "data": {"email": "yuSuf.MbEKi85@CORp.exaMplE", "plan": " free "}}
+{"event_id": "evt_e02b15203e", "customer_id": "C01741", "op": "update", "changed_at": 1772425128000, "data": {"country": "fr", "email": "hiro.marlowe91@example.com"}}
+{"event_id": "evt_0b815d96d3", "customer_id": "C01552", "op": "insert", "changed_at": "2026-03-02T04:22:19Z", "data": {"name": "Rosa Hale", "email": "rosa.hale32@mail.example", "country": "IN", "plan": "free"}}
+{"event_id": "evt_2e59058cb2", "customer_id": "C00301", "op": "UPDATE", "changed_at": "2026-03-02T04:22:43Z", "data": {"plan": "Enterprise"}}
+{"event_id": "evt_0539435b62", "customer_id": "C01348", "op": "update", "changed_at": "2026-03-02T04:24:39Z", "data": {"email": "yusuf.kowal32@example.com", "name": "Wen Marlowe ", "country": "SG"}}
+{"event_id": "evt_5f1ba4ef3a", "customer_id": "C01730", "op": "update", "changed_at": "2026-03-02T04:25:32Z", "data": {"email": "omar.whitby57@example.com", "country": "US"}}
+{"event_id": "evt_f2e6998b1b", "customer_id": "C90022", "op": "update", "changed_at": "2026-03-02T04:26:40Z", "data": {"email": "jonas.okafor71@shop.example"}}
+{"event_id": "evt_da914b0296", "customer_id": "C01108", "op": "update", "changed_at": "2026-03-02T04:30:05Z", "data": {"email": "mira.lindqvist41@shop.example", "name": "Asha Ferreira"}}
+{"event_id": "evt_e1cda3d3bb", "customer_id": "C00835", "op": "update", "changed_at": "2026-03-02T04:30:41Z", "data": {"plan": "enterprise", "name": "Rosa Marlowe"}}
+{"event_id": "evt_bcb3c5038d", "customer_id": "C01762", "op": "update", "changed_at": 1772425847000, "data": {"email": "grace.hale4@shop.example"}}
+{"event_id": "evt_f11a7864b9", "customer_id": "C01393", "op": "update", "changed_at": "2026-03-02T04:32:01Z", "data": {"name": "Omar Rahim"}}
+{"event_id": "evt_3ba006862b", "customer_id": "C01607", "op": "update", "changed_at": 1772425957000, "data": {"plan": "pro"}}
+{"event_id": "evt_17810c569e", "customer_id": "C00383", "op": "update", "changed_at": "2026-03-02T04:32:47Z", "data": {"email": "ines.dunmore15@shop.example"}}
+{"event_id": "evt_1a4da56e62", "customer_id": "C02005", "op": "update", "changed_at": "2026-03-02T04:32:57Z", "data": {"email": "liam.ferreira94@corp.example"}}
+{"event_id": "evt_69145ef572", "customer_id": "C02137", "op": "update", "changed_at": "2026-03-02T04:33:55Z", "data": {"country": "gb"}}
+{"event_id": "evt_61eb80de04", "customer_id": "C02305", "op": "update", "changed_at": "2026-03-02T04:33:03Z", "data": {"email": "priya.dunmore13@shop.example", "name": "Mira Ferreira", "country": "AU"}}
+{"event_id": "evt_a74ca18d73", "customer_id": "C00831", "op": "update", "changed_at": "2026-03-02T10:04:34+05:30", "data": {"email": "carla.castell70@corp.example", "name": "Farid Petrov"}}
+{"event_id": "evt_f7460be82b", "customer_id": "C01252", "op": "update", "changed_at": "2026-03-02T04:36:01Z", "data": {"email": "sam.quade53@corp.example"}}
+{"event_id": "evt_d12da1eb86", "customer_id": "C00076", "op": "update", "changed_at": "2026-03-02T04:36:12Z", "data": {"email": "uma.rahim78@corp.example"}}
+{"event_id": "evt_80c9481538", "customer_id": "C01214", "op": "update", "changed_at": "2026-03-02T10:08:49+05:30", "data": {"email": "sam.mbeki6@example.com"}}
+{"event_id": "evt_d9d6ec3c6e", "customer_id": "C01540", "op": "update", "changed_at": "2026-03-02T04:38:48Z", "data": {"country": " FR"}}
+{"event_id": "evt_6d2c1a28a8", "customer_id": "C00690", "op": "update", "changed_at": "2026-03-02T04:38:51Z", "data": {"name": "Carla Laurent"}}
+{"event_id": "evt_0e3cf8f055", "customer_id": "C01369", "op": "update", "changed_at": "2026-03-02T04:39:01Z", "data": {"name": "  Ines Quade", "country": "US"}}
+{"event_id": "evt_a6c7c57535", "customer_id": "C02003", "op": "update", "changed_at": "2026-03-02T04:40:48Z", "data": {"name": "Hiro Iyer"}}
+{"event_id": "evt_0ba9608bf3", "customer_id": "C00536", "op": "update", "changed_at": "2026-03-02T04:41:28Z", "data": {"country": "SG"}}
+{"event_id": "evt_4f18d598ea", "customer_id": "C02089", "op": "update", "changed_at": "2026-03-02T04:45:09Z", "data": {"name": "Wen   Vance"}}
+{"event_id": "evt_90b81b521f", "customer_id": "C02002", "op": "insert", "changed_at": "2026-03-02T04:42:47Z", "data": {"name": "Tara Hale", "email": "tara.hale65@shop.example", "country": "GB", "plan": "Pro"}}
+{"event_id": "evt_3d70d7f129", "customer_id": "C00181", "op": "update", "changed_at": "2026-03-02T04:45:40Z", "data": {"email": "grace.ferreira42@corp.example"}}
+{"event_id": "evt_9f60dc44c6", "customer_id": "C00625", "op": "update", "changed_at": "2026-03-02T04:46:15Z", "data": {"name": "Quinn  Ferreira"}}
+{"event_id": "evt_e256a4b876", "customer_id": "C01181", "op": "update", "changed_at": "2026-03-01T21:47:49-07:00", "data": {"email": "jonas.vance32@mail.example"}}
+{"event_id": "evt_b926095b26", "customer_id": "C00980", "op": "update", "changed_at": 1772426756000, "data": {"plan": "enterprise"}}
+{"event_id": "evt_3bab880036", "customer_id": "C01107", "op": "update", "changed_at": "2026-03-02T04:48:37Z", "data": {"country": "US"}}
+{"event_id": "evt_df63065ce7", "customer_id": "C02116", "op": "update", "changed_at": "2026-03-02T04:49:44Z", "data": {"country": "IN"}}
+{"event_id": "evt_b6c572ff5d", "customer_id": "C01307", "op": "update", "changed_at": "2026-03-02T04:49:24Z", "data": {"plan": "free"}}
+{"event_id": "evt_54a7407ce6", "customer_id": "c01668", "op": "update", "changed_at": "2026-03-02T04:53:42Z", "data": {"name": "Carla Marlowe"}}
+{"event_id": "evt_5f18088f8c", "customer_id": "C00582", "op": "update", "changed_at": 1772427381000, "data": {"country": "FR", "name": "Quinn Marlowe"}}
+{"event_id": "evt_6e2f59a4f7", "customer_id": "C00766", "op": "update", "changed_at": null, "data": {"plan": "free"}}
+{"event_id": "evt_9393698029", "customer_id": "C01590", "op": "insert", "changed_at": "2026-03-02T04:55:28Z", "data": {"name": "Kavya Novak", "email": "kavya.novak67@corp.example", "country": " US", "plan": "enterprise"}}
+{"event_id": "evt_42d3aca76a", "customer_id": "C01282", "op": "update", "changed_at": "2026-03-02T10:28:09+05:30", "data": {"country": "US"}}
+{"event_id": "evt_8cffb216e4", "customer_id": "C01309", "op": "insert", "changed_at": 1772341220000, "data": {"name": "Farid Castell", "email": "farid.castell61@corp.example", "country": "GB", "plan": "enterprise"}}
+{"event_id": "evt_9492c6a892", "customer_id": "C00456", "op": "update", "changed_at": "2026-03-02T04:59:17Z", "data": {"email": "omar.castell18@corp.example"}}
+{"event_id": "evt_63bb237691", "customer_id": "C01297", "op": "update", "changed_at": 1772427650000, "data": {"name": "Yusuf Whitby "}}
+{"event_id": "evt_66fb1b401f", "customer_id": "C00195", "op": "update", "changed_at": "2026-03-02T05:00:59Z", "data": {"country": "IN"}}
+{"event_id": "evt_afa215b31d", "customer_id": "C01855", "op": "insert", "changed_at": "2026-03-01T12:14:11Z", "data": {"name": "Mira   Whitby", "email": "mira.whitby52@corp.example", "country": "IN", "plan": "basic"}}
+{"event_id": "evt_bdf73810b0", "customer_id": "C00789", "op": "update", "changed_at": "2026-03-02T01:03:11-04:00", "data": {"country": "au"}}
+{"event_id": "evt_f585b6fb18", "customer_id": "C01056", "op": "insert", "changed_at": "2026-03-02T05:07:11Z", "data": {"name": "Ines Iyer", "email": "ines.iyer75@mail.example", "country": "AU", "plan": "pro"}}
+{"event_id": "evt_e29de5472c", "customer_id": "C00632", "op": "UPDATE", "changed_at": "2026-03-02T05:07:18Z", "data": {"plan": "free"}}
+{"event_id": "evt_ae8871d4ae", "customer_id": "C00017", "op": "update", "changed_at": "2026-03-02T05:09:11Z", "data": {"country": "IN", "name": "Farid Quade"}}
+{"event_id": "evt_68fa72aecb", "customer_id": "C01096", "op": "update", "changed_at": "2026-03-02T18:31:59+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_460ba87cc5", "customer_id": "C02249", "op": "update", "changed_at": "2026-03-02T10:39:41+05:30", "data": {"plan": "basic", "country": "FR"}}
+{"event_id": "evt_2d60eed456", "customer_id": "C01522", "op": "update", "changed_at": "2026-03-02T10:56:09+05:45", "data": {"plan": "enterprise"}}
+{"event_id": "evt_5faac4956b", "customer_id": "C01916", "op": "update", "changed_at": "2026-03-02T05:12:49Z", "data": {"email": "omar.lindqvist76@shop.example"}}
+{"event_id": "evt_e967c9db85", "customer_id": "C02343", "op": "update", "changed_at": "2026-03-01T22:16:43-07:00", "data": {"country": "AE"}}
+{"event_id": "evt_4ded920daa", "customer_id": "C00693", "op": "update", "changed_at": "2026-03-02T05:17:22Z", "data": {"country": "FR"}}
+{"event_id": "evt_1310aa3f8a", "customer_id": "C00769", "op": "delete", "changed_at": "2026-03-02T05:16:07Z"}
+{"event_id": "evt_fd4f7d3f36", "customer_id": "C02368", "op": "update", "changed_at": "2026-03-02T10:47:46+05:30", "data": {"email": " priYa.marlowe54@ExAmpLe.com  "}}
+{"event_id": "evt_7126f20a02", "customer_id": "c01100", "op": "insert", "changed_at": "2026-03-01T22:19:39-07:00", "data": {"name": "Omar Lindqvist", "email": "omar.lindqvist76@mail.example", "country": "AU", "plan": "pro"}}
+{"event_id": "evt_37d6e5d0f6", "customer_id": "C02149", "op": "update", "changed_at": "2026-03-02T05:20:07Z", "data": {"name": "  Uma Iyer", "plan": "ENTERPRISE"}}
+{"event_id": "evt_ed8b38e98a", "customer_id": "C01057", "op": "update", "changed_at": "2026-03-02T11:06:08+05:45", "data": {"name": "Dev Castell"}}
+{"event_id": "evt_e2e0a9246f", "customer_id": "C01161", "op": "update", "changed_at": "2026-03-02T05:23:36Z", "data": {"email": " FarId.quadE85@COrp.ExamPLe  "}}
+{"event_id": "evt_9c923ae686", "customer_id": "C00144", "op": "update", "changed_at": "2026-03-02T05:24:11Z", "data": {"email": "farid.lindqvist72@corp.example"}}
+{"event_id": "evt_8a5fc3e1a1", "customer_id": "C00866", "op": "update", "changed_at": "2026-03-02T14:24:40+09:00", "data": {"name": "Priya Kowal"}}
+{"event_id": "evt_2c97a8ed1d", "customer_id": "C01056", "op": "update", "changed_at": "2026-03-02T10:54:47+05:30", "data": {"email": "ines.iyer89@corp.example"}}
+{"event_id": "evt_deed0b4085", "customer_id": "C01530", "op": "delete", "changed_at": "2026-03-02T05:25:58Z", "data": {"plan": "basic"}}
+{"event_id": "evt_5e8044da23", "customer_id": "C00164", "op": "update", "changed_at": "2026-03-02T05:26:30Z", "data": {"name": "Hiro   Mbeki", "plan": "basic"}}
+{"event_id": "evt_a9bb6609ed", "customer_id": "C00536", "op": "delete", "changed_at": "2026-03-02T05:26:42Z", "data": {"plan": "basic"}}
+{"event_id": "evt_b684656b68", "customer_id": "C01960", "op": "update", "changed_at": "2026-03-02T10:56:44+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_6d43906386", "customer_id": "C00731", "op": "insert", "changed_at": "2026-03-02T05:31:41Z", "data": {"name": "Carla Vance", "email": "carla.vance13@shop.example", "country": " US", "plan": "basic"}}
+{"event_id": "evt_ac1c60002a", "customer_id": "C00983", "op": "update", "changed_at": "2026-03-02T14:35:15+09:00", "data": {"plan": "pro"}}
+{"event_id": "evt_23787a8d90", "customer_id": "C01216", "op": "update", "changed_at": 1772429724000, "data": {"country": "US"}}
+{"event_id": "evt_d4a7908814", "customer_id": "C00126", "op": "update", "changed_at": "2026-03-02T11:05:27+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_e8365d5233", "customer_id": "C01398", "op": "update", "changed_at": "2026-03-02T05:37:12Z", "data": {"email": "rosa.castell59@mail.example", "name": "Asha Ferreira"}}
+{"event_id": "evt_2810486f61", "customer_id": "C00623", "op": "insert", "changed_at": "2026-03-02T05:39:57Z", "data": {"name": "Mira Ferreira ", "email": " mIra.ferReira74@corp.exampLE  ", "country": " IN", "plan": "basic"}}
+{"event_id": "evt_72f7a9c22d", "customer_id": "C01298", "op": "update", "changed_at": "2026-03-02T14:35:42+09:00", "data": {"email": "ines.petrov26@corp.example"}}
+{"event_id": "evt_c7baf51948", "customer_id": "C00462", "op": "update", "changed_at": 1772430058000, "data": {"plan": "pro"}}
+{"event_id": "evt_300a138195", "customer_id": "C00181", "op": "update", "changed_at": "2026-03-02T05:41:22Z", "data": {"name": "Victor Hale"}}
+{"event_id": "evt_56835b3c68", "customer_id": "C01060", "op": "update", "changed_at": "2026-03-02T05:42:23Z", "data": {"name": "Jonas Whitby", "country": "US"}}
+{"event_id": "evt_bdc68b6877", "customer_id": "C00181", "op": "update", "changed_at": "2026-03-02T05:44:06Z", "data": {"name": "Grace Petrov"}}
+{"event_id": "evt_cebc04ba93", "customer_id": "C01436", "op": "update", "changed_at": "2026-03-02T05:42:38Z", "data": {"country": "GB"}}
+{"event_id": "evt_abecbea4c9", "customer_id": "C00915", "op": "update", "changed_at": "2026-03-02T05:44:24Z", "data": {"plan": "enterprise", "email": "INEs.vANce7@CoRP.exAmPle"}}
+{"event_id": "evt_f30e9b22ff", "customer_id": "C01715 ", "op": "insert", "changed_at": "2026-03-01T00:50:34Z", "data": {"name": "Ben Quade", "email": "ben.quade78@example.com", "country": "FR", "plan": "basic"}}
+{"event_id": "evt_f03c06bdfa", "customer_id": "C00269", "op": "update", "changed_at": 1772430416000, "data": {"country": "GB"}}
+{"event_id": "evt_7b8575c105", "customer_id": "C01899", "op": "update", "changed_at": "2026-03-02T05:48:28Z", "data": {"country": "AE", "name": "Liam Laurent"}}
+{"event_id": "evt_5799ae0461", "customer_id": "C01326", "op": "insert", "changed_at": "2026-03-01T05:15:17+00:00", "data": {"name": "Asha Sato ", "email": "asha.sato42@corp.example", "country": "US", "plan": "enterprise"}}
+{"event_id": "evt_f7e3a013bb", "customer_id": "C01159", "op": "update", "changed_at": 1772430353000, "data": {"country": "FR", "name": "Ben Hale "}}
+{"event_id": "evt_19545b5f7a", "customer_id": "C01599", "op": "update", "changed_at": "2026-03-02T05:50:14Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_fd584f513f", "customer_id": "C00506", "op": "insert", "changed_at": "2026-03-02T05:50:42Z", "data": {"name": "Ben Quade ", "email": "ben.quade15@shop.example", "country": "IN", "plan": "pro"}}
+{"event_id": "evt_29858fb15d", "customer_id": "C01585", "op": "update", "changed_at": "2026-03-02T05:50:27+00:00", "data": {"plan": "enterprise"}}
+{"event_id": "evt_da9898ebd1", "customer_id": "C02310", "op": "update", "changed_at": "2026-03-02T11:23:25+05:30", "data": {"country": "US"}}
+{"event_id": "evt_44ae677c58", "customer_id": "C01102", "op": "update", "changed_at": "2026-03-02T05:53:51Z", "data": {"name": "Sam Thorne"}}
+{"event_id": "evt_673348560a", "customer_id": "C01607", "op": "update", "changed_at": "2026-03-02T05:57:59Z", "data": {"plan": " basic "}}
+{"event_id": "evt_6343c2f940", "customer_id": "C00574", "op": "update", "changed_at": "2026-03-02T06:58:21+01:00", "data": {"plan": "free"}}
+{"event_id": "evt_ca94cc1f73", "customer_id": "C01251", "op": "update", "changed_at": "2026-03-02T01:59:06-04:00", "data": {"email": "hiro.mbeki25@example.com"}}
+{"event_id": "evt_62dcabfe7a", "customer_id": "c01823", "op": "insert", "changed_at": "2026-03-01T00:02:29Z", "data": {"name": "Rosa Marlowe", "email": "rosa.marlowe97@example.com", "country": "US", "plan": "pro"}}
+{"event_id": "evt_2d8d0fb28a", "customer_id": "C00073", "op": "update", "changed_at": "2026-03-02T06:04:08Z", "data": {"email": "sam.novak23@corp.example"}}
+{"event_id": "evt_7e98328130", "customer_id": "C00649", "op": "update", "changed_at": 1772431245000, "data": {"name": "Asha Quade"}}
+{"event_id": "evt_cce11e394a", "customer_id": "C01908", "op": "update", "changed_at": "2026-03-02T06:07:01Z", "data": {"plan": "free", "email": "dev.castell97@mail.example"}}
+{"event_id": "evt_8c71a9ffba", "customer_id": "C00984", "op": "update", "changed_at": "2026-03-02T06:07:59Z", "data": {"name": "Wen Lindqvist"}}
+{"event_id": "evt_cb728c618c", "customer_id": "C02378", "op": "update", "changed_at": "2026-03-02T11:39:59+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_1db3bc85cc", "customer_id": "C01899", "op": "update", "changed_at": "2026-03-02T06:10:17Z", "data": {"email": "liam.laurent44@corp.example", "name": "Jonas Kowal"}}
+{"event_id": "evt_6d16862485", "customer_id": "C01323", "op": "insert", "changed_at": "2026-03-02T06:11:00Z", "data": {"name": "Victor Lindqvist", "email": "victor.lindqvist61@mail.example", "country": "SG", "plan": "enterprise"}}
+{"event_id": "evt_b54ddd1ed2", "customer_id": "C00055", "op": "update", "changed_at": "2026-03-02T15:11:11+09:00", "data": {"plan": "basic"}}
+{"event_id": "evt_1b38306a48", "customer_id": "C01965", "op": "update", "changed_at": "2026-03-02T06:11:39Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_1cd2efe41e", "customer_id": "C00899", "op": "update", "changed_at": 1772431950000, "data": {"name": "Wen Hale"}}
+{"event_id": "evt_a0202b8e1d", "customer_id": "C00868", "op": "update", "changed_at": "2026-03-02T06:13:14Z", "data": {"plan": "basic"}}
+{"event_id": "evt_c288918261", "customer_id": "C02193", "op": "update", "changed_at": "2026-03-02T06:15:35Z", "data": {"email": "omAr.MBEki85@exAmPle.CoM "}}
+{"event_id": "evt_a87cffb405", "customer_id": "C01560", "op": "update", "changed_at": "2026-03-02T06:16:01Z", "data": {"name": "Jonas Hale", "plan": "enterprise"}}
+{"event_id": "evt_386b66381a", "customer_id": "C00796", "op": "update", "changed_at": "2026-03-02T11:52:34+05:30", "data": {"email": "ben.kowal18@mail.example"}}
+{"event_id": "evt_5f9576d4a6", "customer_id": "C00152", "op": "update", "changed_at": "2026-03-02T11:53:25+05:30", "data": {"email": "priya.kOwal23@maIL.ExamPlE "}}
+{"event_id": "evt_a3fe2343ca", "customer_id": "C00611", "op": "insert", "changed_at": "2026-03-01T01:56:14Z", "data": {"name": "Mira Mbeki", "email": "mira.mbeki8@corp.example", "country": " IN", "plan": "BASIC"}}
+{"event_id": "evt_36cea80157", "customer_id": "C00848", "op": "update", "changed_at": "2026-03-02T15:25:00+09:00", "data": {"email": "kavya.quade85@corp.example"}}
+{"event_id": "evt_c2ef2997ac", "customer_id": "C00301", "op": "update", "changed_at": "2026-03-02T06:23:38Z", "data": {"country": " IN"}}
+{"event_id": "evt_56fdd0dcb6", "customer_id": "C00415", "op": "update", "changed_at": "2026-03-02T11:55:02+05:30", "data": {"email": "omar.thorne18@example.com"}}
+{"event_id": "evt_ece6435c06", "customer_id": "C00646", "op": "update", "changed_at": "2026-03-02T06:25:52Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_7162ca0c17", "customer_id": "C01569", "op": "update", "changed_at": "2026-03-02T06:26:59Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_1267bc7cf3", "customer_id": "C02086", "op": "update", "changed_at": "2026-03-02T06:26:04Z", "data": {"country": "AE", "name": "Kavya Castell"}}
+{"event_id": "evt_65697c95e5", "customer_id": "C00414", "op": "update", "changed_at": "2026-03-02T06:28:43Z", "data": {"country": "SG", "name": "Carla Castell"}}
+{"event_id": "evt_7d1d292cd0", "customer_id": "C02377", "op": "update", "changed_at": "2026-03-02T06:32:31Z", "data": {"email": "sam.ferreira73@mail.example"}}
+{"event_id": "evt_fcaf4faac5", "customer_id": "C01538", "op": "update", "changed_at": "2026-03-02T06:37:05Z", "data": {"plan": " free "}}
+{"event_id": "evt_e889a9288d", "customer_id": "C01900", "op": "update", "changed_at": "2026-03-02T06:37:25Z", "data": {"country": "us", "plan": "enterprise"}}
+{"event_id": "evt_af898218ce", "customer_id": "C00124", "op": "update", "changed_at": "2026-03-02T03:47:42+05:30", "data": {"plan": " enterprise "}}
+{"event_id": "evt_6920651126", "customer_id": "C01741", "op": "update", "changed_at": "2026-03-02T06:37:32Z", "data": {"name": "Rosa Castell ", "email": "  ROsa.casteLl93@SHop.Example"}}
+{"event_id": "evt_43f5640f79", "customer_id": "C02209", "op": "update", "changed_at": 1772433642000, "data": {"email": "priya.ferreira91@corp.example"}}
+{"event_id": "evt_5f26d0253f", "customer_id": "C00015", "op": "update", "changed_at": "2026-03-02T06:41:38Z", "data": {"email": "liam.quade49@shop.example"}}
+{"event_id": "evt_bef2babc05", "customer_id": "C00195", "op": "update", "changed_at": "2026-03-02T06:42:47Z", "data": {"email": "asha.okafor23@example.com"}}
+{"event_id": "evt_8c1923d648", "customer_id": "C00708", "op": "update", "changed_at": "2026-03-02T06:43:06Z", "data": {"name": "Grace Marlowe"}}
+{"event_id": "evt_b432a1aea6", "customer_id": "C02112", "op": "update", "changed_at": "2026-03-02T12:28:19+05:45", "data": {"plan": "BASIC  ", "name": "Victor Thorne"}}
+{"event_id": "evt_9c7d108a91", "customer_id": "C01355", "op": "update", "changed_at": "2026-03-02T06:45:14Z", "data": {"email": "jonas.laurent1@mail.example"}}
+{"event_id": "evt_c2a04904b0", "customer_id": "C01523", "op": "update", "changed_at": "2026-03-02T06:45:38Z", "data": {"name": "Jonas Okafor"}}
+{"event_id": "evt_06b9423d5a", "customer_id": "C01917", "op": "insert", "changed_at": "2026-03-02T06:45:58Z", "data": {"name": "Ben Hale", "email": "ben.hale62@shop.example", "country": "SG", "plan": "pro"}}
+{"event_id": "evt_c27f1689dd", "customer_id": "C00898", "op": "update", "changed_at": "2026-03-02T12:18:31+05:30", "data": {"email": "victor.hale14@example.com"}}
+{"event_id": "evt_5e0e2beca5", "customer_id": "C00008", "op": "insert", "changed_at": "2026-03-02T12:38:38+05:45", "data": {"name": "Wen Hale ", "email": "weN.hAlE46@example.Com", "country": " US", "plan": "free"}}
+{"event_id": "evt_c31edc9804", "customer_id": "C01242", "op": "update", "changed_at": "2026-03-02T06:55:31Z", "data": {"email": "kavya.sato69@mail.example", "country": "DE"}}
+{"event_id": "evt_2bba5632ec", "customer_id": "C00500", "op": " Update", "changed_at": "2026-03-02T06:56:05Z", "data": {"plan": "pro", "country": "GB"}}
+{"event_id": "evt_898f405874", "customer_id": "C00788", "op": "update", "changed_at": "2026-03-02T12:27:15+05:30", "data": {"country": "SG"}}
+{"event_id": "evt_c92f434f7e", "customer_id": "C02046", "op": "insert", "changed_at": "2026-03-02T12:28:45+05:30", "data": {"name": "Omar Whitby", "email": "omar.whitby95@example.com", "country": "IN", "plan": "enterprise"}}
+{"event_id": "evt_18d4d1f007", "customer_id": "C00196", "op": "update", "changed_at": "2026-03-02T06:59:28Z", "data": {"country": "AE"}}
+{"event_id": "evt_04a559d5ae", "customer_id": "C01562", "op": "update", "changed_at": "2026-03-02T07:04:14Z", "data": {"country": " FR"}}
+{"event_id": "evt_e673a9c592", "customer_id": "C01977", "op": "update", "changed_at": "2026-03-02T12:33:46+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_dac87f8f23", "customer_id": "C02046", "op": "update", "changed_at": "2026-03-02T07:05:08+00:00", "data": {"name": "Noor Kowal"}}
+{"event_id": "evt_90e81c5a52", "customer_id": "C00350", "op": "update", "changed_at": "2026-03-02T07:06:26Z", "data": {"plan": "basic"}}
+{"event_id": "evt_dbca879900", "customer_id": "C00595", "op": "update", "changed_at": "2026-03-02T12:38:05+05:30", "data": {"country": "FR"}}
+{"event_id": "evt_216849b5be", "customer_id": "C01023", "op": "insert", "changed_at": "2026-03-02T07:08:16Z", "data": {"name": "Rosa Quade ", "email": " rOsa.quadE14@sHOP.eXaMple  ", "country": "ae", "plan": "Free"}}
+{"event_id": "evt_f117150848", "customer_id": "C00700", "op": "update", "changed_at": 1772435385000, "data": {"email": "ben.marlowe88@example.com"}}
+{"event_id": "evt_e4741de763", "customer_id": "C00504", "op": "update", "changed_at": "2026-03-02T07:09:10Z", "data": {"country": "US"}}
+{"event_id": "evt_c63204f771", "customer_id": "C02226", "op": "update", "changed_at": "2026-03-02T12:40:33+05:30", "data": {"email": "victor.okafor84@mail.example"}}
+{"event_id": "evt_d086a06485", "customer_id": "C02058", "op": "insert", "changed_at": "2026-03-02T12:41:11+05:30", "data": {"name": "Omar Banerjee", "email": "omar.banerjee43@mail.example", "country": "GB", "plan": "pro"}}
+{"event_id": "evt_bb8ff67a46", "customer_id": "C01562", "op": "update", "changed_at": "2026-03-02T07:12:05Z", "data": {"email": "carla.whitby10@mail.example"}}
+{"event_id": "evt_fa33adbf67", "customer_id": "C00785", "op": "update", "changed_at": "2026-03-02T07:13:52Z", "data": {"plan": "pro"}}
+{"event_id": "evt_b32722765c", "customer_id": "C00661", "op": "update", "changed_at": "2026-03-02T12:44:31+05:30", "data": {"email": "omar.iyer41@mail.example"}}
+{"event_id": "evt_4f43265dc1", "customer_id": "C01644", "op": "update", "changed_at": "2026-03-02T12:44:56+05:30", "data": {"name": "Noor Novak"}}
+{"event_id": "evt_715ced24d2", "customer_id": "C01314", "op": "insert", "changed_at": "2026-03-02T07:16:12Z", "data": {"name": "Dev   Petrov", "email": "dev.petrov38@example.com", "country": "AE", "plan": "enterprise"}}
+{"event_id": "evt_b1ffdf5726", "customer_id": "C02355", "op": "update", "changed_at": 1772435869000, "data": {"email": "mira.novak82@corp.example"}}
+{"event_id": "evt_d1da2b3977", "customer_id": "C00877", "op": "update", "changed_at": "2026-03-02T07:19:44Z", "data": {"plan": "basic"}}
+{"event_id": "evt_edfd18a193", "customer_id": "C00250", "op": "update", "changed_at": "2026-03-02T07:19:53Z", "data": {"plan": "pro"}}
+{"event_id": "evt_9039d6f21f", "customer_id": "C00844", "op": "update", "changed_at": "2026-03-02T07:21:32Z", "data": {"country": "FR"}}
+{"event_id": "evt_f14a64c005", "customer_id": "C01822", "op": "update", "changed_at": "2026-03-02T07:19:55Z", "data": {"country": "AU"}}
+{"event_id": "evt_7a16c04872", "customer_id": "C01681", "op": "update", "changed_at": "2026-03-02T07:22:27Z", "data": {"name": "Sam Hale"}}
+{"event_id": "evt_fae3db51e0", "customer_id": "C01742", "op": "update", "changed_at": "2026-03-02T07:27:48Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_5fa6ec1256", "customer_id": "C02165", "op": "update", "changed_at": "2026-03-02T03:28:41-04:00", "data": {"country": "DE"}}
+{"event_id": "evt_adaa612ee5", "customer_id": "C00645", "op": "update", "changed_at": "2026-03-02T07:28:48Z", "data": {"name": "Yusuf  Novak"}}
+{"event_id": "evt_2afc7a6afc", "customer_id": "C00831", "op": "update", "changed_at": "2026-03-02T07:30:41Z", "data": {"email": "farid.petrov69@corp.example"}}
+{"event_id": "evt_ae5fb082a8", "customer_id": "C00823", "op": "update", "changed_at": "2026-03-02T07:31:25Z", "data": {"email": "ben.banerjee70@example.com", "country": "AU"}}
+{"event_id": "evt_65ee8eff22", "customer_id": "C01589", "op": "insert", "changed_at": 1772436741000, "data": {"name": "Quinn Sato", "email": "quinn.sato90@example.com", "country": "AE", "plan": "enterprise"}}
+{"event_id": "evt_fb9f311eca", "customer_id": "C00459", "op": "update", "changed_at": "2026-03-02T07:35:24Z", "data": {"country": "us"}}
+{"event_id": "evt_7609277dd7", "customer_id": "C02250", "op": "update", "changed_at": "2026-03-02T07:40:32Z", "data": {"plan": "free"}}
+{"event_id": "evt_961ab297ef", "customer_id": "C01595", "op": "update", "changed_at": "2026-03-02T07:43:19Z", "data": {"country": "DE"}}
+{"event_id": "evt_00355b6e0e", "customer_id": "C00508", "op": "update", "changed_at": "2026-03-02T08:44:21+01:00", "data": {"email": "  noor.dUnmOre60@exAmpLe.com"}}
+{"event_id": "evt_9fa0430d8a", "customer_id": "C00935", "op": "UPDATE", "changed_at": "2026-03-02T07:43:29Z", "data": {"email": "omar.whitby88@corp.example"}}
+{"event_id": "evt_435d7efbf6", "customer_id": "C00578", "op": "update", "changed_at": "2026-03-02T07:44:22Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_62218da4ec", "customer_id": "C01278", "op": "update", "changed_at": "2026-03-02T13:14:28+05:30", "data": {"name": "Ines Thorne"}}
+{"event_id": "evt_73878b48e0", "customer_id": "C02378", "op": "update", "changed_at": "2026-03-02T07:45:25Z", "data": {"email": "jonas.kowal22@mail.example", "name": "Dev Kowal"}}
+{"event_id": "evt_46bd7440ef", "customer_id": "C01562", "op": "update", "changed_at": "2026-03-02T13:15:45+05:30", "data": {"country": "DE", "name": "Asha Whitby"}}
+{"event_id": "evt_8c81db91e4", "customer_id": "C00941", "op": "update", "changed_at": "2026-03-02T13:16:35+05:30", "data": {"email": "carla.dunmore56@corp.example"}}
+{"event_id": "evt_996718f07b", "customer_id": "C00585", "op": "update", "changed_at": "2026-03-02T07:47:34Z", "data": {"name": "Asha Mbeki "}}
+{"event_id": "evt_baa77f3e66", "customer_id": "C01511", "op": "insert", "changed_at": "2026-03-02T07:49:40Z", "data": {"name": "Priya Marlowe", "email": "priya.mArlOWe2@exAmplE.coM", "country": "AU", "plan": "Enterprise"}}
+{"event_id": "evt_e2f2dd8904", "customer_id": "C02337", "op": "insert", "changed_at": "2026-03-02T07:51:04Z", "data": {"name": "  Yusuf Iyer", "email": "yusuf.iyer82@mail.example", "country": "au", "plan": "free"}}
+{"event_id": "evt_eb3359c0e8", "customer_id": "C01262", "op": "update", "changed_at": "2026-03-02T13:19:49+05:30", "data": {"email": "farid.lindqvist72@mail.example", "country": "us "}}
+{"event_id": "evt_10e133ba7c", "customer_id": "C00941", "op": "update", "changed_at": "2026-03-02T07:53:52Z", "data": {"plan": "free"}}
+{"event_id": "evt_cacb2b498c", "customer_id": "C01821", "op": "update", "changed_at": "2026-03-02T07:53:56+00:00", "data": {"name": "  Ines Hale", "plan": "PRO  "}}
+{"event_id": "evt_3129e5de40", "customer_id": "C01748", "op": "update", "changed_at": "2026-03-02T07:56:43Z", "data": {"plan": "pro"}}
+{"event_id": "evt_cf8ab8a6ed", "customer_id": "C02026", "op": "update", "changed_at": "2026-03-02T07:57:58Z", "data": {"country": "US"}}
+{"event_id": "evt_68ab178ee5", "customer_id": "C01953", "op": "update", "changed_at": "2026-03-02T08:01:24Z", "data": {"email": "asha.rahim64@shop.example"}}
+{"event_id": "evt_c2a8a70e03", "customer_id": "C00359", "op": "insert", "changed_at": "2026-03-02T08:00:27Z", "data": {"name": "Farid Laurent", "email": "farid.laurent95@corp.example", "country": "AU", "plan": "pro"}}
+{"event_id": "evt_5fe2a496ea", "customer_id": "C02174", "op": "insert", "changed_at": "2026-03-02T08:03:52Z", "data": {"name": "Priya Castell", "email": "priya.castell52@mail.example", "country": "DE", "plan": "free"}}
+{"event_id": "evt_ef61627b6b", "customer_id": "C00783", "op": "update", "changed_at": "2026-03-02T08:05:16Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_27a1581a2b", "customer_id": "C01986", "op": "update", "changed_at": "2026-03-02T08:05:42Z", "data": {"country": "us "}}
+{"event_id": "evt_f0294c30c6", "customer_id": "C01084", "op": "insert", "changed_at": 1772438750000, "data": {"name": "Omar Dunmore", "email": "omar.dunmore17@corp.example", "country": "IN", "plan": "free"}}
+{"event_id": "evt_c2fdf1c87b", "customer_id": "C00210", "op": "update", "changed_at": "2026-03-02T08:06:09Z", "data": {"country": "FR"}}
+{"event_id": "evt_2726ae6606", "customer_id": "C00857", "op": "update", "changed_at": "2026-03-02T08:06:14Z", "data": {"country": "AE"}}
+{"event_id": "evt_9e9726f9e8", "customer_id": "C02107", "op": "update", "changed_at": "2026-03-02T01:06:39-07:00", "data": {"plan": "ENTERPRISE  "}}
+{"event_id": "evt_0cc730d21f", "customer_id": "C01095", "op": "update", "changed_at": "2026-03-02T13:37:52+05:30", "data": {"country": "SG"}}
+{"event_id": "evt_fe3e01a425", "customer_id": "C00092", "op": "update", "changed_at": "2026-03-02T08:08:35Z", "data": {"plan": "basic"}}
+{"event_id": "evt_e76f4a740d", "customer_id": "C01395", "op": "insert", "changed_at": "2026-03-02T08:08:50Z", "data": {"name": "Grace Petrov", "email": " GrACe.Petrov7@MaIl.EXaMple  ", "country": "FR", "plan": "free"}}
+{"event_id": "evt_66478e4ac9", "customer_id": "C01926", "op": "update", "changed_at": "2026-03-02T13:39:06+05:30", "data": {"email": "yusuf.sato87@corp.example"}}
+{"event_id": "evt_b5c932e835", "customer_id": "C01915", "op": "update", "changed_at": "2026-03-02T08:11:49+00:00", "data": {"email": "kavya.hale1@shop.example"}}
+{"event_id": "evt_96bc7dce30", "customer_id": "C01540", "op": "update", "changed_at": 1772439171000, "data": {"name": "Quinn Ferreira", "country": "DE"}}
+{"event_id": "evt_3bc952faeb", "customer_id": "C00876", "op": "update", "changed_at": "2026-03-02T04:14:51-04:00", "data": {"country": "US", "plan": "free"}}
+{"event_id": "evt_88e5797a87", "customer_id": "C00868", "op": "update", "changed_at": "2026-03-02T09:15:28+01:00", "data": {"name": "Farid Okafor"}}
+{"event_id": "evt_b4f4bc69e5", "customer_id": "C02226", "op": "update", "changed_at": "2026-03-02T08:15:46Z", "data": {"name": "Tara   Hale"}}
+{"event_id": "evt_31427e6b2a", "customer_id": "C00823", "op": "update", "changed_at": "2026-03-02T08:17:14Z", "data": {"plan": "ENTERPRISE"}}
+{"event_id": "evt_167b032539", "customer_id": "C01238", "op": "insert", "changed_at": "2026-03-02T13:48:43+05:30", "data": {"name": "Kavya Mbeki", "email": "kavya.mbeki71@shop.example", "country": "SG", "plan": "pro"}}
+{"event_id": "evt_ac7f97ef1e", "customer_id": "C00354", "op": "update", "changed_at": 1772439694000, "data": {"email": "asha.ferreira53@shop.example"}}
+{"event_id": "evt_5ea39a3a55", "customer_id": "C00956", "op": "update", "changed_at": "2026-03-02T08:20:47Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_21b1d69c50", "customer_id": "C01183", "op": "update", "changed_at": "2026-03-02T08:22:11Z", "data": {"name": "Priya Mbeki"}}
+{"event_id": "evt_a79c220932", "customer_id": "C00164", "op": "update", "changed_at": "2026-03-02T01:27:13-07:00", "data": {"email": "hiro.mbeki2@example.com"}}
+{"event_id": "evt_067ca56a87", "customer_id": " C00043", "op": "update", "changed_at": "2026-03-02T08:29:09Z", "data": {"plan": "pro"}}
+{"event_id": "evt_05d91e8509", "customer_id": "C01585", "op": "update", "changed_at": 1772440206000, "data": {"country": "AE", "name": "Ben   Thorne"}}
+{"event_id": "evt_c7f6e90a25", "customer_id": "C01645", "op": "update", "changed_at": "2026-03-02T08:30:14Z", "data": {"country": "DE"}}
+{"event_id": "evt_27ab62d987", "customer_id": "C01449", "op": "update", "changed_at": "2026-03-02T08:31:10Z", "data": {"name": "Priya Ferreira "}}
+{"event_id": "evt_2fd433edac", "customer_id": "C02246", "op": "update", "changed_at": "2026-03-02T08:30:46Z", "data": {"name": "Quinn Marlowe", "country": "IN"}}
+{"event_id": "evt_5b5e2a7db1", "customer_id": "C00269", "op": "update", "changed_at": 1772440350000, "data": {"country": "SG"}}
+{"event_id": "evt_a762eb2d81", "customer_id": "C00700", "op": "update", "changed_at": "2026-03-02T08:37:00Z", "data": {"country": " US", "plan": "pro"}}
+{"event_id": "evt_cf33484ca6", "customer_id": "C02194", "op": "update", "changed_at": "2026-03-02T08:33:23Z", "data": {"plan": "pro"}}
+{"event_id": "evt_98986bb979", "customer_id": "C01628", "op": "insert", "changed_at": 1772440648000, "data": {"name": "Dev Mbeki ", "email": "dev.mbeki42@mail.example", "country": "GB", "plan": "free"}}
+{"event_id": "evt_fa3689c7fe", "customer_id": "C01734", "op": "update", "changed_at": "2026-03-02T08:38:54Z", "data": {"name": "Priya Okafor", "country": "AU", "email": "priya.okafor68@mail.example"}}
+{"event_id": "evt_1039bfb3c1", "customer_id": "C00735", "op": "update", "changed_at": "2026-03-02T08:39:35Z", "data": {"country": "FR"}}
+{"event_id": "evt_77e52243b4", "customer_id": "C01742", "op": "update", "changed_at": "2026-03-02T14:09:45+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_0a6a9156fe", "customer_id": "C00558", "op": "update", "changed_at": "2026-03-02T08:41:12Z", "data": {"country": "AU", "email": "yusuf.dunmore45@corp.example"}}
+{"event_id": "evt_f6073b95a9", "customer_id": "C01609", "op": "update", "changed_at": "2026-03-02T08:42:15+00:00", "data": {"email": "grace.laurent11@corp.example"}}
+{"event_id": "evt_d97514e434", "customer_id": "C00196", "op": "update", "changed_at": 1772440927000, "data": {"name": "Omar Okafor"}}
+{"event_id": "evt_a8df0c828e", "customer_id": "C01800", "op": "update", "changed_at": "2026-03-02T14:12:58+05:30", "data": {"email": "sam.kowal3@mail.example"}}
+{"event_id": "evt_cc45f897fa", "customer_id": "C02215", "op": "update", "changed_at": "2026-03-02T14:15:22+05:30", "data": {"name": "Uma Castell"}}
+{"event_id": "evt_9b802e00ec", "customer_id": "C01751", "op": "update", "changed_at": "2026-03-02T14:13:18+05:30", "data": {"name": "Kavya Vance", "country": "SG", "email": "KAVya.Vance78@mail.Example "}}
+{"event_id": "evt_b4302d3832", "customer_id": "C00860", "op": "update", "changed_at": "2026-03-02T14:16:38+05:30", "data": {"name": "Elena Vance"}}
+{"event_id": "evt_0a70dbd5eb", "customer_id": "C00359", "op": "delete", "changed_at": "2026-03-02T14:16:56+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_e1545fc1e6", "customer_id": "C01569", "op": "update", "changed_at": "2026-03-02T14:17:29+05:30", "data": {"email": " liAm.laUrent36@shop.exAmple  "}}
+{"event_id": "evt_d10e3ced44", "customer_id": "C00625", "op": "update", "changed_at": "2026-03-02T04:48:10-04:00", "data": {"country": "GB", "plan": "ENTERPRISE  "}}
+{"event_id": "evt_d51f5f544a", "customer_id": "C01270", "op": "update", "changed_at": "2026-03-02T14:19:45+05:30", "data": {"name": "Carla Kowal"}}
+{"event_id": "evt_d654f02fbb", "customer_id": "C01768", "op": "update", "changed_at": "2026-03-02T14:23:09+05:30", "data": {"plan": "ENTERPRISE"}}
+{"event_id": "evt_5997d0d27c", "customer_id": "C00885", "op": "update", "changed_at": 1772441694000, "data": {"name": "Tara Lindqvist ", "country": "DE"}}
+{"event_id": "evt_77bc8ea314", "customer_id": "C01230", "op": "update", "changed_at": "2026-03-02T08:55:48Z", "data": {"plan": "free"}}
+{"event_id": "evt_95bdb49ba2", "customer_id": "C02217", "op": "update", "changed_at": "2026-03-02T08:57:09Z", "data": {"email": " mirA.WHiTby2@exaMPle.com  "}}
+{"event_id": "evt_7b8bdb279d", "customer_id": "C00849", "op": "update", "changed_at": "2026-03-02T09:00:47Z", "data": {"plan": "free"}}
+{"event_id": "evt_b4c155b572", "customer_id": "C02290", "op": "update", "changed_at": "2026-03-02T09:01:46Z", "data": {"plan": "enterprise", "email": "jonas.okafor44@mail.example"}}
+{"event_id": "evt_c827fce4ee", "customer_id": "C00716", "op": "update", "changed_at": "2026-03-02T09:03:03Z", "data": {"email": "rosa.thorne94@corp.example", "country": " US", "name": "Noor Quade"}}
+{"event_id": "evt_ad9abe5a66", "customer_id": "C00965", "op": "insert", "changed_at": "2026-03-02T09:05:33Z", "data": {"name": "Carla Castell ", "email": "carla.castell12@corp.example", "country": "US", "plan": "free"}}
+{"event_id": "evt_7420cff40f", "customer_id": "C01744", "op": "update", "changed_at": "2026-03-02T14:36:01+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_3c4b3f09dc", "customer_id": "C01787", "op": "update", "changed_at": 1772442482000, "data": {"email": "quinn.banerjee24@shop.example"}}
+{"event_id": "evt_1d99a56967", "customer_id": "C00323", "op": "update", "changed_at": "2026-03-02T09:08:14Z", "data": {"email": "mira.marlowe31@shop.example", "plan": "enterprise"}}
+{"event_id": "evt_0081323c3a", "customer_id": "C01106", "op": "update", "changed_at": "2026-03-02T09:09:00Z", "data": {"name": "Liam Mbeki"}}
+{"event_id": "evt_0e10f90219", "customer_id": "C01145", "op": "update", "changed_at": "2026-03-02T09:09:08Z", "data": {"country": "FR"}}
+{"event_id": "evt_770dd15b57", "customer_id": "C01883", "op": "update", "changed_at": "2026-03-02T09:09:27Z", "data": {"name": "Kavya Quade"}}
+{"event_id": "evt_f3e6617bf4", "customer_id": "C01116", "op": "update", "changed_at": "2026-03-01T22:18:06+05:30", "data": {"country": "US"}}
+{"event_id": "evt_16c4e12395", "customer_id": "C01451", "op": "update", "changed_at": "2026-03-02T09:11:26Z", "data": {"plan": "basic"}}
+{"event_id": "evt_e927d0385a", "customer_id": "C00842", "op": "update", "changed_at": "2026-03-02T14:43:17+05:30", "data": {"country": "gb "}}
+{"event_id": "evt_915b720067", "customer_id": "C01668", "op": "update", "changed_at": "2026-03-02T09:13:21Z", "data": {"name": "Mira Dunmore"}}
+{"event_id": "evt_a10f76a6a8", "customer_id": "C01126", "op": "update", "changed_at": "2026-03-02T09:13:44Z", "data": {"email": "farid.kowal1@mail.example"}}
+{"event_id": "evt_d5559c1c92", "customer_id": "C00319", "op": "insert", "changed_at": "2026-03-02T09:14:08Z", "data": {"name": "Asha Banerjee", "email": "asha.banerjee83@corp.example", "country": " SG", "plan": "basic"}}
+{"event_id": "evt_4ac2097e9c", "customer_id": "C01785", "op": "update", "changed_at": "2026-03-02T14:44:25+05:30", "data": {"email": "tara.iyer60@shop.example"}}
+{"event_id": "evt_db80282ba1", "customer_id": "C01066", "op": "update", "changed_at": "2026-03-02T14:44:36+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_39f51eae8c", "customer_id": "C00889", "op": "update", "changed_at": "2026-03-02T09:19:02Z", "data": {"plan": "pro"}}
+{"event_id": "evt_e3ea33cfd3", "customer_id": " C00865", "op": "update", "changed_at": "2026-03-02T05:20:56-04:00", "data": {"name": "Grace Okafor"}}
+{"event_id": "evt_562f3da6e8", "customer_id": "C02004", "op": "update", "changed_at": 1772443432000, "data": {"country": "au ", "email": "kavya.sato26@mail.example"}}
+{"event_id": "evt_533dc73b68", "customer_id": "C00495", "op": "update", "changed_at": "2026-03-02T09:24:12Z", "data": {"plan": "PRO  "}}
+{"event_id": "evt_26a21a5909", "customer_id": "C01965", "op": "update", "changed_at": "2026-03-02T14:54:20+05:30", "data": {"email": "liam.linDqVist84@shop.eXamplE "}}
+{"event_id": "evt_e117a17c86", "customer_id": "C01714", "op": "update", "changed_at": "2026-03-02T14:54:31+05:30", "data": {"email": "eLena.hale50@MAil.examplE "}}
+{"event_id": "evt_ec85bf20fb", "customer_id": "C00799", "op": "insert", "changed_at": "2026-03-02T14:55:01+05:30", "data": {"name": "Asha Kowal", "email": "asha.kowal47@corp.example", "country": "FR", "plan": "pro"}}
+{"event_id": "evt_10ab147464", "customer_id": "C01839", "op": "insert", "changed_at": "2026-03-02T09:26:56Z", "data": {"name": "Tara Laurent", "email": "tara.laurent91@mail.example", "country": "sg ", "plan": "free"}}
+{"event_id": "evt_65a6ca5b14", "customer_id": "C00714", "op": "update", "changed_at": "2026-03-02T09:28:35Z", "data": {"name": "Farid Banerjee", "country": "AE", "plan": "basic"}}
+{"event_id": "evt_1fc079b412", "customer_id": "C00824", "op": "update", "changed_at": "2026-03-02T09:32:09Z", "data": {"email": "victor.ferreira39@shop.example"}}
+{"event_id": "evt_0f4470e6d3", "customer_id": "C00910", "op": "update", "changed_at": "2026-03-02T15:02:20+05:30", "data": {"email": "wen.quade60@corp.example"}}
+{"event_id": "evt_f38fde8a95", "customer_id": "C01755", "op": "update", "changed_at": "2026-03-02T09:33:46Z", "data": {"name": "Priya Okafor"}}
+{"event_id": "evt_73901b8fd4", "customer_id": "C02112", "op": "update", "changed_at": "2026-03-02T15:07:58+05:30", "data": {"email": "victor.thorne56@mail.example", "country": "IN"}}
+{"event_id": "evt_cc6234734b", "customer_id": "C00514", "op": "update", "changed_at": "2026-03-02T15:10:39+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_9c57a0ae00", "customer_id": "C01254", "op": "update", "changed_at": "2026-03-02T02:41:23-07:00", "data": {"email": "grace.sato5@corp.example", "country": "DE"}}
+{"event_id": "evt_2bf2978a3d", "customer_id": "C02058", "op": "update", "changed_at": "2026-03-02T09:44:36Z", "data": {"email": "omar.banerjee92@mail.example"}}
+{"event_id": "evt_2cca0fc2ad", "customer_id": "C02237", "op": "update", "changed_at": "2026-03-02T09:44:15Z", "data": {"email": " YusuF.IyEr1@coRP.exampLE  ", "country": "in"}}
+{"event_id": "evt_5a0e130541", "customer_id": "C02277", "op": "update", "changed_at": "2026-03-02T15:14:58+05:30", "data": {"email": "dev.quade62@mail.example"}}
+{"event_id": "evt_29188299ce", "customer_id": "C01790", "op": "update", "changed_at": "2026-03-02T15:15:07+05:30", "data": {"email": "ines.petrov58@shop.example", "name": "Elena Mbeki", "plan": "PRO"}}
+{"event_id": "evt_3dcdf8482e", "customer_id": "C01657", "op": "update", "changed_at": "2026-03-02T09:45:41Z", "data": {"country": "FR"}}
+{"event_id": "evt_0537cb9282", "customer_id": "C00097", "op": "update", "changed_at": 1772444964000, "data": {"name": "Jonas Okafor"}}
+{"event_id": "evt_9a4bdd00c4", "customer_id": "C01929", "op": "insert", "changed_at": "2026-03-02T15:20:44+05:30", "data": {"name": "Jonas Novak", "email": "JonAs.noVak14@corp.exAmplE", "country": "US", "plan": "basic"}}
+{"event_id": "evt_2bb15c312d", "customer_id": "C01132", "op": "update", "changed_at": "2026-03-02T15:23:53+05:30", "data": {"country": "AU"}}
+{"event_id": "evt_c0ad831115", "customer_id": "c02386", "op": "insert", "changed_at": "2026-03-02T15:25:07+05:30", "data": {"name": "Omar Quade", "email": "  oMar.quaDe94@Corp.eXaMplE", "country": "Au", "plan": "free"}}
+{"event_id": "evt_01b0aae6cf", "customer_id": "C02258", "op": "update", "changed_at": "2026-03-02T09:55:26Z", "data": {"plan": "PRO"}}
+{"event_id": "evt_39330e3179", "customer_id": "C01457", "op": "update", "changed_at": "2026-03-02T09:56:47Z", "data": {"plan": "basic", "email": "ben.laurent24@example.com"}}
+{"event_id": "evt_4b39d8327f", "customer_id": "C00660", "op": "update", "changed_at": "2026-03-02T15:26:51+05:30", "data": {"country": "GB"}}
+{"event_id": "evt_668b34f8fd", "customer_id": "C01112", "op": "delete", "changed_at": "2026-03-02T15:28:52+05:30"}
+{"event_id": "evt_d6610307b1", "customer_id": "C02148", "op": "update", "changed_at": "2026-03-02T15:28:52+05:30", "data": {"name": "Farid Hale"}}
+{"event_id": "evt_6e4e8e094f", "customer_id": "C01780", "op": "update", "changed_at": "2026-03-02T15:32:26+05:30", "data": {"email": "wen.quade58@mail.example", "country": "DE", "plan": "free"}}
+{"event_id": "evt_0788884536", "customer_id": "C01057", "op": "update", "changed_at": "2026-03-02T15:34:36+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_a7af285a5a", "customer_id": "C00869", "op": "update", "changed_at": "2026-03-02T10:08:38Z", "data": {"name": "  Tara Whitby"}}
+{"event_id": "evt_7bf3b36a12", "customer_id": "C01048", "op": "update", "changed_at": "2026-03-02T10:04:52Z", "data": {"plan": " free ", "country": "DE"}}
+{"event_id": "evt_8fd79bb699", "customer_id": "C02395", "op": "update", "changed_at": "2026-03-02T10:09:20Z", "data": {"country": "AU"}}
+{"event_id": "evt_02af6135fe", "customer_id": "C01161", "op": "update", "changed_at": "2026-03-02T18:51:25Z", "data": {"country": "AE", "name": "Kavya Sato"}}
+{"event_id": "evt_9238f4e837", "customer_id": "C00079", "op": "update", "changed_at": "2026-03-02T10:09:14Z", "data": {"plan": "PRO"}}
+{"event_id": "evt_0440da3c13", "customer_id": "C02380", "op": "update", "changed_at": "2026-03-02T10:09:38Z", "data": {"email": "  Asha.lindqvisT79@shOp.eXaMPle"}}
+{"event_id": "evt_7df5364d82", "customer_id": "C00866", "op": "update", "changed_at": "2026-03-01T11:15:36Z", "data": {"name": "Elena Marlowe"}}
+{"event_id": "evt_bb2e92cb10", "customer_id": "C01593", "op": "update", "changed_at": "2026-03-02T10:12:33Z", "data": {"email": "victor.dunmore18@example.com"}}
+{"event_id": "evt_f068acdae1", "customer_id": "C01504", "op": "update", "changed_at": "2026-03-02T10:13:15Z", "data": {"email": "kavya.hale92@shop.example", "plan": "basic"}}
+{"event_id": "evt_51543438e6", "customer_id": "C01268", "op": "update", "changed_at": 1772446505000, "data": {"name": "Omar Iyer "}}
+{"event_id": "evt_61ca4ee29f", "customer_id": "C00879", "op": "update", "changed_at": "2026-03-02T16:02:14+05:45", "data": {"country": "DE", "email": "elena.petrov74@example.com"}}
+{"event_id": "evt_998d365a62", "customer_id": "C01421", "op": "update", "changed_at": "2026-03-02T06:18:03-04:00", "data": {"country": "fr "}}
+{"event_id": "evt_ca3fae5448", "customer_id": "C01773", "op": "update", "changed_at": 1772446777000, "data": {"country": "IN"}}
+{"event_id": "evt_beca416b45", "customer_id": "C01736", "op": "update", "changed_at": "2026-03-02T10:20:45Z", "data": {"name": "Liam   Hale"}}
+{"event_id": "evt_d8c5fce9c6", "customer_id": "C01473", "op": "update", "changed_at": "2026-03-02T10:20:59Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_086bb6f704", "customer_id": "C00690", "op": "update", "changed_at": "2026-03-02T10:22:57Z", "data": {"country": "US"}}
+{"event_id": "evt_3716f80303", "customer_id": "C01140", "op": "insert", "changed_at": 1772447056000, "data": {"name": "Yusuf Dunmore ", "email": "yusuf.dunmore77@mail.example", "country": "SG", "plan": "ENTERPRISE"}}
+{"event_id": "evt_d44823a8cc", "customer_id": "C00657", "op": "update", "changed_at": 1772447080000, "data": {"plan": "basic"}}
+{"event_id": "evt_3915062538", "customer_id": "C00987", "op": "update", "changed_at": "2026-03-02T19:25:28+09:00", "data": {"name": "Liam Rahim"}}
+{"event_id": "evt_4e8ebecef8", "customer_id": "C01585", "op": "update", "changed_at": "2026-03-02T15:59:15+05:30", "data": {"name": "Dev Rahim"}}
+{"event_id": "evt_18ebb23ee1", "customer_id": "C02224", "op": "update", "changed_at": "2026-03-02T16:02:30+05:30", "data": {"country": "FR", "name": "Mira Novak"}}
+{"event_id": "evt_a676e75a27", "customer_id": "C00017", "op": "update", "changed_at": "2026-03-02T10:31:43Z", "data": {"country": "FR"}}
+{"event_id": "evt_a86e05a982", "customer_id": "C01287", "op": "insert", "changed_at": "2026-03-02T10:33:03Z", "data": {"name": "Jonas Vance", "email": "jonas.vance97@shop.example", "country": "AE", "plan": "basic"}}
+{"event_id": "evt_9dd1c01ef8", "customer_id": "C01006", "op": "update", "changed_at": "2026-03-02T10:34:44Z", "data": {"name": "Dev Petrov", "plan": "basic"}}
+{"event_id": "evt_de6d925f80", "customer_id": "C01081", "op": "update", "changed_at": "2026-03-02T16:05:27+05:30", "data": {"name": "Rosa Vance "}}
+{"event_id": "evt_617950250a", "customer_id": " C01268", "op": "update", "changed_at": "2026-03-02T10:35:58Z", "data": {"country": "AE"}}
+{"event_id": "evt_a47d9cf48d", "customer_id": "C01899", "op": "update", "changed_at": "2026-03-02T10:38:04Z", "data": {"plan": "enterprise", "email": "jonas.kowal77@shop.example", "name": "Noor Mbeki"}}
+{"event_id": "evt_24734d2b18", "customer_id": "C00536", "op": "update", "changed_at": "2026-03-02T10:36:58+00:00", "data": {"plan": "enterprise"}}
+{"event_id": "evt_6ad0790252", "customer_id": "C01097", "op": "update", "changed_at": "2026-03-02T16:08:50+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_0c04cf58d7", "customer_id": "C00415", "op": "update", "changed_at": "2026-03-02T16:09:21+05:30", "data": {"country": "In", "email": "omar.thorne59@mail.example", "plan": "free"}}
+{"event_id": "evt_61873ddfb6", "customer_id": "C02241", "op": "insert", "changed_at": "2026-03-02T10:39:21+00:00", "data": {"name": "Hiro Iyer", "email": "hiro.iyer23@corp.example", "country": "IN", "plan": "basic"}}
+{"event_id": "evt_a65fece36a", "customer_id": "C00788", "op": "update", "changed_at": "2026-03-02T16:11:07+05:30", "data": {"country": "IN", "plan": " free "}}
+{"event_id": "evt_2558cea9e3", "customer_id": "C00056", "op": "insert", "changed_at": "2026-03-02T16:10:28+05:30", "data": {"name": "Uma Vance", "email": "uma.vance37@shop.example", "country": "DE", "plan": "enterprise"}}
+{"event_id": "evt_73a587e2c9", "customer_id": "C00845", "op": "update", "changed_at": 1772448144000, "data": {"plan": "pro"}}
+{"event_id": "evt_7fb7e2cfa5", "customer_id": "C01877", "op": "insert", "changed_at": 1772448431000, "data": {"name": "Wen Okafor", "email": "wen.OkAfoR77@eXaMpLE.COm ", "country": "DE", "plan": "pro"}}
+{"event_id": "evt_20cb322807", "customer_id": "C00429", "op": "update", "changed_at": "2026-03-02T10:46:27Z", "data": {"name": "Carla Vance"}}
+{"event_id": "evt_ad237eb17e", "customer_id": "c01019", "op": "update", "changed_at": "2026-03-02T16:18:34+05:30", "data": {"country": "IN"}}
+{"event_id": "evt_55d1b109a6", "customer_id": "C00044", "op": "update", "changed_at": 1772448571000, "data": {"email": "carlA.halE67@exampLe.Com", "plan": "basic", "country": "AE"}}
+{"event_id": "evt_c8093c0dce", "customer_id": "C00648", "op": "update", "changed_at": "2026-03-02T10:49:58Z", "data": {"plan": "pro"}}
+{"event_id": "evt_233eb5b5fb", "customer_id": "C00194", "op": "update", "changed_at": "2026-03-02T10:50:22Z", "data": {"name": "  Victor Whitby"}}
+{"event_id": "evt_7d112ec448", "customer_id": "C00267", "op": "update", "changed_at": "2026-03-02T10:50:52Z", "data": {"name": "Liam Thorne"}}
+{"event_id": "evt_d91e133732", "customer_id": "C01031", "op": "insert", "changed_at": "2026-03-02T16:21:10+05:30", "data": {"name": "Farid Mbeki", "email": "farid.mbeki53@example.com", "country": "IN", "plan": "enterprise"}}
+{"event_id": "evt_f8b5d68008", "customer_id": "C00487", "op": "update", "changed_at": "2026-03-02T16:20:47+05:30", "data": {"email": "farid.sato87@corp.example", "country": "IN"}}
+{"event_id": "evt_1e2b23b941", "customer_id": "C01971", "op": "update", "changed_at": "2026-03-02T10:55:17Z", "data": {"name": "Tara Laurent"}}
+{"event_id": "evt_cc4d28a60c", "customer_id": "C01145", "op": "update", "changed_at": "2026-03-02T16:21:54+05:30", "data": {"name": "Quinn Banerjee"}}
+{"event_id": "evt_0cf0f06bd2", "customer_id": "C02241", "op": "update", "changed_at": "2026-03-02T03:55:31-07:00", "data": {"name": "Liam Sato"}}
+{"event_id": "evt_ab1b58e4ee", "customer_id": "C02133", "op": "update", "changed_at": "2026-03-02T10:55:43Z", "data": {"plan": "pro"}}
+{"event_id": "evt_0d237a6f52", "customer_id": "C02058", "op": "update", "changed_at": "2026-03-02T10:55:45Z", "data": {"email": "omar.banerjee53@corp.example"}}
+{"event_id": "evt_4d7d9ca293", "customer_id": "C01490", "op": "update", "changed_at": "2026-03-02T16:28:27+05:30", "data": {"country": "gb"}}
+{"event_id": "evt_58bc0b1de7", "customer_id": "C00105", "op": "update", "changed_at": "2026-03-02T10:59:32Z", "data": {"name": "Rosa Novak"}}
+{"event_id": "evt_42b5820c06", "customer_id": "C01388", "op": "update", "changed_at": "2026-03-02T16:31:44+05:30", "data": {"name": "Tara Petrov", "country": "AU"}}
+{"event_id": "evt_897045e737", "customer_id": "C00855", "op": "update", "changed_at": "2026-03-02T11:00:47Z", "data": {"email": "sam.RahIM36@mAiL.eXamplE "}}
+{"event_id": "evt_500fd6dffa", "customer_id": "C01402", "op": "update", "changed_at": "2026-03-02T11:02:23Z", "data": {"plan": "Basic"}}
+{"event_id": "evt_569ffac4f3", "customer_id": "C02322", "op": "update", "changed_at": "2026-03-02T16:32:32+05:30", "data": {"email": "asha.ferreira32@shop.example"}}
+{"event_id": "evt_01b7543580", "customer_id": "C00813", "op": "update", "changed_at": "2026-03-02T16:33:35+05:30", "data": {"country": "DE"}}
+{"event_id": "evt_1abd4cfecb", "customer_id": "C00548", "op": "update", "changed_at": "2026-03-02T11:04:16Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_51538d29e4", "customer_id": "C02343", "op": "update", "changed_at": "2026-03-02T16:35:39+05:30", "data": {"country": "GB", "email": "RosA.novak28@maIl.ExAmPle "}}
+{"event_id": "evt_bb8ad1edd8", "customer_id": "C01900", "op": "update", "changed_at": 1772449600000, "data": {"plan": "pro", "country": "GB"}}
+{"event_id": "evt_68d8485123", "customer_id": "C01288", "op": "UPDATE", "changed_at": "2026-03-02T16:39:14+05:30", "data": {"plan": "pro", "email": "jonas.quade33@example.com", "name": "Rosa Ferreira"}}
+{"event_id": "evt_5f207852a8", "customer_id": "C01927", "op": "update", "changed_at": "2026-03-02T11:09:18Z", "data": {"country": "SG", "plan": "basic", "name": "Quinn Sato"}}
+{"event_id": "evt_796f374262", "customer_id": "C01843", "op": "update", "changed_at": 1772449824000, "data": {"email": "ines.sato71@example.com", "plan": "FREE  "}}
+{"event_id": "evt_2ada46a775", "customer_id": "C02289", "op": "update", "changed_at": "2026-03-02T16:40:32+05:30", "data": {"plan": "Basic", "name": "Priya Dunmore"}}
+{"event_id": "evt_65898f6dc0", "customer_id": "C01108", "op": "update", "changed_at": "2026-03-02T11:12:39Z", "data": {"name": "Sam Hale", "country": "AU"}}
+{"event_id": "evt_c179d4e5dc", "customer_id": "C02001", "op": "insert", "changed_at": "2026-03-02T16:44:05+05:30", "data": {"name": "Kavya Quade", "email": "kavya.quade93@mail.example", "country": "FR", "plan": "basic"}}
+{"event_id": "evt_ceef18df56", "customer_id": "C01700", "op": "update", "changed_at": "2026-03-02T11:15:16Z", "data": {"plan": "Pro"}}
+{"event_id": "evt_790a06669e", "customer_id": "C02245", "op": "insert", "changed_at": "2026-03-02T11:15:57Z", "data": {"name": "Dev Banerjee", "email": "dev.banerjee49@corp.example", "country": "AU", "plan": "basic"}}
+{"event_id": "evt_0824e9b2aa", "customer_id": "C01712", "op": "update", "changed_at": "2026-03-02T16:48:39+05:30", "data": {"name": "Kavya Ferreira "}}
+{"event_id": "evt_728fe61172", "customer_id": "C01270", "op": "update", "changed_at": "2026-03-02T16:45:20+05:30", "data": {"country": "IN", "email": "carla.kowal39@corp.example"}}
+{"event_id": "evt_ebfa33e7af", "customer_id": "C02132", "op": "update", "changed_at": "2026-03-02T11:20:29Z", "data": {"name": "Liam Iyer", "plan": "basic"}}
+{"event_id": "evt_aea92c0248", "customer_id": "C00644", "op": "update", "changed_at": "2026-03-02T11:21:44Z", "data": {"plan": "free"}}
+{"event_id": "evt_c0dcae78a3", "customer_id": "C00259", "op": "update", "changed_at": "2026-03-02T11:23:16+00:00", "data": {"name": "Omar Sato", "email": "omar.sato54@example.com"}}
+{"event_id": "evt_dec256dd16", "customer_id": "C01314", "op": "update", "changed_at": "2026-03-02T16:54:38+05:30", "data": {"name": "Ben Banerjee"}}
+{"event_id": "evt_adb78761c2", "customer_id": "C01751", "op": "update", "changed_at": "2026-03-02T11:25:36Z", "data": {"plan": "pro"}}
+{"event_id": "evt_58f2da34f1", "customer_id": "C01751", "op": "update", "changed_at": "2026-03-02T13:26:25+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_7925531727", "customer_id": "C01812", "op": "update", "changed_at": "2026-03-02T16:58:16+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_70ac995493", "customer_id": "C00221", "op": "insert", "changed_at": "2026-03-02T16:58:17+05:30", "data": {"name": "Farid Quade", "email": "farid.quade42@shop.example", "country": "au", "plan": "enterprise"}}
+{"event_id": "evt_90f04bb1d9", "customer_id": "C01134", "op": "update", "changed_at": 1772451054000, "data": {"plan": "enterprise"}}
+{"event_id": "evt_c13d86a3a6", "customer_id": "C01868", "op": "update", "changed_at": 1772450986000, "data": {"email": "asha.mbeki20@example.com", "plan": "basic"}}
+{"event_id": "evt_5c771f3440", "customer_id": "C01507", "op": "update", "changed_at": "2026-03-02T11:31:48+00:00", "data": {"name": "Wen Rahim"}}
+{"event_id": "evt_6f96244796", "customer_id": "C01616", "op": "update", "changed_at": "2026-03-02T11:33:17Z", "data": {"country": " AU"}}
+{"event_id": "evt_8e57f64a80", "customer_id": "C01448", "op": "update", "changed_at": "2026-03-02T11:33:48Z", "data": {"plan": "pro", "email": " vicTOr.Rahim69@cOrP.exampLe  "}}
+{"event_id": "evt_dcf31dcf16", "customer_id": "C01901", "op": "update", "changed_at": "2026-03-02T11:34:05Z", "data": {"plan": "basic"}}
+{"event_id": "evt_e2a2a8882b", "customer_id": "C01611", "op": "update", "changed_at": "2026-03-02T04:35:49-07:00", "data": {"name": "Jonas Castell"}}
+{"event_id": "evt_1ca5bae130", "customer_id": "C00113", "op": "insert", "changed_at": 1772451497000, "data": {"name": "Elena Vance", "email": "elena.vance95@example.com", "country": "US", "plan": "pro"}}
+{"event_id": "evt_90136c7e3b", "customer_id": "C01800", "op": "update", "changed_at": "2026-03-02T11:37:51Z", "data": {"email": "sam.kowal1@corp.example"}}
+{"event_id": "evt_1cc46f302e", "customer_id": "C02263", "op": "update", "changed_at": "2026-03-02T17:09:50+05:30", "data": {"country": "GB"}}
+{"event_id": "evt_3fde723127", "customer_id": "C01134", "op": "update", "changed_at": "2026-03-02T17:09:57+05:30", "data": {"email": "ben.banerjee2@shop.example"}}
+{"event_id": "evt_b5b2690920", "customer_id": "C01733", "op": "update", "changed_at": "2026-03-02T17:10:14+05:30", "data": {"name": "Victor   Dunmore"}}
+{"event_id": "evt_b97865d12f", "customer_id": "C00652", "op": "update", "changed_at": 1772451640000, "data": {"country": "In"}}
+{"event_id": "evt_327106fc3c", "customer_id": "C01557", "op": "update", "changed_at": "2026-03-02T11:43:12Z", "data": {"name": "Rosa Iyer"}}
+{"event_id": "evt_fbec63d540", "customer_id": "C00473", "op": "update", "changed_at": "2026-03-02T17:15:14+05:30", "data": {"country": "GB"}}
+{"event_id": "evt_4b05705b6d", "customer_id": "C01185", "op": "update", "changed_at": "2026-03-02T04:46:35-07:00", "data": {"country": "sg"}}
+{"event_id": "evt_9d6f045073", "customer_id": "C00301", "op": "update", "changed_at": "2026-03-02T11:47:19Z", "data": {"email": "jonas.mbeki19@shop.example"}}
+{"event_id": "evt_3c0f476c65", "customer_id": "C90009", "op": "update", "changed_at": "2026-03-02T11:47:41Z", "data": {"email": "mira.petrov86@mail.example"}}
+{"event_id": "evt_c47cf828fb", "customer_id": "C01834", "op": "update", "changed_at": "2026-03-02T11:48:31Z", "data": {"email": "noor.marlowe61@mail.example", "name": "Carla Iyer"}}
+{"event_id": "evt_50ba28d566", "customer_id": "   ", "op": "update", "changed_at": "2026-03-02T12:20:26Z", "data": {"plan": "free"}}
+{"event_id": "evt_58357035bb", "customer_id": "C00540", "op": "update", "changed_at": "2026-03-02T11:48:34Z", "data": {"country": "FR"}}
+{"event_id": "evt_86f880c38d", "customer_id": "C01736", "op": "update", "changed_at": 1772452193000, "data": {"plan": "enterprise"}}
+{"event_id": "evt_9f2dddae50", "customer_id": "C02348", "op": "update", "changed_at": "2026-03-02T17:20:46+05:30", "data": {"name": "Rosa Ferreira"}}
+{"event_id": "evt_f4c7d62fa0", "customer_id": "C01417", "op": "update", "changed_at": "2026-03-02T11:51:20Z", "data": {"name": "  Ben Sato", "email": "ben.sato74@mail.example"}}
+{"event_id": "evt_c087c61714", "customer_id": "C01506", "op": "update", "changed_at": 1772452331000, "data": {"country": "AU", "email": "jonas.castell90@corp.example"}}
+{"event_id": "evt_056656faaf", "customer_id": "C02196", "op": "update", "changed_at": "2026-03-02T17:22:58+05:30", "data": {"name": "Ben Castell", "country": " IN"}}
+{"event_id": "evt_869688b19e", "customer_id": "C01533", "op": "update", "changed_at": "2026-03-02T17:23:57+05:30", "data": {"plan": "free", "country": "SG"}}
+{"event_id": "evt_ff6bb97aa5", "customer_id": "C02017", "op": "update", "changed_at": "2026-03-02T17:24:36+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_ea728a68e8", "customer_id": "C00377", "op": "update", "changed_at": "2026-03-02T11:54:43Z", "data": {"name": "Asha Okafor"}}
+{"event_id": "evt_89136ca0b3", "customer_id": "C00523", "op": "update", "changed_at": "2026-03-02T11:56:29+00:00", "data": {"email": "carla.mbeki32@corp.example"}}
+{"event_id": "evt_fd4bf11ff1", "customer_id": "C00951", "op": "update", "changed_at": "2026-03-02T11:58:05Z", "data": {"email": "victOr.okAfor19@examPle.coM "}}
+{"event_id": "evt_39a40c7904", "customer_id": "C01838", "op": "update", "changed_at": "2026-03-02T12:01:21Z", "data": {"email": "ines.vance91@corp.example"}}
+{"event_id": "evt_1b8da71526", "customer_id": "C02035", "op": "update", "changed_at": "2026-03-02T11:59:04Z", "data": {"plan": "Pro"}}
+{"event_id": "evt_9072c279c0", "customer_id": "C01980", "op": "update", "changed_at": "2026-03-02T17:33:28+05:30", "data": {"name": "Jonas Iyer"}}
+{"event_id": "evt_c589f04954", "customer_id": "C00595", "op": "update", "changed_at": "2026-03-02T12:04:21Z", "data": {"plan": "pro"}}
+{"event_id": "evt_d142a2c211", "customer_id": "C01538", "op": "update", "changed_at": "2026-03-02T12:04:40Z", "data": {"country": "gb ", "email": "grace.ferreira36@example.com"}}
+{"event_id": "evt_fec4dfdd17", "customer_id": "C01146", "op": "update", "changed_at": "2026-03-02T17:40:08+05:30", "data": {"name": "Quinn Kowal", "plan": " enterprise "}}
+{"event_id": "evt_76a0b02987", "customer_id": "C01270", "op": "update", "changed_at": 1772453454000, "data": {"country": "DE"}}
+{"event_id": "evt_0a4038c630", "customer_id": "C00801", "op": "update", "changed_at": "2026-03-02T12:12:35Z", "data": {"plan": "basic", "country": "IN"}}
+{"event_id": "evt_5693497b6b", "customer_id": "C00433", "op": "update", "changed_at": "2026-03-02T12:12:54Z", "data": {"email": "omAr.petrov42@ExAmPLe.Com "}}
+{"event_id": "evt_2e569eca74", "customer_id": "C00396 ", "op": "update", "changed_at": "2026-03-02T17:58:06+05:45", "data": {"email": "elena.whitby61@shop.example"}}
+{"event_id": "evt_903be23cf2", "customer_id": "C02014", "op": "update", "changed_at": "2026-03-02T12:13:12Z", "data": {"email": "jonas.banerjee63@corp.example"}}
+{"event_id": "evt_4b48afb188", "customer_id": "C02059", "op": "update", "changed_at": 1772453664000, "data": {"country": "ae ", "email": "kavya.castell71@corp.example"}}
+{"event_id": "evt_add1ba97ee", "customer_id": "C00888", "op": "update", "changed_at": "2026-03-02T12:15:21Z", "data": {"plan": "pro"}}
+{"event_id": "evt_5d6ae83d29", "customer_id": "C01581", "op": "update", "changed_at": "2026-03-02T17:47:39+05:30", "data": {"country": "IN"}}
+{"event_id": "evt_0b774990af", "customer_id": "C01312", "op": " Update", "changed_at": "2026-03-02T17:48:01+05:30", "data": {"email": "  beN.vancE57@exAmple.cOm"}}
+{"event_id": "evt_f829c1e1b6", "customer_id": "C00775", "op": "insert", "changed_at": "2026-03-02T12:19:18Z", "data": {"name": "Sam Quade", "email": "sam.quade25@example.com", "country": "AE", "plan": "pro"}}
+{"event_id": "evt_312cd685d5", "customer_id": "C01453", "op": "update ", "changed_at": "2026-03-02T21:19:25+09:00", "data": {"name": "Elena   Marlowe", "country": "ae ", "plan": "enterprise"}}
+{"event_id": "evt_e48370a5a7", "customer_id": "C01016", "op": "update", "changed_at": "2026-03-02T18:05:57+05:45", "data": {"name": "Hiro Rahim"}}
+{"event_id": "evt_07224fa6ca", "customer_id": "C01012", "op": "update", "changed_at": "2026-03-02T12:21:11Z", "data": {"name": "Grace Marlowe"}}
+{"event_id": "evt_4d2f7c793f", "customer_id": "C00819", "op": "update", "changed_at": "2026-03-02T12:23:39Z", "data": {"name": "Victor Banerjee", "plan": "BASIC  "}}
+{"event_id": "evt_22f07bf892", "customer_id": "C01638", "op": "update", "changed_at": "2026-03-02T12:21:41Z", "data": {"email": "FARId.QUAde1@mAIL.exAmpLE"}}
+{"event_id": "evt_b31662cade", "customer_id": "C00910", "op": "update", "changed_at": "2026-03-02T12:24:24Z", "data": {"plan": "free"}}
+{"event_id": "evt_8492b07d35", "customer_id": "C00799", "op": "update", "changed_at": "2026-03-02T17:56:05+05:30", "data": {"name": "Wen Whitby"}}
+{"event_id": "evt_bbc78385cd", "customer_id": "C00487", "op": "update", "changed_at": "2026-03-02T12:28:51Z", "data": {"name": "Farid  Sato"}}
+{"event_id": "evt_9312cef0e0", "customer_id": "C00001", "op": "update", "changed_at": "2026-03-02T12:27:35Z", "data": {"country": "SG"}}
+{"event_id": "evt_4554014af1", "customer_id": "C01947", "op": "delete", "changed_at": "2026-03-02T18:00:14+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_5561b47c84", "customer_id": "C00888", "op": "update", "changed_at": "2026-03-02T12:30:58Z", "data": {"country": "AU"}}
+{"event_id": "evt_c2006891b5", "customer_id": "C01433", "op": "update", "changed_at": "2026-03-02T21:32:00+09:00", "data": {"email": "qUinn.caSTell37@shoP.ExAMpLE"}}
+{"event_id": "evt_9134dc8141", "customer_id": "C01717", "op": "update", "changed_at": "2026-03-02T12:34:21Z", "data": {"name": "Wen   Sato"}}
+{"event_id": "evt_a03b98ed43", "customer_id": "C01257", "op": "insert", "changed_at": "2026-03-02T12:33:41Z", "data": {"name": "Elena Okafor", "email": "elena.okafor77@corp.example", "country": "gb", "plan": "basic"}}
+{"event_id": "evt_5379af5745", "customer_id": "C00609", "op": "update", "changed_at": "2026-03-02T12:34:29Z", "data": {"plan": "basic"}}
+{"event_id": "evt_792f969cd5", "customer_id": "C00609", "op": "update", "changed_at": "2026-03-02T15:00:04+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_82ff5bd3eb", "customer_id": "C00673", "op": "update", "changed_at": "2026-03-02T12:35:20Z", "data": {"country": "sg"}}
+{"event_id": "evt_3c0affe339", "customer_id": "C00589", "op": "update", "changed_at": "2026-03-02T18:06:57+05:30", "data": {"name": "Farid Whitby ", "plan": "enterprise"}}
+{"event_id": "evt_a371a0282c", "customer_id": "C01399", "op": "update", "changed_at": "2026-03-02T21:37:37+09:00", "data": {"country": "SG"}}
+{"event_id": "evt_c4c270fa7a", "customer_id": "C00570", "op": "update", "changed_at": "2026-03-02T12:37:49Z", "data": {"country": "GB", "name": "Quinn Sato "}}
+{"event_id": "evt_12e74f010c", "customer_id": "C01907", "op": "update", "changed_at": "2026-03-02T12:38:17Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_4d076a973c", "customer_id": "C00058", "op": "update", "changed_at": "2026-03-02T18:23:38+05:45", "data": {"email": " iNEs.BaNErjee29@mAil.exAMplE  "}}
+{"event_id": "evt_ed9840b27e", "customer_id": "C00789", "op": "update", "changed_at": "2026-03-02T12:40:37Z", "data": {"name": "Quinn Laurent"}}
+{"event_id": "evt_24ca1d49e5", "customer_id": "C00596", "op": "update", "changed_at": "2026-03-02T12:40:49Z", "data": {"email": "mira.mbeki90@mail.example"}}
+{"event_id": "evt_ea53ea38e1", "customer_id": "C00250", "op": "update", "changed_at": "2026-03-02T12:44:47Z", "data": {"email": "uma.petrov30@corp.example"}}
+{"event_id": "evt_30c60f437a", "customer_id": "C01887", "op": "update", "changed_at": "2026-03-02T12:43:22Z", "data": {"name": "Liam Ferreira"}}
+{"event_id": "evt_f079d0e25f", "customer_id": "C00059", "op": "delete", "changed_at": "2026-03-02T12:44:51Z"}
+{"event_id": "evt_de24a66a12", "customer_id": "C02390", "op": "update", "changed_at": 1772455492000, "data": {"country": "GB", "name": "Jonas Banerjee", "plan": "enterprise"}}
+{"event_id": "evt_8e3cb41cea", "customer_id": "C00495", "op": "update", "changed_at": "2026-03-02T12:45:06Z", "data": {"email": "jonas.marlowe35@mail.example"}}
+{"event_id": "evt_7400d65f17", "customer_id": "C02351", "op": "update", "changed_at": 1772455510000, "data": {"plan": "basic"}}
+{"event_id": "evt_cbb64bb5d4", "customer_id": "C01111", "op": "update", "changed_at": "2026-03-02T12:50:10Z", "data": {"country": "au ", "plan": "enterprise"}}
+{"event_id": "evt_881d03f39e", "customer_id": "C01752", "op": "update", "changed_at": "2026-03-02T18:21:21+05:30", "data": {"name": "Elena Mbeki"}}
+{"event_id": "evt_15b2f9d7e6", "customer_id": "C01527", "op": "update", "changed_at": 1772455898000, "data": {"plan": "enterprise"}}
+{"event_id": "evt_8e1cc5705b", "customer_id": "C01661", "op": "update", "changed_at": "2026-03-02T12:51:41Z", "data": {"plan": "pro", "country": "Fr", "name": "Omar Laurent"}}
+{"event_id": "evt_4e0f35ee04", "customer_id": "C00669", "op": "update", "changed_at": "2026-03-02T18:24:08+05:30", "data": {"name": "Elena   Rahim"}}
+{"event_id": "evt_60324ffeeb", "customer_id": "C00332", "op": "update", "changed_at": "2026-03-02T12:54:35+00:00", "data": {"country": "IN", "plan": "BASIC  ", "name": "Ben Rahim"}}
+{"event_id": "evt_bfb218c879", "customer_id": "C00506", "op": "update", "changed_at": "2026-03-02T18:27:59+05:30", "data": {"email": "ben.quade77@shop.example"}}
+{"event_id": "evt_6e245b5b2a", "customer_id": "C02385", "op": "update", "changed_at": "2026-03-02T18:28:32+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_cb5205ccc4", "customer_id": "C00781", "op": "update", "changed_at": "2026-03-02T13:00:13Z", "data": {"country": "De"}}
+{"event_id": "evt_11a75bf317", "customer_id": "C02141", "op": "delete", "changed_at": "2026-03-02T18:31:50+05:30"}
+{"event_id": "evt_68fa72aecb", "customer_id": "C01096", "op": "update", "changed_at": "2026-03-02T18:31:59+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_c8ca049d5d", "customer_id": "C02342", "op": "update", "changed_at": "2026-03-02T13:00:14Z", "data": {"country": "AE", "email": "carla.ferreira52@shop.example"}}
+{"event_id": "evt_5e8f0fed93", "customer_id": "C00987", "op": "update", "changed_at": "2026-03-02T13:02:46+00:00", "data": {"country": "us"}}
+{"event_id": "evt_791e431cc5", "customer_id": "C01665", "op": "insert", "changed_at": "2026-03-02T18:34:11+05:30", "data": {"name": "Victor Mbeki", "email": "victor.mbeki32@shop.example", "country": "SG", "plan": "free"}}
+{"event_id": "evt_1506b1c627", "customer_id": "C01700", "op": "insert", "changed_at": "2026-03-01T09:55:20+05:30", "data": {"name": "Elena Hale", "email": "elena.hale95@mail.example", "country": "AU", "plan": "free"}}
+{"event_id": "evt_d87e336634", "customer_id": "C01078", "op": "update", "changed_at": "2026-03-02T13:06:10Z", "data": {"plan": "pro"}}
+{"event_id": "evt_47a0624948", "customer_id": "C00281", "op": "update", "changed_at": "2026-03-02T18:37:05+05:30", "data": {"name": "Sam Mbeki", "plan": "enterprise"}}
+{"event_id": "evt_5b8d91c31f", "customer_id": "C00508", "op": "update", "changed_at": "2026-03-02T13:10:20Z", "data": {"email": "noor.dunmore94@corp.example"}}
+{"event_id": "evt_5da2df5726", "customer_id": "C01814", "op": "update", "changed_at": "2026-03-02T13:11:43+00:00", "data": {"email": "omar.petrov1@shop.example", "plan": "free", "country": "US"}}
+{"event_id": "evt_000ac29809", "customer_id": "C01965", "op": "update", "changed_at": "2026-03-02T18:42:23+05:30", "data": {"country": " GB"}}
+{"event_id": "evt_ff3c36d04c", "customer_id": "C02149", "op": "update", "changed_at": "2026-03-02T13:12:40Z", "data": {"name": "Ben Okafor"}}
+{"event_id": "evt_a0bd62be23", "customer_id": "C01634", "op": "update", "changed_at": "2026-03-02T13:13:24Z", "data": {"country": "AU", "email": "Quinn.wHiTbY20@mail.Example"}}
+{"event_id": "evt_3ca04e73d1", "customer_id": "C00719", "op": "insert", "changed_at": "2026-03-02T18:47:42+05:30", "data": {"name": "Elena Rahim", "email": "elena.rahim5@example.com", "country": "IN", "plan": "enterprise"}}
+{"event_id": "evt_2faae56640", "customer_id": "C00878", "op": "update", "changed_at": "2026-03-02T14:14:18+01:00", "data": {"plan": "basic"}}
+{"event_id": "evt_69436965f1", "customer_id": "C00496", "op": "update", "changed_at": 1772457543000, "data": {"country": "IN"}}
+{"event_id": "evt_a52f7c94eb", "customer_id": "C01826", "op": "update", "changed_at": "2026-03-02T13:22:54Z", "data": {"plan": " pro "}}
+{"event_id": "evt_a053b0a668", "customer_id": "C00968", "op": "update", "changed_at": "2026-03-02T13:23:10Z", "data": {"name": "Liam Petrov"}}
+{"event_id": "evt_66c92a6187", "customer_id": "C01819", "op": "update", "changed_at": "2026-03-02T06:25:50-07:00", "data": {"plan": "Basic", "email": "Tara.pETrOV12@exAmple.COm"}}
+{"event_id": "evt_010c3ded07", "customer_id": "C01491", "op": "update", "changed_at": "2026-03-02T13:27:02Z", "data": {"name": "Tara Novak"}}
+{"event_id": "evt_c71d67b57b", "customer_id": "C00624", "op": "update", "changed_at": "2026-03-02T13:29:07Z", "data": {"name": "Victor   Dunmore", "country": "GB"}}
+{"event_id": "evt_709624a10d", "customer_id": "C00529", "op": "update", "changed_at": "2026-03-02T13:31:10Z", "data": {"email": "asha.rahim94@example.com"}}
+{"event_id": "evt_90840ce732", "customer_id": "C00798", "op": "update", "changed_at": "2026-03-02T13:30:00Z", "data": {"name": "Rosa Iyer"}}
+{"event_id": "evt_b77f3d5130", "customer_id": "C00359", "op": "update", "changed_at": 1772458492000, "data": {"name": "Dev Lindqvist"}}
+{"event_id": "evt_1deef4c11f", "customer_id": "C00935", "op": "update", "changed_at": "2026-03-02T13:34:54Z", "data": {"country": "AE"}}
+{"customer_id": "C00766", "op": "update", "changed_at": "2026-03-02T12:20:26Z", "data": {"plan": "free"}}
+{"event_id": "evt_734c712be5", "customer_id": "C01436", "op": "update", "changed_at": 1772458564000, "data": {"name": "Noor Whitby"}}
+{"event_id": "evt_7b81421521", "customer_id": "C02083", "op": "insert", "changed_at": "2026-03-02T13:35:36Z", "data": {"name": "Uma Ferreira", "email": "uma.ferreira58@example.com", "country": "US", "plan": "Basic"}}
+{"event_id": "evt_4e5efdfac2", "customer_id": "C01990", "op": "update", "changed_at": "2026-03-02T19:08:04+05:30", "data": {"name": "Farid Hale"}}
+{"event_id": "evt_1089465413", "customer_id": "C02015", "op": "update", "changed_at": "2026-03-02T19:08:32+05:30", "data": {"email": "wen.kowal74@example.com", "plan": "free", "name": "Carla Castell"}}
+{"event_id": "evt_176347bf01", "customer_id": "C02198", "op": "insert", "changed_at": 1772354563000, "data": {"name": "Kavya Thorne", "email": "kavya.thorne21@corp.example", "country": "SG", "plan": "pro"}}
+{"event_id": "evt_d392300700", "customer_id": "C00980", "op": "update", "changed_at": "2026-03-02T13:39:18Z", "data": {"country": "IN", "plan": "PRO  "}}
+{"event_id": "evt_2d0c1c8749", "customer_id": "C02369", "op": "update", "changed_at": "2026-03-02T13:40:47Z", "data": {"country": "IN"}}
+{"event_id": "evt_e36bfbdcf6", "customer_id": "C01490", "op": "update", "changed_at": "2026-03-02T13:39:22Z", "data": {"country": "US"}}
+{"event_id": "evt_30d3e8ae06", "customer_id": "C00273", "op": "update", "changed_at": "2026-03-02T13:45:00Z", "data": {"country": "IN"}}
+{"event_id": "evt_a025fd8904", "customer_id": "C00649", "op": "update", "changed_at": "2026-03-02T13:47:31Z", "data": {"name": "Uma Quade "}}
+{"event_id": "evt_227b2c5393", "customer_id": "C01977", "op": "update", "changed_at": "2026-03-02T19:34:03+05:45", "data": {"plan": "enterprise"}}
+{"event_id": "evt_f7ed1b847d", "customer_id": "C00662", "op": "update", "changed_at": "2026-03-02T13:48:19+00:00", "data": {"country": "US"}}
+{"event_id": "evt_476954381e", "customer_id": "C01432", "op": "update", "changed_at": "2026-03-02T13:56:11Z", "data": {"country": "GB"}}
+{"event_id": "evt_665caaf9c2", "customer_id": "C00798", "op": "update", "changed_at": "2026-03-02T13:54:17Z", "data": {"country": "DE"}}
+{"event_id": "evt_ba09225522", "customer_id": "C01343", "op": "update", "changed_at": "2026-03-02T19:26:23+05:30", "data": {"email": "tara.novak61@corp.example"}}
+{"event_id": "evt_cd79411476", "customer_id": "C00607", "op": "update", "changed_at": "2026-03-02T19:26:55+05:30", "data": {"plan": "Pro"}}
+{"event_id": "evt_d559aaaff0", "customer_id": "C02037", "op": "update", "changed_at": "2026-03-02T13:59:08Z", "data": {"email": "noor.quade92@example.com"}}
+{"event_id": "evt_6a5039ffe4", "customer_id": "C00976", "op": "update", "changed_at": "2026-03-02T19:29:42+05:30", "data": {"plan": " enterprise "}}
+{"event_id": "evt_75cbfd4772", "customer_id": "C01406", "op": "update", "changed_at": 1772459962000, "data": {"email": "yusuf.petrov74@example.com"}}
+{"event_id": "evt_f6df82484e", "customer_id": "C01468", "op": "update", "changed_at": "2026-03-02T14:01:43Z", "data": {"name": "Elena Vance"}}
+{"event_id": "evt_69f2abc0b7", "customer_id": "C01624", "op": "insert", "changed_at": 1772460130000, "data": {"name": "Elena Vance", "email": "elena.vance98@mail.example", "country": "AE", "plan": "Pro"}}
+{"event_id": "evt_0315062916", "customer_id": "C02011", "op": "update", "changed_at": "2026-03-02T19:33:26+05:30", "data": {"email": "tara.novak54@corp.example"}}
+{"event_id": "evt_eed7758c2e", "customer_id": "C01607", "op": "update", "changed_at": "2026-03-02T14:03:09Z", "data": {"name": "Mira Whitby", "country": "AE", "plan": "enterprise"}}
+{"event_id": "evt_ac3a1f96f1", "customer_id": "C01791", "op": "update", "changed_at": "2026-03-02T19:33:34+05:30", "data": {"name": "Omar   Lindqvist", "email": "omar.lindqvist73@shop.example"}}
+{"event_id": "evt_3788e36aaf", "customer_id": "c01355", "op": "update", "changed_at": "2026-03-01T10:21:03-07:00", "data": {"country": "SG"}}
+{"event_id": "evt_9403a99d99", "customer_id": "C00434", "op": "update", "changed_at": "2026-03-02T19:35:06+05:30", "data": {"country": "au"}}
+{"event_id": "evt_a630c16aae", "customer_id": "C00016", "op": "update", "changed_at": "2026-03-02T14:06:07Z", "data": {"plan": " enterprise ", "name": "Farid Thorne", "email": "farid.thorne33@shop.example"}}
+{"event_id": "evt_8be0dd6213", "customer_id": "C02369", "op": "update", "changed_at": "2026-03-02T14:07:57Z", "data": {"country": "US", "plan": "BASIC"}}
+{"event_id": "evt_873f26f375", "customer_id": "C00855 ", "op": "update", "changed_at": "2026-03-02T19:53:36+05:45", "data": {"plan": null}}
+{"event_id": "evt_0ba97211e5", "customer_id": "C00959", "op": "update", "changed_at": "2026-03-02T14:11:03Z", "data": {"country": "SG"}}
+{"event_id": "evt_740e76e09a", "customer_id": "C00491", "op": "update", "changed_at": "2026-03-02T14:12:00Z", "data": {"name": "Yusuf   Banerjee"}}
+{"event_id": "evt_c0965437d2", "customer_id": "C02185", "op": "insert", "changed_at": "2026-03-02T14:13:51Z", "data": {"name": "Elena Rahim", "email": "  elena.rahim5@sHOp.example", "country": "US", "plan": "Pro"}}
+{"event_id": "evt_ed92eacd54", "customer_id": "C00816", "op": "update", "changed_at": "2026-03-02T14:13:56Z", "data": {"name": "Noor Vance", "email": "noor.vance82@mail.example"}}
+{"event_id": "evt_c28300c894", "customer_id": "C01957", "op": "UPDATE", "changed_at": "2026-03-02T14:13:10+00:00", "data": {"email": "wen.rahim67@example.com"}}
+{"event_id": "evt_309f990929", "customer_id": "C01707", "op": "update", "changed_at": 1772460863000, "data": {"email": "grace.kowal38@shop.example"}}
+{"event_id": "evt_5a892412fa", "customer_id": "C01292", "op": "update", "changed_at": "2026-03-02T23:15:15+09:00", "data": {"country": "FR"}}
+{"event_id": "evt_d1234ec219", "customer_id": "C01543", "op": "insert", "changed_at": "2026-03-01T21:13:16Z", "data": {"name": "Wen Petrov", "email": "wen.petrov74@shop.example", "country": "SG", "plan": "basic"}}
+{"event_id": "evt_869cea18b2", "customer_id": "C01593", "op": "update", "changed_at": "2026-03-02T19:46:36+05:30", "data": {"name": "Tara Kowal"}}
+{"event_id": "evt_ade21e1687", "customer_id": "C00286", "op": "update", "changed_at": "2026-03-02T14:15:34Z", "data": {"country": "AU", "plan": "free"}}
+{"event_id": "evt_c860a4eb23", "customer_id": "C00618", "op": "update", "changed_at": "2026-03-02T14:16:37Z", "data": {"name": "Sam Okafor"}}
+{"event_id": "evt_fb9935380a", "customer_id": "C01979", "op": "update", "changed_at": "2026-03-02T14:16:46Z", "data": {"email": "EleNa.peTrOv6@mAIl.example ", "country": "US"}}
+{"event_id": "evt_bf2c8203a1", "customer_id": "C01276", "op": "update", "changed_at": 1772461042000, "data": {"plan": "free", "email": "FarId.IYer17@ExAmple.Com"}}
+{"event_id": "evt_b95f967298", "customer_id": "C00535", "op": "update", "changed_at": "2026-03-02T19:48:16+05:30", "data": {"name": "Ben Lindqvist"}}
+{"event_id": "evt_9f3f23d0e5", "customer_id": "C02298", "op": "update", "changed_at": 1772461265000, "data": {"email": "mira.whitby31@example.com"}}
+{"event_id": "evt_8b7dbb19ab", "customer_id": "C00491", "op": "update", "changed_at": 1772461405000, "data": {"name": "Asha Vance"}}
+{"event_id": "evt_2fe7a3811b", "customer_id": "C01954", "op": "update", "changed_at": "2026-03-02T14:25:19Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_cc8be79626", "customer_id": "C01911", "op": "UPDATE", "changed_at": "2026-03-02T14:25:30Z", "data": {"plan": "enterprise", "country": "FR", "email": "yusuf.lindqvist34@example.com"}}
+{"event_id": "evt_4c4ac4c7fd", "customer_id": "C00877", "op": "insert", "changed_at": "2026-03-02T14:26:09Z", "data": {"name": "Elena Laurent", "email": "elena.laurent2@corp.example", "plan": "BASIC  "}}
+{"event_id": "evt_d23cf23717", "customer_id": "C00740", "op": "update", "changed_at": "2026-03-02T19:56:34+05:30", "data": {"name": "Carla Sato"}}
+{"event_id": "evt_9742eceb3f", "customer_id": "C01031", "op": "update", "changed_at": "2026-03-02T14:26:48Z", "data": {"name": "Ben Mbeki"}}
+{"event_id": "evt_93d301a5df", "customer_id": "C01275", "op": "update", "changed_at": "2026-03-02T19:57:53+05:30", "data": {"name": "Quinn Castell"}}
+{"event_id": "evt_9ae4692612", "customer_id": "C01839", "op": "update", "changed_at": "2026-03-02T14:28:23Z", "data": {"country": "DE", "plan": " enterprise "}}
+{"event_id": "evt_726f9ec866", "customer_id": "C01101", "op": "insert", "changed_at": 1772461741000, "data": {"name": "Kavya Castell", "email": "kavya.castell30@corp.example", "country": "FR", "plan": "free"}}
+{"event_id": "evt_1ae5dc2ccc", "customer_id": "C01628", "op": "update", "changed_at": 1772461739000, "data": {"email": "dev.mbeki73@example.com"}}
+{"event_id": "evt_2264e28219", "customer_id": "C01096", "op": "update", "changed_at": "2026-03-02T14:30:05Z", "data": {"country": "Sg", "plan": "enterprise"}}
+{"event_id": "evt_e6b931d81b", "customer_id": "C00857", "op": "update", "changed_at": "2026-03-02T14:31:43Z", "data": {"country": "GB"}}
+{"event_id": "evt_4684de3882", "customer_id": "C02160", "op": "update", "changed_at": "2026-03-02T14:32:51Z", "data": {"name": "  Wen Sato"}}
+{"event_id": "evt_75884ace9a", "customer_id": "C01585", "op": "update", "changed_at": "2026-03-02T14:35:09Z", "data": {"plan": "free", "country": " IN", "email": "dev.rahim54@shop.example"}}
+{"event_id": "evt_6f4d5b884c", "customer_id": "C01538", "op": "update", "changed_at": "2026-03-02T14:34:35Z", "data": {"email": "grace.ferreira79@mail.example"}}
+{"event_id": "evt_83d04e7c80", "customer_id": "C02290", "op": "update", "changed_at": "2026-03-02T20:06:26+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_1e90b4694e", "customer_id": "C01259", "op": "update", "changed_at": "2026-03-02T14:38:26Z", "data": {"name": "Rosa   Mbeki"}}
+{"event_id": "evt_a28d5ca346", "customer_id": "C00938", "op": "insert", "changed_at": "2026-03-02T14:37:44Z", "data": {"name": "Kavya Laurent", "email": "kavya.laurent60@mail.example", "country": "AE", "plan": "pro"}}
+{"event_id": "evt_4bcd20a84c", "customer_id": "C00374", "op": "update", "changed_at": "2026-03-02T20:08:42+05:30", "data": {"country": "fr"}}
+{"event_id": "evt_d4e605483d", "customer_id": "C01530", "op": "update", "changed_at": "2026-03-02T14:41:37Z", "data": {"email": "  NOoR.sAtO24@maIl.Example"}}
+{"event_id": "evt_6e1d346883", "customer_id": "C01856", "op": "update", "changed_at": "2026-03-02T14:41:40Z", "data": {"country": "AE", "plan": "basic"}}
+{"event_id": "evt_713ecfd8d2", "customer_id": "C02166", "op": "update", "changed_at": "2026-03-02T14:47:30Z", "data": {"country": "FR", "email": "ines.castell93@example.com"}}
+{"event_id": "evt_cd4c1aef46", "customer_id": "c90021", "op": "update", "changed_at": "2026-03-02T14:44:54Z", "data": {"email": "uma.laurent84@example.com"}}
+{"event_id": "evt_23c4a9c7ed", "customer_id": "C01981", "op": "update", "changed_at": "2026-03-02T14:47:42Z", "data": {"country": " US"}}
+{"event_id": "evt_405ab8c638", "customer_id": "C00702", "op": "update", "changed_at": "2026-03-02T14:51:07Z", "data": {"email": "   "}}
+{"event_id": "evt_dfca1b7ad1", "customer_id": "C01179", "op": "update", "changed_at": "2026-03-02T15:51:23+01:00", "data": {"country": "in "}}
+{"event_id": "evt_a7bbeca567", "customer_id": "C00047", "op": "update", "changed_at": "2026-03-02T14:52:29Z", "data": {"name": "Mira Banerjee", "plan": "ENTERPRISE  "}}
+{"event_id": "evt_52c22c9d05", "customer_id": "C02393", "op": "update", "changed_at": "2026-03-02T20:22:35+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_cef914d911", "customer_id": "C00592", "op": "update", "changed_at": "2026-03-02T14:53:04Z", "data": {"plan": "basic"}}
+{"event_id": "evt_803926d304", "customer_id": "C00592", "op": "update", "changed_at": "2026-03-02T18:24:28+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_c2fd35cebc", "customer_id": "C01040", "op": "update", "changed_at": "2026-03-02T20:23:22+05:30", "data": {"email": "ben.sato41@corp.example"}}
+{"event_id": "evt_024633ea2f", "customer_id": "C00526", "op": "update", "changed_at": "2026-03-02T14:53:25Z", "data": {"email": "quinn.petrov68@mail.example"}}
+{"event_id": "evt_89c6fbc628", "customer_id": "C01449", "op": "update", "changed_at": "2026-03-02T14:53:28Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_4b475aa825", "customer_id": "C02354", "op": "update", "changed_at": "2026-03-02T10:53:42-04:00", "data": {"email": "elena.marlowe31@corp.example", "plan": "pro"}}
+{"event_id": "evt_c9ab15bd43", "customer_id": "C00292", "op": "insert", "changed_at": "2026-03-02T14:57:00Z", "data": {"name": "Elena Iyer ", "email": " elENA.IyeR81@cORp.eXaMplE  ", "country": "de", "plan": "pro"}}
+{"event_id": "evt_470fd11745", "customer_id": "C01410", "op": "update", "changed_at": "2026-03-02T14:56:11Z", "data": {"plan": "pro"}}
+{"event_id": "evt_33bf4ff315", "customer_id": "C00691", "op": "update", "changed_at": "2026-03-02T15:58:42+01:00", "data": {"name": "Farid Laurent"}}
+{"event_id": "evt_f650af5264", "customer_id": "C02377", "op": "update", "changed_at": "2026-03-02T20:28:49+05:30", "data": {"email": "sam.ferreira23@mail.example"}}
+{"event_id": "evt_71c05cdbdd", "customer_id": "C02026", "op": "update", "changed_at": "2026-03-02T20:29:39+05:30", "data": {"email": "dev.banerjee17@example.com"}}
+{"event_id": "evt_db18c49bb0", "customer_id": "C00889", "op": "update", "changed_at": "2026-03-02T20:30:38+05:30", "data": {"plan": "free", "email": "asha.thorne67@corp.example"}}
+{"event_id": "evt_ab53076f84", "customer_id": "C01044", "op": "update", "changed_at": "2026-03-02T20:31:50+05:30", "data": {"name": "Mira Iyer"}}
+{"event_id": "evt_4b6f56e3ec", "customer_id": "C01636", "op": "update", "changed_at": "2026-03-02T15:01:31Z", "data": {"name": "Quinn Hale"}}
+{"event_id": "evt_34cb45c2ae", "customer_id": "C00067", "op": "update", "changed_at": "2026-03-02T15:10:39Z", "data": {"plan": "free", "country": "fr "}}
+{"event_id": "evt_72cdf2d7ca", "customer_id": "C00881", "op": "update", "changed_at": "2026-03-02T15:11:44Z", "data": {"plan": "PRO  "}}
+{"event_id": "evt_55f3c95505", "customer_id": "C02196", "op": "update", "changed_at": "2026-03-02T15:14:52Z", "data": {"name": "Carla Marlowe"}}
+{"event_id": "evt_749aaedacb", "customer_id": "C01907", "op": "update", "changed_at": "2026-03-02T16:15:29+01:00", "data": {"name": "Asha Marlowe", "country": "IN"}}
+{"event_id": "evt_f78fce839b", "customer_id": "C01006", "op": "update", "changed_at": "2026-03-02T08:16:23-07:00", "data": {"name": "Hiro   Rahim"}}
+{"event_id": "evt_3bf5517645", "customer_id": "C00805", "op": "delete", "changed_at": "2026-03-02T15:16:41Z", "data": {"plan": "pro"}}
+{"event_id": "evt_e45defcedd", "customer_id": "C00083", "op": "update", "changed_at": "2026-03-02T15:17:39Z", "data": {"plan": " basic ", "country": "DE"}}
+{"event_id": "evt_a3e47ea284", "customer_id": "C01594", "op": "update", "changed_at": "2026-03-02T15:17:55Z", "data": {"plan": "Basic"}}
+{"event_id": "evt_46fd9d153d", "customer_id": "C02323", "op": "update", "changed_at": "2026-03-02T15:20:28Z", "data": {"country": "DE", "name": "Quinn Okafor"}}
+{"event_id": "evt_1aca93a340", "customer_id": "C00247", "op": "update", "changed_at": "2026-03-02T15:19:52Z", "data": {"email": null}}
+{"event_id": "evt_c36d50ab86", "customer_id": "C01169", "op": "update", "changed_at": "2026-03-02T15:21:25Z", "data": {"plan": "pro"}}
+{"event_id": "evt_178953878e", "customer_id": "C00100", "op": "update ", "changed_at": "2026-03-02T15:22:25Z", "data": {"email": "carla.okafor94@shop.example"}}
+{"event_id": "evt_4f51c0d8bf", "customer_id": "C01906", "op": "update", "changed_at": "2026-03-02T16:22:36+01:00", "data": {"name": "Tara Banerjee"}}
+{"event_id": "evt_3e06049715", "customer_id": "C02054", "op": "update", "changed_at": "2026-03-02T20:57:57+05:30", "data": {"name": "Sam Vance"}}
+{"event_id": "evt_7522e8f94c", "customer_id": " C01525", "op": "update", "changed_at": "2026-03-02T15:28:43Z", "data": {"country": "IN", "name": "Asha Ferreira"}}
+{"event_id": "evt_4316f0d022", "customer_id": "C01585", "op": "update", "changed_at": 1772465390000, "data": {"country": "AE"}}
+{"event_id": "evt_bdffbc7701", "customer_id": "C02021", "op": "update", "changed_at": "2026-03-02T15:30:47Z", "data": {"country": "IN", "plan": "free", "email": "jonas.okafor64@mail.example"}}
+{"event_id": "evt_da7055f933", "customer_id": "C00569", "op": "update", "changed_at": "2026-03-02T15:31:25Z", "data": {"plan": "pro"}}
+{"event_id": "evt_2d37a96910", "customer_id": "C02114", "op": "update", "changed_at": "2026-03-02T16:31:56+01:00", "data": {"country": "FR"}}
+{"event_id": "evt_d9103a5287", "customer_id": "C02002", "op": "update", "changed_at": "2026-03-02T21:02:21+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_753fcf2ffb", "customer_id": "C00286", "op": "update", "changed_at": "2026-03-02T16:32:52+01:00", "data": {"name": "Noor Quade", "plan": "pro"}}
+{"event_id": "evt_7090b9e7ef", "customer_id": "C01423", "op": "update", "changed_at": "2026-03-02T21:17:56+05:45", "data": {"plan": "Basic"}}
+{"event_id": "evt_84ba47624a", "customer_id": "C00033", "op": "insert", "changed_at": "2026-03-02T15:33:38Z", "data": {"name": "Grace Iyer", "email": "  grAce.iyEr80@mail.exAMple", "country": "AU", "plan": "free"}}
+{"event_id": "evt_e771c3b17b", "customer_id": "C00537", "op": "insert", "changed_at": "2026-03-02T21:05:58+05:30", "data": {"name": "Victor Sato", "email": "VIctor.sato16@EXamplE.com ", "plan": "pro"}}
+{"event_id": "evt_136638a4fd", "customer_id": "C01668", "op": "update", "changed_at": "2026-03-02T15:36:27Z", "data": {"name": "Ines Quade"}}
+{"event_id": "evt_e2a5090506", "customer_id": "C00998", "op": "update", "changed_at": "2026-03-02T15:37:11Z", "data": {"name": "Hiro Iyer"}}
+{"event_id": "evt_47a3a27f19", "customer_id": "c01533", "op": "update", "changed_at": "2026-03-02T15:42:30Z", "data": {"name": "  Uma Iyer"}}
+{"event_id": "evt_58ba5d3803", "customer_id": "C00691", "op": "update", "changed_at": "2026-03-02T15:42:52Z", "data": {"email": "  farid.lAurent11@shop.exAmPle", "plan": "basic"}}
+{"event_id": "evt_850c8a51ac", "customer_id": "C00062", "op": "update", "changed_at": "2026-03-02T21:12:55+05:30", "data": {"country": "fr "}}
+{"event_id": "evt_58d3c74fc9", "customer_id": "C01568", "op": "update", "changed_at": "2026-03-02T21:13:01+05:30", "data": {"name": "Tara Mbeki"}}
+{"event_id": "evt_13ad1039a7", "customer_id": "C02040", "op": "update", "changed_at": "2026-03-02T15:45:53Z", "data": {"email": "sam.mbeki42@shop.example", "name": "Quinn Petrov"}}
+{"event_id": "evt_fee02ed35b", "customer_id": "C90016", "op": "update", "changed_at": "2026-03-02T15:46:57Z", "data": {"plan": "free"}}
+{"event_id": "evt_7c59232b49", "customer_id": "C01282", "op": "update", "changed_at": "2026-03-02T21:17:11+05:30", "data": {"name": "Jonas Rahim"}}
+{"event_id": "evt_80d77cea52", "customer_id": "C01902", "op": "insert", "changed_at": "2026-03-02T21:17:48+05:30", "data": {"name": "Uma Rahim", "email": "uma.rahim42@example.com", "country": "US", "plan": "FREE  "}}
+not json at all
+{"event_id": "evt_1f27ef2921", "customer_id": "C01981", "op": "update", "changed_at": "2026-03-01T06:04:29Z", "data": {"country": "De"}}
+{"event_id": "evt_847a2646ba", "customer_id": "C01038", "op": "insert", "changed_at": "2026-03-02T15:50:44Z", "data": {"name": "Yusuf Laurent", "email": "yusuf.laurent34@corp.example", "country": "Fr", "plan": "free"}}
+{"event_id": "evt_cc9630f91b", "customer_id": "C01748", "op": "update", "changed_at": "2026-03-02T08:52:16-07:00", "data": {"country": "Au"}}
+{"event_id": "evt_d0ebb840cc", "customer_id": "C01046", "op": "update", "changed_at": 1772466738000, "data": {"country": "AU", "plan": "free"}}
+{"event_id": "evt_370d20fe44", "customer_id": "C01923", "op": "insert", "changed_at": "2026-03-02T15:53:12Z", "data": {"name": "Victor Petrov", "email": " viCtor.PeTrov90@mail.eXaMplE  ", "country": "IN", "plan": "enterprise"}}
+{"event_id": "evt_943afb9976", "customer_id": "C00959", "op": "update", "changed_at": 1772466995000, "data": {"plan": "pro", "name": "Elena Laurent"}}
+{"event_id": "evt_ed5213387e", "customer_id": "C02387", "op": "insert", "changed_at": "2026-03-02T15:57:12Z", "data": {"name": "Jonas Okafor", "email": "jonas.okafor65@corp.example", "country": "DE", "plan": "basic"}}
+{"event_id": "evt_a851447ef8", "customer_id": "C00673", "op": "update", "changed_at": "2026-03-02T15:58:53Z", "data": {"name": "Carla Okafor"}}
+{"event_id": "evt_5967e55a4f", "customer_id": "C00745", "op": "insert", "changed_at": "2026-03-01T20:13:43Z", "data": {"name": "  Ben Petrov", "email": " ben.PetRoV77@sHop.exAmPlE  ", "country": "US", "plan": "basic"}}
+{"event_id": "evt_7444c58ec4", "customer_id": "C01258", "op": "update", "changed_at": "2026-03-02T16:00:35Z", "data": {"country": "IN"}}
+{"event_id": "evt_e7d1b12d06", "customer_id": "C01534", "op": "update", "changed_at": "2026-03-02T16:00:39Z", "data": {"name": "Ines Novak"}}
+{"event_id": "evt_e9d743a2d3", "customer_id": "C01071", "op": "update", "changed_at": "2026-03-02T21:30:57+05:30", "data": {"country": "GB"}}
+{"event_id": "evt_b03716e0d1", "customer_id": "C00286", "op": "update", "changed_at": "2026-03-02T21:33:46+05:30", "data": {"country": " DE"}}
+{"event_id": "evt_7ec644b596", "customer_id": "C00198", "op": "update", "changed_at": "2026-03-02T21:33:59+05:30", "data": {"country": "FR", "name": "Kavya Castell"}}
+{"event_id": "evt_4a50a17525", "customer_id": "C00035", "op": "insert", "changed_at": "2026-03-02T17:06:16+01:00", "data": {"name": "Asha Laurent", "email": "asha.laurent7@mail.example", "country": "US", "plan": " basic "}}
+{"event_id": "evt_9de66d1fa5", "customer_id": "C01247", "op": "update", "changed_at": "2026-03-02T21:37:22+05:30", "data": {"email": "noor.vance93@mail.example"}}
+{"event_id": "evt_d16bf2bb7f", "customer_id": "C01947", "op": "insert", "changed_at": "2026-03-02T21:38:09+05:30", "data": {"name": "Ines Iyer", "email": "ines.iyer56@shop.example", "country": "DE", "plan": "free"}}
+{"event_id": "evt_5fc0fe60ad", "customer_id": "C01889", "op": "update", "changed_at": "2026-03-02T16:08:18Z", "data": {"plan": "enterprise", "email": "mira.marlowe74@shop.example"}}
+{"event_id": "evt_5a24df1778", "customer_id": "C00868", "op": "update", "changed_at": "2026-03-02T21:38:30+05:30", "data": {"country": "in"}}
+{"event_id": "evt_9e3b8e25a8", "customer_id": "C00803", "op": "update", "changed_at": "2026-03-02T21:38:40+05:30", "data": {"name": "Carla Dunmore", "plan": "Basic"}}
+{"event_id": "evt_793bd3fdc8", "customer_id": "C00428", "op": "update", "changed_at": "2026-03-02T21:38:46+05:30", "data": {"country": " IN"}}
+{"event_id": "evt_44ed4c688f", "customer_id": "C00176", "op": "insert", "changed_at": "2026-03-02T16:09:04Z", "data": {"name": "Rosa Hale", "email": "rosa.hale35@corp.example", "country": "US", "plan": "pro"}}
+{"event_id": "evt_ebcbbb5254", "customer_id": "C01947", "op": "update", "changed_at": "2026-03-02T16:11:19Z", "data": {"name": "Omar Novak"}}
+{"event_id": "evt_8950ced6a4", "customer_id": "C01253", "op": "update", "changed_at": "2026-03-02T21:39:58+05:30", "data": {"plan": "enterprise", "email": "ines.mbeki84@shop.example"}}
+{"event_id": "evt_39e2291174", "customer_id": "C00890", "op": "update", "changed_at": "2026-03-02T16:13:57Z", "data": {"email": "sam.quade88@corp.example"}}
+{"event_id": "evt_257b9a345a", "customer_id": "C01729", "op": "insert", "changed_at": "2026-03-02T16:14:38Z", "data": {"name": "Quinn   Quade", "email": "quinn.quade79@example.com", "country": "AU", "plan": "enterprise"}}
+{"event_id": "evt_842d70a131", "customer_id": "C01981", "op": "update", "changed_at": "2026-03-02T16:15:06Z", "data": {"country": "GB"}}
+{"event_id": "evt_dfa5e40f3e", "customer_id": "C01124", "op": "insert", "changed_at": "2026-03-01T16:57:34Z", "data": {"name": "Priya Dunmore", "email": "priya.dunmore88@shop.example", "country": "IN", "plan": "free"}}
+{"event_id": "evt_47f63f6cd4", "customer_id": "C00586", "op": "update", "changed_at": "2026-03-02T16:15:08Z", "data": {"email": "victor.banerjee79@corp.example"}}
+{"event_id": "evt_75c366fb83", "customer_id": "C02394", "op": "update", "changed_at": "2026-03-02T16:15:46Z", "data": {"country": "AU"}}
+{"event_id": "evt_78cfa830c7", "customer_id": "C02091", "op": "update", "changed_at": "2026-03-02T21:47:07+05:30", "data": {"email": "liam.okafor24@corp.example"}}
+{"event_id": "evt_323eb9df6d", "customer_id": "C00622", "op": "update", "changed_at": "2026-03-02T21:49:42+05:30", "data": {"country": "SG", "email": "ben.dunmore40@mail.example"}}
+{"event_id": "evt_f4aeb360dd", "customer_id": "C01642", "op": "update", "changed_at": "2026-03-02T16:20:19Z", "data": {"plan": "enterprise", "email": "ines.quade82@example.com"}}
+{"event_id": "evt_04a3ac8fc4", "customer_id": "C01330", "op": "update", "changed_at": "2026-03-02T21:51:50+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_80eac6c571", "customer_id": "C00690", "op": "update", "changed_at": "2026-03-02T16:23:57Z", "data": {"plan": "basic", "name": "Elena Quade"}}
+{"event_id": "evt_2548aa559d", "customer_id": "C01228", "op": "update", "changed_at": "2026-03-02T16:24:01Z", "data": {"country": "GB"}}
+{"event_id": "evt_9b8936ec64", "customer_id": "C00943", "op": "update", "changed_at": "2026-03-02T21:55:21+05:30", "data": {"plan": "basic", "email": "uma.marlowe15@shop.example"}}
+{"event_id": "evt_a46656fde1", "customer_id": "C01799", "op": "insert", "changed_at": "2026-03-02T21:57:07+05:30", "data": {"name": "Noor Vance", "email": "noor.vance70@shop.example", "country": "de", "plan": "enterprise"}}
+{"event_id": "evt_dd006286c1", "customer_id": "C01035", "op": "update", "changed_at": "2026-03-02T03:45:50Z", "data": {"plan": "pro"}}
+{"event_id": "evt_09ffc981fd", "customer_id": "C01057", "op": "update", "changed_at": "2026-03-02T21:57:26+05:30", "data": {"email": "dev.cAstell62@mAIl.exaMplE"}}
+{"event_id": "evt_5afeb7cac1", "customer_id": "C00004", "op": "insert", "changed_at": "2026-03-01T05:39:22+01:00", "data": {"name": "Carla Laurent", "email": "carla.laurent13@example.com", "country": "GB", "plan": "PRO"}}
+{"event_id": "evt_d303aa3a6c", "customer_id": "C00073", "op": "update", "changed_at": "2026-03-02T21:57:33+05:30", "data": {"plan": "ENTERPRISE  "}}
+{"event_id": "evt_828074cca8", "customer_id": "C00541", "op": "update", "changed_at": "2026-03-02T16:30:16Z", "data": {"email": "priya.ferreira87@shop.example"}}
+{"event_id": "evt_e449c99fbe", "customer_id": "C02342", "op": "update", "changed_at": "2026-03-02T16:30:19Z", "data": {"name": "Rosa Mbeki", "email": "rosa.mbeki35@example.com"}}
+{"event_id": "evt_4e5c23626d", "customer_id": "C00350", "op": "update", "changed_at": "2026-03-02T22:09:29+05:30", "data": {"email": "farid.ferreira14@mail.example", "country": "FR"}}
+{"event_id": "evt_9529b7d9ce", "customer_id": "C00545", "op": "update", "changed_at": "2026-03-02T22:08:51+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_75f7bb231b", "customer_id": "C02271", "op": "update", "changed_at": "2026-03-02T22:09:52+05:30", "data": {"name": "Liam Whitby", "plan": "pro"}}
+{"event_id": "evt_7f0c9b46d2", "customer_id": "C00548", "op": "update", "changed_at": "2026-03-02T22:11:03+05:30", "data": {"plan": "Pro"}}
+{"event_id": "evt_9f513e8342", "customer_id": "C00520", "op": "update", "changed_at": "2026-03-02T16:45:26Z", "data": {"country": "Fr"}}
+{"event_id": "evt_44508a6240", "customer_id": "C01590", "op": "update", "changed_at": "2026-03-02T16:47:16+00:00", "data": {"country": "DE"}}
+{"event_id": "evt_4e6eaaa7e5", "customer_id": "C00277", "op": "update", "changed_at": "2026-03-02T16:48:01Z", "data": {"name": "Sam Laurent"}}
+{"event_id": "evt_496b91bcd0", "customer_id": "C01790", "op": "update", "changed_at": "2026-03-02T22:18:44+05:30", "data": {"country": " GB"}}
+{"event_id": "evt_0f3129281e", "customer_id": "C00239", "op": "update", "changed_at": "2026-03-02T22:18:59+05:30", "data": {"country": "FR"}}
+{"event_id": "evt_4348e3c86c", "customer_id": "C00559", "op": "update", "changed_at": "2026-03-02T16:49:13Z", "data": {"email": " rosA.novak61@sHop.example  "}}
+{"event_id": "evt_fb181722fc", "customer_id": "C01468", "op": "update", "changed_at": "2026-03-02T16:49:31Z", "data": {"name": "Jonas Ferreira"}}
+{"event_id": "evt_e91d3a9802", "customer_id": "C02062", "op": "update", "changed_at": "2026-03-02T16:50:10Z", "data": {"name": "Mira Sato", "country": "DE"}}
+{"event_id": "evt_ea8432c396", "customer_id": "C00441", "op": "update", "changed_at": 1772470253000, "data": {"email": "liam.petrov24@mail.example", "name": "Sam Marlowe"}}
+{"event_id": "evt_a1ef5fd21e", "customer_id": "C02053", "op": "update", "changed_at": "2026-03-02T22:21:14+05:30", "data": {"plan": " enterprise ", "country": "SG", "name": "Grace Laurent"}}
+{"event_id": "evt_9f63dd1793", "customer_id": "C02332", "op": "update", "changed_at": "2026-03-02T16:52:23Z", "data": {"name": "Carla Petrov"}}
+{"event_id": "evt_24f761f3c6", "customer_id": "C01937", "op": "update", "changed_at": 1772470480000, "data": {"plan": "free"}}
+{"event_id": "evt_285f5537c4", "customer_id": "C01943", "op": "update", "changed_at": "2026-03-02T22:25:11+05:30", "data": {"name": "Tara Laurent"}}
+{"event_id": "evt_b83d5b8593", "customer_id": "C01322", "op": "insert", "changed_at": "2026-03-02T09:59:38-07:00", "data": {"name": "Noor Rahim", "email": "noor.rahim18@mail.example", "country": "AU", "plan": "enterprise"}}
+{"event_id": "evt_0c560ce23a", "customer_id": "C00024", "op": "update", "changed_at": "2026-03-02T16:57:34Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_8d4649342c", "customer_id": "C01116", "op": "update", "changed_at": "2026-03-02T17:00:41Z", "data": {"name": "Dev Iyer"}}
+{"event_id": "evt_8b0d5a799c", "customer_id": "C00379", "op": "update", "changed_at": "2026-03-02T22:31:05+05:30", "data": {"email": "quinn.marlowe77@corp.example"}}
+{"event_id": "evt_c0f463f0dd", "customer_id": "C02363", "op": "update", "changed_at": 1772470980000, "data": {"country": "DE"}}
+{"event_id": "evt_17ff41a133", "customer_id": "C00495", "op": "update", "changed_at": "2026-03-02T13:03:51-04:00", "data": {"email": "jonas.marlowe60@example.com", "country": "AE"}}
+{"event_id": "evt_26d83ce1f8", "customer_id": "C01593", "op": "update", "changed_at": "2026-03-02T17:04:43Z", "data": {"plan": "pro", "email": "tara.kowal65@mail.example", "name": "Sam Rahim"}}
+{"event_id": "evt_4106f22c56", "customer_id": "C01131", "op": "update", "changed_at": "2026-03-02T10:06:47-07:00", "data": {"name": "Farid Hale"}}
+{"event_id": "evt_ca234a52b9", "customer_id": "C00045", "op": "update", "changed_at": "2026-03-02T17:05:06Z", "data": {"name": "Kavya Castell"}}
+{"event_id": "evt_bd89f6f683", "customer_id": "C02392", "op": "update", "changed_at": 1772471231000, "data": {"email": "mira.whitby77@mail.example", "name": "Jonas Thorne"}}
+{"event_id": "evt_d8bb7f0ec9", "customer_id": "C00492", "op": "update", "changed_at": "2026-03-02T10:07:59-07:00", "data": {"country": "FR", "email": "yusuf.sato37@mail.example"}}
+{"event_id": "evt_7cffd2b64f", "customer_id": "C01567", "op": "update", "changed_at": "2026-03-02T17:08:11Z", "data": {"name": "Wen Kowal"}}
+{"event_id": "evt_1342f2e7bf", "customer_id": "C00513", "op": "update", "changed_at": "2026-03-02T17:08:48Z", "data": {"country": "GB"}}
+{"event_id": "evt_535e893bdb", "customer_id": "C01989", "op": "insert", "changed_at": "2026-03-02T17:08:58Z", "data": {"name": "Farid   Novak", "email": "Farid.novak46@COrp.example", "country": "IN", "plan": "basic"}}
+{"event_id": "evt_5bd58055f9", "customer_id": "C00276", "op": "insert", "changed_at": "2026-03-02T17:10:39Z", "data": {"name": "Dev Dunmore", "email": "dev.dunmore18@shop.example", "country": " US", "plan": " free "}}
+{"event_id": "evt_6886391be3", "customer_id": "C00253", "op": "update", "changed_at": 1772471608000, "data": {"email": "wen.hale52@corp.example"}}
+{"event_id": "evt_50597d01a5", "customer_id": "C02065", "op": "update", "changed_at": "2026-03-02T22:43:34+05:30", "data": {"country": "AU"}}
+{"event_id": "evt_c4369ef658", "customer_id": "C01046", "op": "update", "changed_at": "2026-03-02T17:14:53Z", "data": {"name": "Priya Marlowe", "plan": "basic", "email": "  pRiyA.maRlowe1@example.coM"}}
+{"event_id": "evt_12b86f71cd", "customer_id": "C02261", "op": "update", "changed_at": 1772471730000, "data": {"email": "nOOr.sAto19@ExamplE.Com"}}
+{"event_id": "evt_01303bb62d", "customer_id": "C00994", "op": "update", "changed_at": "2026-03-02T17:16:16Z", "data": {"name": "Quinn Castell "}}
+{"event_id": "evt_4a9ff03881", "customer_id": "C01197", "op": "update", "changed_at": "2026-03-02T17:16:27Z", "data": {"plan": " basic ", "name": "  Mira Castell"}}
+{"event_id": "evt_7f8d4b1bdb", "customer_id": "C01583", "op": "update", "changed_at": 1772471876000, "data": {"country": "IN"}}
+{"event_id": "evt_eb251677fc", "customer_id": "C00324", "op": "update", "changed_at": "2026-03-02T17:18:39Z", "data": {"plan": " basic ", "email": "tara.kowal11@example.com"}}
+{"event_id": "evt_c0f2c8db4a", "customer_id": "C00758", "op": "update", "changed_at": "2026-03-02T17:18:59Z", "data": {"name": "Ines Thorne", "email": " ines.thoRnE70@coRP.exaMplE  "}}
+{"event_id": "evt_040bb7844c", "customer_id": "C00807", "op": "update", "changed_at": "2026-03-02T17:20:30Z", "data": {"plan": "pro"}}
+{"event_id": "evt_f4cfabb2b6", "customer_id": "C00768", "op": "update", "changed_at": "2026-03-02T17:21:14Z", "data": {"name": "Hiro Sato"}}
+{"event_id": "evt_19cf4dc2da", "customer_id": "C00560", "op": "update", "changed_at": "2026-03-02T17:22:59Z", "data": {"country": "SG"}}
+{"event_id": "evt_ce72961a06", "customer_id": "C01441", "op": "insert", "changed_at": "2026-03-02T22:53:17+05:30", "data": {"name": "Ines Mbeki ", "email": "ines.mbeki82@corp.example", "country": "IN", "plan": "pro"}}
+{"event_id": "evt_795da87e05", "customer_id": "C01723", "op": "insert", "changed_at": "2026-03-02T13:24:56-04:00", "data": {"name": "Kavya Laurent", "email": "kavya.laurent12@example.com", "country": "SG", "plan": "enterprise"}}
+{"event_id": "evt_0f7d930d17", "customer_id": "C01780", "op": "update", "changed_at": 1772472313000, "data": {"country": "fr"}}
+{"event_id": "evt_9e51e3ec88", "customer_id": "C01391", "op": "update", "changed_at": "2026-03-02T22:55:16+05:30", "data": {"name": "Yusuf   Okafor", "email": "yusuf.okafor87@corp.example"}}
+{"event_id": "evt_646a164451", "customer_id": "C00874", "op": "delete", "changed_at": "2026-03-02T22:56:05+05:30"}
+{"event_id": "evt_4d68fbc2f5", "customer_id": "C02274", "op": "update", "changed_at": "2026-03-02T17:27:28Z", "data": {"plan": "basic"}}
+{"event_id": "evt_7bd891540d", "customer_id": "C01365", "op": "update", "changed_at": "2026-03-02T17:29:00Z", "data": {"name": "Hiro Whitby"}}
+{"event_id": "evt_9011c642cd", "customer_id": "C02051", "op": "update", "changed_at": "2026-03-02T13:31:56-04:00", "data": {"name": "Dev Quade"}}
+{"event_id": "evt_177b4a2dbc", "customer_id": "C01580", "op": "insert", "changed_at": "2026-03-02T17:33:38Z", "data": {"name": "Omar Banerjee", "email": " omAR.banErjee17@mail.eXamPlE  ", "country": "gb", "plan": "pro"}}
+{"event_id": "evt_80e7fd8047", "customer_id": "C01989", "op": "update", "changed_at": "2026-03-02T23:03:40+05:30", "data": {"plan": "FREE  "}}
+{"event_id": "evt_966b792799", "customer_id": "C00977", "op": "update", "changed_at": 1772472931000, "data": {"email": "uma.quade92@corp.example"}}
+{"event_id": "evt_1b0ed43233", "customer_id": "C00057", "op": "insert", "changed_at": "2026-03-02T17:35:20Z", "data": {"name": "Omar Quade", "email": "omar.qUAde38@mAil.ExamPle", "country": "au", "plan": "free"}}
+{"event_id": "evt_628d85e263", "customer_id": "C01387", "op": "update", "changed_at": "2026-03-02T17:35:47Z", "data": {"name": "Ben Ferreira", "email": "ben.ferREira95@coRp.ExaMPle "}}
+{"event_id": "evt_0f75da50ad", "customer_id": "C02201", "op": "update", "changed_at": "2026-03-02T17:37:36Z", "data": {"country": "SG"}}
+{"event_id": "evt_abc82d8b7e", "customer_id": "C01751", "op": "update", "changed_at": "2026-03-01T17:46:34Z", "data": {"name": "Ben Dunmore", "plan": "free"}}
+{"event_id": "evt_8a0bc7bcf1", "customer_id": "C01365", "op": "update", "changed_at": "2026-03-02T17:41:47Z", "data": {"plan": "ENTERPRISE"}}
+{"event_id": "evt_96f4871ef9", "customer_id": "C01046", "op": "update", "changed_at": "2026-03-02T17:42:27Z", "data": {"country": "SG"}}
+{"event_id": "evt_b391b2cfa5", "customer_id": "C01442", "op": "update", "changed_at": "2026-03-02T23:52:46Z", "data": {"country": "us "}}
+{"event_id": "evt_5e94f5d9d0", "customer_id": "C01150", "op": "update", "changed_at": "2026-03-02T17:43:02Z", "data": {"email": "jonas.ferreira54@example.com"}}
+{"event_id": "evt_1991c80140", "customer_id": "C01773", "op": "update", "changed_at": "2026-03-02T23:13:39+05:30", "data": {"plan": "enterprise", "email": "rosa.lindqvist59@corp.example"}}
+{"event_id": "evt_d108904c12", "customer_id": "C01096", "op": "update", "changed_at": "2026-03-03T02:43:45+09:00", "data": {"name": "Tara   Banerjee"}}
+{"event_id": "evt_f3cc129283", "customer_id": "C00592", "op": "update", "changed_at": "2026-03-02T17:45:01Z", "data": {"name": "Priya Petrov", "country": "US"}}
+{"event_id": "evt_4f8216b343", "customer_id": "C01533", "op": "delete", "changed_at": "2026-03-02T17:45:06Z", "data": {"plan": "basic"}}
+{"event_id": "evt_fb5fe074ed", "customer_id": "C01945", "op": "update", "changed_at": "2026-03-02T17:46:23Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_de7ad845a6", "customer_id": "C00229", "op": "insert", "changed_at": "2026-03-02T00:55:50Z", "data": {"name": "Ines Vance", "email": "ines.vance49@corp.example", "country": "Us", "plan": "BASIC  "}}
+{"event_id": "evt_f18b6fd0f0", "customer_id": "C00977", "op": "update", "changed_at": 1772473836000, "data": {"country": "FR"}}
+{"event_id": "evt_c65c4f6988", "customer_id": "C00700", "op": "update", "changed_at": "2026-03-02T17:50:52Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_9131f85d1d", "customer_id": "C00131", "op": "update", "changed_at": "2026-03-02T23:24:13+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_58c1669cba", "customer_id": "C01148", "op": "update", "changed_at": "2026-03-02T17:57:48Z", "data": {"plan": "basic", "country": "IN", "name": "Dev Rahim"}}
+{"event_id": "evt_1a9d318e9d", "customer_id": "C01511", "op": "update", "changed_at": "2026-03-02T23:29:59+05:30", "data": {"email": " PrIya.mArlowe9@CorP.exAMple  "}}
+{"event_id": "evt_f1a990b86d", "customer_id": "C00863", "op": "update", "changed_at": "2026-03-02T18:02:41Z", "data": {"plan": "pro"}}
+{"event_id": "evt_4707aec4f7", "customer_id": "C00661", "op": "update", "changed_at": "2026-03-02T19:03:16+01:00", "data": {"name": "Tara Whitby"}}
+{"event_id": "evt_26a846d512", "customer_id": "C01135", "op": "update", "changed_at": "2026-03-02T23:36:54+05:30", "data": {"email": "omar.ferreira31@mail.example", "name": "Hiro Banerjee"}}
+{"event_id": "evt_00bdbea2f2", "customer_id": "C00583", "op": "update", "changed_at": "2026-03-02T18:11:20Z", "data": {"email": "grace.novak67@shop.example"}}
+{"event_id": "evt_b8fe438301", "customer_id": "C00307", "op": "update", "changed_at": "2026-03-02T23:42:02+05:30", "data": {"email": "  GraCe.VANcE76@corP.eXample", "plan": "enterprise"}}
+{"event_id": "evt_bca9765e59", "customer_id": "C00235 ", "op": "update", "changed_at": "2026-03-02T18:12:00Z", "data": {"email": "dev.rahim75@example.com"}}
+{"event_id": "evt_617ecef362", "customer_id": "C02390", "op": "update", "changed_at": "2026-03-02T23:42:14+05:30", "data": {"country": "SG"}}
+{"event_id": "evt_a5baf1abaf", "customer_id": "C00197", "op": "insert", "changed_at": "2026-03-02T23:45:34+05:30", "data": {"name": "Kavya Novak", "email": "kavya.novak30@shop.example", "country": "FR", "plan": "enterprise"}}
+{"event_id": "evt_0ec46a4f67", "customer_id": "C01568", "op": "update", "changed_at": "2026-03-02T23:42:17+05:30", "data": {"country": "FR"}}
+{"event_id": "evt_ac2c17473c", "customer_id": "C00276", "op": "update", "changed_at": "2026-03-02T18:17:12Z", "data": {"email": "dev.dunmore1@mail.example", "name": "Sam Ferreira", "country": " FR"}}
+{"event_id": "evt_ba1f73fba9", "customer_id": "C02124", "op": "update", "changed_at": "2026-03-02T23:47:49+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_aff59dc7ca", "customer_id": "C01323", "op": "update", "changed_at": "2026-03-02T18:20:22Z", "data": {"country": "DE", "name": "Rosa Kowal"}}
+{"event_id": "evt_17cca6c362", "customer_id": "C01732", "op": " Insert", "changed_at": "2026-03-02T18:20:44Z", "data": {"name": "Ben Petrov ", "email": "ben.petrov45@example.com", "country": "GB", "plan": "enterprise"}}
+{"event_id": "evt_619424d491", "customer_id": "C01685", "op": "update", "changed_at": "2026-03-02T23:50:44+05:30", "data": {"name": "Quinn Vance"}}
+{"event_id": "evt_ba81586e3e", "customer_id": "C01359", "op": "update", "changed_at": "2026-03-02T18:22:19Z", "data": {"email": "Priya.lindqVisT65@exAmplE.com"}}
+{"event_id": "evt_22e25e4794", "customer_id": "C00645", "op": "update", "changed_at": "2026-03-02T18:24:59Z", "data": {"plan": "BASIC"}}
+{"event_id": "evt_3cf8e49e36", "customer_id": "C01336", "op": "update", "changed_at": "2026-03-02T23:55:20+05:30", "data": {"name": "Omar Banerjee"}}
+{"event_id": "evt_20dc3d7f2a", "customer_id": "C01276", "op": "update", "changed_at": "2026-03-02T18:26:31Z", "data": {"name": "Jonas Whitby", "country": "AU"}}
+{"event_id": "evt_cd9ee9f5b3", "customer_id": "C00103", "op": "update", "changed_at": "2026-03-02T23:57:13+05:30", "data": {"country": "SG"}}
+{"event_id": "evt_bd31472598", "customer_id": "C01031", "op": "update", "changed_at": "2026-03-02T18:27:43Z", "data": {"country": "FR"}}
+{"event_id": "evt_c6ee7f567b", "customer_id": "C01368", "op": "update", "changed_at": "2026-03-02T18:29:35Z", "data": {"plan": "basic"}}
+{"event_id": "evt_da674e6b2c", "customer_id": "C02088", "op": "update", "changed_at": "2026-03-02T18:29:52Z", "data": {"name": "Uma Sato"}}
+{"event_id": "evt_858344b69a", "customer_id": "C00654", "op": "update", "changed_at": "2026-03-02T18:30:01Z", "data": {"country": "US", "plan": "basic"}}
+{"event_id": "evt_740c7736bf", "customer_id": "C00631", "op": "update", "changed_at": "2026-03-03T00:00:05+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_66ae7d419a", "customer_id": "C00339", "op": "update", "changed_at": "2026-03-03T00:00:48+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_f56ed4b93f", "customer_id": "C00997", "op": "update", "changed_at": "2026-03-02T11:32:02-07:00", "data": {"plan": "PRO"}}
+{"event_id": "evt_e4c9087713", "customer_id": "C01592", "op": "insert", "changed_at": "2026-03-02T18:34:58Z", "data": {"name": "Uma Vance", "email": "uma.vance36@corp.example", "country": "GB", "plan": "enterprise"}}
+{"event_id": "evt_a86193bdd6", "customer_id": "C01599", "op": "update", "changed_at": "2026-03-02T11:35:43-07:00", "data": {"name": "Mira Hale"}}
+{"event_id": "evt_3298558585", "customer_id": "C02336", "op": "update", "changed_at": "2026-03-02T18:36:41Z", "data": {"plan": "free"}}
+{"event_id": "evt_ef78c5070a", "customer_id": "C01103", "op": "update", "changed_at": "2026-03-02T18:38:59Z", "data": {"name": "Jonas Petrov", "country": "AE"}}
+{"event_id": "evt_d429656ddb", "customer_id": "C00631", "op": "update", "changed_at": "2026-03-03T03:37:46+09:00", "data": {"email": "quinn.iyer84@shop.example"}}
+{"event_id": "evt_cd3ecf3449", "customer_id": "C01026", "op": "update", "changed_at": "2026-03-03T00:09:38+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_6bc6e383f5", "customer_id": "C01901", "op": "update", "changed_at": "2026-03-03T00:11:26+05:30", "data": {"email": "kavya.mbeki5@mail.example", "name": "Ines Castell"}}
+{"event_id": "evt_70bba4f768", "customer_id": "C00828", "op": "update", "changed_at": "2026-03-02T14:42:35-04:00", "data": {"email": "wen.lindqvist44@corp.example", "country": "FR"}}
+{"event_id": "evt_f987771583", "customer_id": "C01754", "op": "insert", "changed_at": "2026-03-02T11:42:50-07:00", "data": {"name": "Noor   Iyer", "email": "noor.iyer63@shop.example", "country": "AU", "plan": "BASIC"}}
+{"event_id": "evt_c8f1232473", "customer_id": "C00691", "op": "update", "changed_at": 1772476979000, "data": {"plan": "pro"}}
+{"event_id": "evt_756a3e125e", "customer_id": "C01119", "op": "update", "changed_at": "2026-03-03T00:13:05+05:30", "data": {"country": "FR"}}
+{"event_id": "evt_1187f2f939", "customer_id": "C02128", "op": "update", "changed_at": "2026-03-02T18:44:39Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_2de07ffe7a", "customer_id": "C00759", "op": "update", "changed_at": "2026-03-03T00:14:43+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_196865a46a", "customer_id": "C01975", "op": "update", "changed_at": "2026-03-02T18:46:47Z", "data": {"country": "IN"}}
+{"event_id": "evt_df7d089758", "customer_id": "C00496", "op": "update", "changed_at": "2026-03-02T18:48:21Z", "data": {"country": "FR", "name": "Dev Whitby"}}
+{"event_id": "evt_61b7bcd1fa", "customer_id": "C01077", "op": "update", "changed_at": "2026-03-03T00:19:20+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_cefcc58906", "customer_id": "C00877", "op": "update", "changed_at": "2026-03-02T18:50:04Z", "data": {"plan": "free"}}
+{"event_id": "evt_792f3a42a9", "customer_id": "C01268", "op": "update", "changed_at": "2026-03-02T18:50:21Z", "data": {"email": "omar.iyer13@shop.example"}}
+{"event_id": "evt_d7670e8aa4", "customer_id": "C01418", "op": "update", "changed_at": "2026-03-02T14:50:57-04:00", "data": {"email": "farid.kowal12@example.com", "plan": "ENTERPRISE  "}}
+{"event_id": "evt_8194ad55ed", "customer_id": "C00187", "op": "update", "changed_at": "2026-03-02T18:51:12Z", "data": {"name": "Dev Banerjee", "email": "Dev.bANERjEe70@maiL.exaMpLE"}}
+{"event_id": "evt_02af6135fe", "customer_id": "C01161", "op": "update", "changed_at": "2026-03-02T18:51:25Z", "data": {"country": "AE", "name": "Kavya Sato"}}
+{"event_id": "evt_f6478de9bd", "customer_id": "C00372", "op": "update", "changed_at": "2026-03-02T18:51:33Z", "data": {"name": "Victor Sato"}}
+{"event_id": "evt_01f5fe8fab", "customer_id": "C01600", "op": "update", "changed_at": "2026-03-02T18:52:41Z", "data": {"country": "de"}}
+{"event_id": "evt_a4b711947d", "customer_id": "C01797", "op": "update", "changed_at": "2026-03-02T18:52:50Z", "data": {"plan": "basic"}}
+{"event_id": "evt_0b774990af", "customer_id": "C01312", "op": " Update", "changed
+{"event_id": "evt_bb96408b26", "customer_id": "C00358", "op": "update", "changed_at": "2026-03-03T00:22:57+05:30", "data": {"email": "jonas.whitby73@shop.example", "plan": "basic"}}
+{"event_id": "evt_5deb08d6a7", "customer_id": "C01530", "op": "update", "changed_at": "2026-03-03T00:27:34+05:30", "data": {"plan": "FREE"}}
+{"event_id": "evt_34b21e34b9", "customer_id": "C01157", "op": "update", "changed_at": "2026-03-02T18:59:13Z", "data": {"name": "Tara Novak"}}
+{"event_id": "evt_ab35068ae4", "customer_id": "C00909", "op": "update", "changed_at": "2026-03-03T00:28:17+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_2b2eec4453", "customer_id": "C01126", "op": "update", "changed_at": "2026-03-03T00:30:10+05:30", "data": {"country": "IN"}}
+{"event_id": "evt_5ce4f6a03a", "customer_id": "C00359", "op": "update", "changed_at": 1772478136000, "data": {"email": "dev.lindqvist79@mail.example"}}
+{"event_id": "evt_a8699e802c", "customer_id": "C00104", "op": "update", "changed_at": "2026-03-02T19:02:20Z", "data": {"email": "ines.marlowe15@corp.example"}}
+{"event_id": "evt_3bcb429e79", "customer_id": "C02305", "op": "update", "changed_at": "2026-03-02T19:04:59Z", "data": {"plan": "free"}}
+{"event_id": "evt_e6887e896d", "customer_id": "C01832", "op": "update", "changed_at": "2026-03-02T19:05:05Z", "data": {"country": "AE"}}
+{"event_id": "evt_2023492d37", "customer_id": "C00701", "op": "update", "changed_at": "2026-03-02T19:05:02Z", "data": {"plan": "free"}}
+{"event_id": "evt_e3c62e1703", "customer_id": "C01365", "op": "update", "changed_at": "2026-03-02T19:05:09Z", "data": {"plan": "basic"}}
+{"event_id": "evt_2d24d87535", "customer_id": "C01937", "op": "update", "changed_at": "2026-03-02T19:05:47+00:00", "data": {"name": "  Quinn Novak"}}
+{"event_id": "evt_d3b3532489", "customer_id": "C01332", "op": "update", "changed_at": "2026-03-02T19:06:19+00:00", "data": {"name": "Uma Lindqvist"}}
+{"event_id": "evt_fc7a505e07", "customer_id": "C01977", "op": "update", "changed_at": "2026-03-02T19:06:41Z", "data": {"plan": "free"}}
+{"event_id": "evt_742e45b68d", "customer_id": "C00594", "op": "update", "changed_at": "2026-03-02T19:06:42+00:00", "data": {"name": "Tara Castell", "country": "FR"}}
+{"event_id": "evt_f0cd802774", "customer_id": "C02120", "op": "update", "changed_at": "2026-03-03T00:36:47+05:30", "data": {"email": " asha.okaFOR98@exAMplE.cOM  "}}
+{"event_id": "evt_bcb1617d4d", "customer_id": " C01048", "op": "update", "changed_at": "2026-03-02T12:07:17-07:00", "data": {"country": "US", "plan": "pro"}}
+{"event_id": "evt_ae01e38df7", "customer_id": "C00673", "op": "update", "changed_at": "2026-03-03T00:37:28+05:30", "data": {"name": "Jonas Castell", "plan": "basic"}}
+{"event_id": "evt_65724c5284", "customer_id": "C01453", "op": "delete", "changed_at": "2026-03-03T00:37:41+05:30"}
+{"event_id": "evt_04b4391809", "customer_id": "C00964", "op": "update", "changed_at": 1772478570000, "data": {"name": "Mira Novak"}}
+{"event_id": "evt_e89f7b4b45", "customer_id": "C00785", "op": "update", "changed_at": 1772478697000, "data": {"plan": "enterprise"}}
+{"event_id": "evt_9a9e5816b3", "customer_id": "C01204", "op": "update", "changed_at": 1772478581000, "data": {"email": "asha.iyer96@example.com"}}
+{"event_id": "evt_43501323a4", "customer_id": "C00082", "op": "insert", "changed_at": "2026-03-03T00:42:13+05:30", "data": {"name": "Yusuf Kowal", "email": "yusuf.kowal55@shop.example", "country": "DE", "plan": "enterprise"}}
+{"event_id": "evt_14bea9027b", "customer_id": "C02067", "op": "update", "changed_at": "2026-03-02T19:12:33Z", "data": {"email": "asha.thorne66@corp.example"}}
+{"event_id": "evt_18ceb16b43", "customer_id": "C00438", "op": "update", "changed_at": "2026-03-02T19:14:38Z", "data": {"plan": "basic"}}
+{"event_id": "evt_81100fc47b", "customer_id": "c00159", "op": "update", "changed_at": "2026-03-03T00:44:45+05:30", "data": {"country": "us"}}
+{"event_id": "evt_59c786f2f1", "customer_id": "C01637", "op": "update", "changed_at": 1772479042000, "data": {"name": "Noor Iyer"}}
+{"event_id": "evt_3092e3090d", "customer_id": "C01986", "op": "update", "changed_at": "2026-03-02T19:18:28Z", "data": {"email": "uma.novak21@example.com", "name": "Farid Rahim"}}
+{"event_id": "evt_cd830874fe", "customer_id": "C00195", "op": "update", "changed_at": "2026-03-03T00:48:56+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_93935686f8", "customer_id": "C00589", "op": "update", "changed_at": "2026-03-02T19:20:40Z", "data": {"country": "AE", "plan": "basic"}}
+{"event_id": "evt_55f1087316", "customer_id": "C01874", "op": "update", "changed_at": "2026-03-02T19:20:33Z", "data": {"name": "Wen Ferreira"}}
+{"event_id": "evt_b36282b5a0", "customer_id": "C01436", "op": "update", "changed_at": "2026-03-02T19:20:49Z", "data": {"name": "  Grace Sato"}}
+{"event_id": "evt_12860c19fa", "customer_id": "C02194", "op": "delete", "changed_at": "2026-03-02T19:21:05Z"}
+{"event_id": "evt_56d5395c90", "customer_id": " C02332", "op": "update", "changed_at": "2026-03-02T19:21:12+00:00", "data": {"plan": "pro"}}
+{"event_id": "evt_96c635b0e4", "customer_id": "C00820", "op": "update", "changed_at": "2026-03-03T00:52:57+05:30", "data": {"email": "jonas.thorne99@corp.example"}}
+{"event_id": "evt_9a42c9aaee", "customer_id": "C01998", "op": "update", "changed_at": "2026-03-03T00:54:30+05:30", "data": {"country": "AU"}}
+{"event_id": "evt_a196d425db", "customer_id": "C01010", "op": "insert", "changed_at": "2026-03-02T02:44:05+05:30", "data": {"name": "Yusuf Laurent", "email": "yusuf.laurent34@shop.example", "country": "DE", "plan": "free"}}
+{"event_id": "evt_9283339927", "customer_id": "C01674", "op": "update", "changed_at": "2026-03-02T19:25:05Z", "data": {"country": "Us"}}
+{"event_id": "evt_1a8d094571", "customer_id": "C00569", "op": "update", "changed_at": "2026-03-02T19:26:03Z", "data": {"email": "grace.ferreira65@example.com"}}
+{"event_id": "evt_537aabd643", "customer_id": "C02092", "op": "update", "changed_at": "2026-03-02T19:26:05Z", "data": {"country": "fr"}}
+{"event_id": "evt_6df9e70dc9", "customer_id": "C01604", "op": "insert", "changed_at": "2026-03-02T19:26:43Z", "data": {"name": "Kavya Whitby", "email": "kavya.whitby86@shop.example", "country": "SG", "plan": "enterprise"}}
+{"event_id": "evt_8ecd795883", "customer_id": "C00560", "op": "update", "changed_at": "2026-03-02T19:29:47Z", "data": {"name": "Mira Vance"}}
+{"event_id": "evt_4e6daf1472", "customer_id": "C01581", "op": "update", "changed_at": "2026-03-02T19:30:11Z", "data": {"plan": "basic"}}
+{"event_id": "evt_78f83e7930", "customer_id": "C00477", "op": "update", "changed_at": "2026-03-02T19:30:44Z", "data": {"plan": "free"}}
+{"event_id": "evt_a3ab5b7fda", "customer_id": "C01336", "op": "update", "changed_at": "2026-03-02T19:33:10Z", "data": {"plan": "basic"}}
+{"event_id": "evt_8f0e6d3263", "customer_id": "C00861", "op": "insert", "changed_at": "2026-03-03T01:03:33+05:30", "data": {"name": "Hiro Whitby ", "email": "hIro.whitbY27@mail.ExamPle", "country": "SG", "plan": "basic"}}
+{"event_id": "evt_c44700dbe2", "customer_id": "C01694", "op": "update", "changed_at": "2026-03-03T01:03:28+05:30", "data": {"email": "omar.petrov5@shop.example"}}
+{"event_id": "evt_f082797bd5", "customer_id": "C02274", "op": "update", "changed_at": "2026-03-02T19:33:44Z", "data": {"email": "uma.sato49@example.com", "country": "SG"}}
+{"event_id": "evt_742e45b68d", "customer_id": "C00594", "op": "update", "changed_at": "2026-03-02T19:06:42+00:00", "data": {"name": "Tara Castell", "country": "FR"}}
+{"event_id": "evt_14e65c5929", "customer_id": "C00334", "op": "update", "changed_at": "2026-03-03T01:03:59+05:30", "data": {"country": " SG"}}
+{"event_id": "evt_1fdb78ca3a", "customer_id": "C01016", "op": "update", "changed_at": "2026-03-02T19:34:41Z", "data": {"country": "FR"}}
+{"event_id": "evt_3af2797c8d", "customer_id": "C00456", "op": "update", "changed_at": "2026-03-02T19:36:54Z", "data": {"country": "SG", "name": "Uma Thorne"}}
+{"event_id": "evt_09ed15cabc", "customer_id": "C01551", "op": "update", "changed_at": "2026-03-03T01:07:20+05:30", "data": {"name": "Kavya Laurent"}}
+{"event_id": "evt_a530317185", "customer_id": "C01481", "op": "insert", "changed_at": 1772480525000, "data": {"name": "Kavya Iyer", "email": " kAvya.iyEr27@exAmple.coM  ", "country": " AU", "plan": "pro"}}
+{"event_id": "evt_6aadb51ba3", "customer_id": "C01838", "op": "update", "changed_at": "2026-03-02T19:43:28Z", "data": {"name": "Tara Dunmore", "email": "tara.dunmore60@mail.example"}}
+{"event_id": "evt_68bc08fb96", "customer_id": "C00049", "op": "update", "changed_at": "2026-03-02T19:44:54Z", "data": {"country": "AU", "name": "Omar   Novak"}}
+{"event_id": "evt_cf46c7018f", "customer_id": "C01111", "op": "update", "changed_at": "2026-03-02T19:44:59Z", "data": {"plan": "PRO  ", "country": "us ", "email": "jonas.ferreira99@shop.example"}}
+{"event_id": "evt_3d469ae33a", "customer_id": "C00417", "op": "update", "changed_at": "2026-03-02T19:46:32Z", "data": {"name": "Asha Marlowe"}}
+{"event_id": "evt_66c294e866", "customer_id": "C01363", "op": "update", "changed_at": "2026-03-03T01:17:03+05:30", "data": {"email": "noor.banerjee8@example.com"}}
+{"event_id": "evt_eed88a40e7", "customer_id": "C00866", "op": "update", "changed_at": "2026-03-02T19:47:44Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_32e27a972d", "customer_id": "C01674", "op": "update", "changed_at": "2026-03-02T12:48:05-07:00", "data": {"name": "Rosa Quade"}}
+{"event_id": "evt_f9b3963cff", "customer_id": "C00083", "op": "update", "changed_at": "2026-03-03T01:33:05+05:45", "data": {"email": "hiro.castell36@shop.example"}}
+{"event_id": "evt_89dd0058f2", "customer_id": "C02369", "op": "update", "changed_at": "2026-03-02T19:48:58Z", "data": {"email": "quinn.lindqvist97@example.com"}}
+{"event_id": "evt_e08494cf09", "customer_id": "C00682", "op": "insert", "changed_at": 1772354087000, "data": {"name": "Sam Castell", "email": " sam.cAstell86@exAMpLe.Com  ", "country": "Us", "plan": "FREE"}}
+{"event_id": "evt_e643c8b312", "customer_id": "C00445", "op": "update", "changed_at": "2026-03-02T19:50:36Z", "data": {"email": "quinn.marlowe19@shop.example", "plan": "free"}}
+{"event_id": "evt_f9ed3493b9", "customer_id": "C00657", "op": "update", "changed_at": "2026-03-02T19:51:15Z", "data": {"country": "DE"}}
+{"event_id": "evt_797cc65945", "customer_id": "C00816", "op": "update", "changed_at": "2026-03-02T19:51:29Z", "data": {"country": "sg"}}
+{"event_id": "evt_e97cf29af6", "customer_id": "C02294", "op": "update", "changed_at": "2026-03-02T19:54:10Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_ca623893d0", "customer_id": "C01317", "op": "update", "changed_at": "2026-03-02T20:54:22+01:00", "data": {"email": "elena.vance25@corp.example"}}
+{"event_id": "evt_a942910f2d", "customer_id": "C01450", "op": "update", "changed_at": "2026-03-02T19:55:10Z", "data": {"country": "AU"}}
+{"event_id": "evt_ba450adf0f", "customer_id": "C00862", "op": "update", "changed_at": "2026-03-03T01:27:12+05:30", "data": {"country": "sg"}}
+{"event_id": "evt_7a379b5618", "customer_id": "C01691", "op": "insert", "changed_at": "2026-03-02T20:01:03Z", "data": {"name": "Hiro Dunmore", "email": "hiro.dunmore31@corp.example", "country": "AE", "plan": "pro"}}
+{"event_id": "evt_e9b0047fbd", "customer_id": "C00690", "op": "update", "changed_at": "2026-03-02T19:55:28Z", "data": {"country": "AU"}}
+{"event_id": "evt_7a7dbfd70c", "customer_id": "C01355", "op": "update", "changed_at": "2026-03-02T20:05:51Z", "data": {"email": "jonas.laurent32@corp.example"}}
+{"event_id": "evt_7f51bed06a", "customer_id": "C00160", "op": "update", "changed_at": "2026-03-02T20:06:00Z", "data": {"plan": "enterprise", "email": " yusuf.iYeR94@corP.Example  "}}
+{"event_id": "evt_8844629bc0", "customer_id": "C00346", "op": "update", "changed_at": "2026-03-02T20:06:07Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_95a2ee3cef", "customer_id": "C00663", "op": "update", "changed_at": "2026-03-02T20:08:00Z", "data": {"plan": "pro", "email": "rosa.marlowe38@example.com"}}
+{"event_id": "evt_946584a48d", "customer_id": "C02015", "op": "update", "changed_at": "2026-03-02T20:15:57Z", "data": {"email": "carla.castell39@corp.example"}}
+{"event_id": "evt_4a1e77ae8f", "customer_id": "C90001", "op": "update", "changed_at": "2026-03-01T01:44:37Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_a4eca61e9d", "customer_id": "C01231", "op": "insert", "changed_at": "2026-03-02T20:10:01Z", "data": {"name": "Hiro Laurent", "email": "hiro.laurent11@example.com", "country": "GB", "plan": "pro"}}
+{"event_id": "evt_9744da1008", "customer_id": "C02056", "op": "update", "changed_at": "2026-03-03T01:47:10+05:30", "data": {"name": "Priya Vance"}}
+{"event_id": "evt_8c36296297", "customer_id": "C01031", "op": "update", "changed_at": "2026-03-02T20:17:36Z", "data": {"email": "ben.mbeki95@mail.example"}}
+{"event_id": "evt_4b082a23d6", "customer_id": "C00956", "op": "update", "changed_at": "2026-03-02T20:17:54Z", "data": {"country": "IN"}}
+{"event_id": "evt_2285574433", "customer_id": "C00068", "op": "update", "changed_at": "2026-03-03T01:48:12+05:30", "data": {"name": "Yusuf Laurent"}}
+{"event_id": "evt_9d66975e12", "customer_id": "C00433", "op": "update", "changed_at": "2026-03-02T20:19:08Z", "data": {"plan": "enterprise", "email": "omaR.pEtrOv50@example.cOm "}}
+{"event_id": "evt_5304ad1e21", "customer_id": "C01571", "op": "insert", "changed_at": 1772482834000, "data": {"name": "Yusuf Ferreira ", "email": "YUsuf.fERReIra8@exAmple.com", "country": "AE", "plan": "Pro"}}
+{"event_id": "evt_7eefac6780", "customer_id": "C01600", "op": "update", "changed_at": "2026-03-02T16:21:40-04:00", "data": {"email": "priya.kowal75@corp.example"}}
+{"event_id": "evt_1a8fcf9524", "customer_id": "C01695", "op": "update", "changed_at": "2026-03-03T01:54:06+05:30", "data": {"name": "Tara Castell ", "country": "AE"}}
+{"event_id": "evt_c96d352bf6", "customer_id": "C00293", "op": "update", "changed_at": "2026-03-02T20:25:29Z", "data": {"email": "noor.mbeki1@example.com"}}
+{"event_id": "evt_9df041acae", "customer_id": "C00087", "op": "update", "changed_at": "2026-03-03T01:57:51+05:30", "data": {"name": "Uma Whitby", "email": "uma.whitby91@shop.example"}}
+{"event_id": "evt_e613f0efca", "customer_id": "C02191", "op": "update", "changed_at": "2026-03-02T20:28:35Z", "data": {"country": "GB"}}
+{"event_id": "evt_9fa9d6eb80", "customer_id": "C01250", "op": "update", "changed_at": "2026-03-02T20:28:37Z", "data": {"plan": "free", "name": "Victor Rahim"}}
+{"event_id": "evt_21fc6bf166", "customer_id": "C02131", "op": "update", "changed_at": "2026-03-02T20:29:46Z", "data": {"country": "US"}}
+{"event_id": "evt_a15bb2144c", "customer_id": "C01340", "op": "update", "changed_at": "2026-03-02T20:30:33Z", "data": {"email": "dev.dunmore82@mail.example", "country": "US"}}
+{"event_id": "evt_c60127f256", "customer_id": "C01915", "op": "update", "changed_at": "2026-03-02T20:29:55Z", "data": {"name": "Dev Dunmore"}}
+{"event_id": "evt_4d25819950", "customer_id": "C01613", "op": "update", "changed_at": "2026-03-02T20:31:50Z", "data": {"plan": "free", "name": "Uma Okafor"}}
+{"event_id": "evt_d2787f1e5a", "customer_id": "c01405", "op": "update", "changed_at": 1772483527000, "data": {"email": "wen.mbeki93@corp.example", "plan": "basic"}}
+{"event_id": "evt_69b6548db1", "customer_id": "C00401", "op": "update", "changed_at": "2026-03-03T05:32:44+09:00", "data": {"plan": "Free"}}
+{"event_id": "evt_8fa4b7652a", "customer_id": "C02345", "op": "insert", "changed_at": 1772388492000, "data": {"name": "Noor   Petrov", "email": "noor.petrov25@corp.example", "country": "DE", "plan": "pro"}}
+{"event_id": "evt_94b8d92659", "customer_id": "C02139", "op": "update", "changed_at": "2026-03-02T20:34:59Z", "data": {"name": "Hiro Rahim"}}
+{"event_id": "evt_f6c515307a", "customer_id": "C01315", "op": "update", "changed_at": "2026-03-03T02:05:45+05:30", "data": {"country": "IN", "name": "Yusuf Laurent"}}
+{"event_id": "evt_37a5b98b22", "customer_id": "C02370", "op": "update", "changed_at": "2026-03-02T20:36:27Z", "data": {"email": "jonas.laurent44@corp.example"}}
+{"event_id": "evt_1a0a58accc", "customer_id": "C02152", "op": "update", "changed_at": "2026-03-02T20:39:14Z", "data": {"name": "Asha Vance"}}
+{"event_id": "evt_983cf6ad39", "customer_id": "C01376", "op": "insert", "changed_at": "2026-03-03T02:11:53+05:30", "data": {"name": "Asha Iyer", "email": "asha.iyer37@shop.example", "country": "DE", "plan": "enterprise"}}
+{"event_id": "evt_bc701179de", "customer_id": "C00177", "op": "update", "changed_at": "2026-03-02T20:45:19Z", "data": {"country": "GB"}}
+{"event_id": "evt_4a447a1061", "customer_id": "C00694", "op": "update", "changed_at": "2026-03-02T20:40:39Z", "data": {"plan": "pro", "email": "yusuf.castell76@corp.example"}}
+{"event_id": "evt_86cfad582c", "customer_id": "C01424", "op": "update", "changed_at": "2026-03-02T20:45:27Z", "data": {"email": "tara.marlowe51@mail.example", "country": "AU"}}
+{"event_id": "evt_a104d0418b", "customer_id": "C00167", "op": "update", "changed_at": "2026-03-02T20:50:23Z", "data": {"country": "DE"}}
+{"event_id": "evt_d760fe606f", "customer_id": "C01914", "op": "insert", "changed_at": 1772484574000, "data": {"name": "Yusuf Banerjee ", "email": "yusuf.banerjee62@example.com", "country": "DE", "plan": "basic"}}
+{"event_id": "evt_22072fadcb", "customer_id": "C00589", "op": "update", "changed_at": "2026-03-02T20:50:49Z", "data": {"name": "Yusuf Iyer"}}
+{"event_id": "evt_8b8fbb3b1a", "customer_id": "C01151", "op": "update", "changed_at": "2026-03-02T20:51:14Z", "data": {"country": "GB"}}
+{"event_id": "evt_b41c96b6db", "customer_id": "C01855", "op": "update", "changed_at": "2026-03-02T20:51:46Z", "data": {"name": "Ines Hale", "email": "  inEs.hAle86@corP.eXamPle"}}
+{"event_id": "evt_fd9b8453a6", "customer_id": "C00483", "op": "update", "changed_at": "2026-03-02T20:52:04Z", "data": {"plan": "enterprise", "email": "quinn.mbeki75@corp.example"}}
+{"event_id": "evt_bfc94b139a", "customer_id": "C00682", "op": "update", "changed_at": "2026-03-02T21:53:15+01:00", "data": {"email": "sam.castell63@example.com"}}
+{"event_id": "evt_535e893bdb", "customer_id": "C01989", "op": "insert", "changed_at": "2026-03-02T17:08:58Z", "data": {"name": "Farid   Novak", "email": "Farid.novak46@COrp.example", "country": "IN", "plan": "basic"}}
+{"event_id": "evt_ae62d82b11", "customer_id": "C00934", "op": "update", "changed_at": "2026-03-03T02:25:01+05:30", "data": {"plan": "pro"}}
+{"event_id": "evt_b4b38f02a8", "customer_id": "C00276", "op": "update", "changed_at": "2026-03-03T02:25:11+05:30", "data": {"plan": "pro", "country": "AU"}}
+{"event_id": "evt_0fdc6bbee2", "customer_id": "C00090", "op": "delete", "changed_at": "2026-03-02T20:55:57Z"}
+{"event_id": "evt_822e151e89", "customer_id": "C00749", "op": "update", "changed_at": "2026-03-02T20:56:58Z", "data": {"country": "AE"}}
+{"event_id": "evt_d765db5dd6", "customer_id": "C01436", "op": "update", "changed_at": "2026-03-02T20:57:45Z", "data": {"plan": "basic", "name": "Carla Quade"}}
+{"event_id": "evt_2c7776ac6f", "customer_id": "C01430", "op": "insert", "changed_at": "2026-03-02T20:58:03Z", "data": {"name": "Asha   Hale", "email": "asha.hale21@mail.example", "country": " FR", "plan": "basic"}}
+{"event_id": "evt_0b42e872cb", "customer_id": "C00601", "op": "update", "changed_at": "2026-03-02T20:59:45Z", "data": {"country": "GB", "name": "Mira Laurent", "email": "mira.laurent62@mail.example"}}
+{"event_id": "evt_137380ed93", "customer_id": "C01092", "op": "update", "changed_at": "2026-03-02T21:00:06Z", "data": {"plan": "free", "email": "priya.whitby96@corp.example", "name": "Sam Castell"}}
+{"event_id": "evt_313b3e733e", "customer_id": "C01481", "op": "delete", "changed_at": "2026-03-02T21:02:05Z"}
+{"event_id": "evt_08e3265c8a", "customer_id": "C01146", "op": "update", "changed_at": "2026-03-02T21:04:38+00:00", "data": {"name": "Mira Whitby"}}
+{"event_id": "evt_8e889ef3d0", "customer_id": "C00513", "op": "update", "changed_at": "2026-03-02T21:06:10Z", "data": {"plan": "enterprise"}}
+{"event_id": "evt_f9f924b5e9", "customer_id": "C00719", "op": "update", "changed_at": "2026-03-03T02:36:40+05:30", "data": {"plan": "free", "email": "elena.rahim22@mail.example", "country": " AU"}}
+{"event_id": "evt_10a25cf229", "customer_id": "C00155", "op": "UPDATE", "changed_at": "2026-03-02T21:11:21Z", "data": {"country": "DE", "name": "Dev Whitby", "plan": "free"}}
+{"event_id": "evt_ee50a88a3a", "customer_id": "C01235", "op": "update", "changed_at": "2026-03-03T02:41:29+05:30", "data": {"name": "Grace Iyer"}}
+{"event_id": "evt_952f172768", "customer_id": "C01989", "op": "update", "changed_at": "2026-03-02T21:11:30Z", "data": {"country": "AE", "plan": "pro"}}
+{"event_id": "evt_a6df098b08", "customer_id": "C01077", "op": "update", "changed_at": "2026-03-03T02:41:44+05:30", "data": {"country": "SG"}}
+{"event_id": "evt_d3b4e011b4", "customer_id": "C01715", "op": "update", "changed_at": "2026-03-03T02:44:12+05:30", "data": {"country": "GB"}}
+{"event_id": "evt_0d8ad3a280", "customer_id": "C00073", "op": "update", "changed_at": "2026-03-02T21:16:33Z", "data": {"email": "sam.novak24@example.com"}}
+{"event_id": "evt_b9dafe8432", "customer_id": "C00017", "op": "update", "changed_at": "2026-03-02T21:17:40Z", "data": {"name": "Yusuf Iyer"}}
+
+{"event_id": "evt_88ec5e53c2", "customer_id": "C00879", "op": "update", "changed_at": "2026-03-02T21:17:42Z", "data": {"name": "Uma Marlowe"}}
+{"event_id": "evt_723f8c04ff", "customer_id": "C01344", "op": "update", "changed_at": 1772486372000, "data": {"name": "Carla Sato"}}
+{"event_id": "evt_236d23c38f", "customer_id": "C00809", "op": "update", "changed_at": 1772486282000, "data": {"name": "Tara Lindqvist"}}
+{"event_id": "evt_680b0f9329", "customer_id": "C01625", "op": "update", "changed_at": 1772486412000, "data": {"name": "Farid Quade"}}
+{"event_id": "evt_7d4dc45ce2", "customer_id": "C00202", "op": "update", "changed_at": "2026-03-02T21:21:48Z", "data": {"name": "Asha Rahim"}}
+{"event_id": "evt_02e3de76e6", "customer_id": "C01161", "op": "update", "changed_at": "2026-03-02T21:22:39Z", "data": {"email": "kavya.sato26@shop.example"}}
+{"event_id": "evt_d5b199d3dd", "customer_id": "C00384", "op": "update", "changed_at": "2026-03-03T02:53:24+05:30", "data": {"name": "Carla Vance"}}
+{"event_id": "evt_c58afd1feb", "customer_id": "C01664", "op": "update", "changed_at": "2026-03-02T21:23:27Z", "data": {"name": "Asha Castell"}}
+{"event_id": "evt_b75d718286", "customer_id": "C00495", "op": "update", "changed_at": "2026-03-02T21:24:17Z", "data": {"country": " AU"}}
+{"event_id": "evt_c5bc384eda", "customer_id": "C00378", "op": "update", "changed_at": "2026-03-02T21:25:03Z", "data": {"email": " kaVya.noVak16@shoP.ExaMplE  ", "country": "de"}}
+{"event_id": "evt_eb6c3ea04c", "customer_id": "C00751", "op": "update", "changed_at": "2026-03-02T21:26:24Z", "data": {"email": "quinn.vance65@mail.example"}}
+{"event_id": "evt_08b2730eb6", "customer_id": "C02204", "op": "update", "changed_at": "2026-03-02T21:28:38Z", "data": {"email": "carla.ferreira32@corp.example"}}
+{"event_id": "evt_9fe4ad03e0", "customer_id": "C00569", "op": "update", "changed_at": "2026-03-02T21:29:39Z", "data": {"country": "DE"}}
+{"event_id": "evt_bc577621b0", "customer_id": "C00991", "op": "update", "changed_at": "2026-03-02T21:30:59Z", "data": {"country": "DE"}}
+{"event_id": "evt_8b8320f3d1", "customer_id": "C02376", "op": "update", "changed_at": "2026-03-03T03:01:32+05:30", "data": {"country": "AU"}}
+{"event_id": "evt_11681b5145", "customer_id": "C00621", "op": "update", "changed_at": "2026-03-02T21:33:38Z", "data": {"country": "FR"}}
+{"event_id": "evt_045ef57aca", "customer_id": "C02395", "op": "update", "changed_at": "2026-03-02T21:34:15Z", "data": {"country": "DE"}}
+{"event_id": "evt_83a3c84db2", "customer_id": "C00068", "op": "update", "changed_at": "2026-03-02T21:40:56Z", "data": {"plan": "BASIC"}}
+{"event_id": "evt_b167488194", "customer_id": "C00564", "op": "update", "changed_at": "2026-03-02T22:41:06+01:00", "data": {"plan": "free"}}
+{"event_id": "evt_74b40eb515", "customer_id": "C01100", "op": "update", "changed_at": "2026-03-02T21:42:18Z", "data": {"email": " OmAr.linDqViSt44@EXAMple.cOM  "}}
+{"event_id": "evt_2d9ccdd59b", "customer_id": "C00847", "op": "update", "changed_at": "2026-03-02T21:42:19Z", "data": {"name": "Mira Ferreira "}}
+{"event_id": "evt_99b4e558e5", "customer_id": "C00881", "op": "update", "changed_at": "2026-03-02T21:47:19Z", "data": {"plan": "free"}}
+{"event_id": "evt_4021434da6", "customer_id": "C00959", "op": "update", "changed_at": "2026-03-02T21:47:48Z", "data": {"plan": "basic"}}
+{"event_id": "evt_9bf365c4bd", "customer_id": "C02078", "op": "update", "changed_at": "2026-03-02T14:48:53-07:00", "data": {"email": " priYa.KOwAL68@MAiL.examPlE  "}}
+{"event_id": "evt_be0f4069e6", "customer_id": "C01625", "op": "insert", "changed_at": "2026-03-01T02:28:05Z", "data": {"name": "Tara Vance", "email": "tara.vance33@corp.example", "country": "DE", "plan": "basic"}}
+{"event_id": "evt_59de6fa64a", "customer_id": "C00654", "op": "update", "changed_at": 1772488232000, "data": {"plan": "enterprise"}}
+{"event_id": "evt_25dc91ad9c", "customer_id": "C00894", "op": "update", "changed_at": "2026-03-02T21:52:40Z", "data": {"plan": "basic"}}
+{"event_id": "evt_2ce4a8a483", "customer_id": "C01187", "op": "update", "changed_at": "2026-03-02T21:55:44Z", "data": {"country": " FR"}}
+{"event_id": "evt_ba1da2cb82", "customer_id": "C01163", "op": "insert", "changed_at": "2026-03-01T15:53:12+05:30", "data": {"name": "Omar Quade", "email": "omaR.QuaDe75@exaMplE.com", "country": "in ", "plan": "pro"}}
+{"event_id": "evt_fd539fed40", "customer_id": "C00989", "op": "update", "changed_at": 1772489045000, "data": {"email": "asha.dunmore88@corp.example", "country": "Au"}}
+{"event_id": "evt_8585b639b9", "customer_id": "C01433", "op": "update", "changed_at": "2026-03-02T22:04:33Z", "data": {"name": "Priya Thorne"}}
+{"event_id": "evt_248ce0dc7e", "customer_id": "C01634", "op": "update", "changed_at": "2026-03-02T22:07:01Z", "data": {"country": "DE", "name": "Liam Vance"}}
+{"event_id": "evt_97a1da74eb", "customer_id": "C01700", "op": "update", "changed_at": "2026-03-02T22:07:55Z", "data": {"country": "SG"}}
+{"event_id": "evt_98a011de91", "customer_id": "C00501", "op": "insert", "changed_at": "2026-03-02T22:10:22Z", "data": {"name": "Victor Vance", "email": "vicTor.vaNce23@corp.exampLe", "country": "Sg", "plan": "enterprise"}}
+{"event_id": "evt_21d3646f59", "customer_id": "C01652", "op": "update", "changed_at": "2026-03-02T22:11:45Z", "data": {"name": "Quinn Ferreira"}}
+{"event_id": "evt_3e144685fb", "customer_id": "C02019", "op": "update", "changed_at": 1772489632000, "data": {"plan": "enterprise"}}
+{"event_id": "evt_88aea798a1", "customer_id": "C00326", "op": "insert", "changed_at": "2026-03-02T22:13:58Z", "data": {"name": "Ben Hale", "email": "ben.hale62@example.com", "country": "GB", "plan": "pro"}}
+{"event_id": "evt_a9b72bc5a9", "customer_id": "C01001", "op": "update", "changed_at": "2026-03-02T22:17:44Z", "data": {"name": "Victor Castell"}}
+{"event_id": "evt_8589d8c561", "customer_id": "C02400", "op": "update", "changed_at": "2026-03-02T22:19:46Z", "data": {"plan": "ENTERPRISE  "}}
+{"event_id": "evt_7e150b8f2a", "customer_id": "C01381", "op": "update", "changed_at": "2026-03-02T22:20:25Z", "data": {"country": "in"}}
+{"event_id": "evt_55b5d45235", "customer_id": "C00592", "op": "update", "changed_at": "2026-03-02T22:20:31Z", "data": {"plan": "pro", "country": "AU"}}
+{"event_id": "evt_ea0287a013", "customer_id": "c00748", "op": "insert", "changed_at": "2026-03-02T22:21:01Z", "data": {"name": "Grace Banerjee", "email": "grace.banerjee69@example.com", "country": "AE", "plan": "basic"}}
+{"event_id": "evt_43ab27a393", "customer_id": "C00691", "op": "update", "changed_at": "2026-03-03T04:07:45+05:45", "data": {"email": "farid.laurent15@mail.example"}}
+{"event_id": "evt_f9d595c8f7", "customer_id": "C01711", "op": "update", "changed_at": "2026-03-02T22:22:53Z", "data": {"country": "US"}}
+{"event_id": "evt_338f6af56e", "customer_id": "C02391", "op": "update", "changed_at": "2026-03-02T22:23:58Z", "data": {"country": "US", "email": "elena.ferreira36@corp.example"}}
+{"event_id": "evt_57749d6e2e", "customer_id": "C01785", "op": "update", "changed_at": "2026-03-02T22:24:16Z", "data": {"country": "FR"}}
+{"event_id": "evt_9c7dde92ff", "customer_id": "C01808", "op": "update", "changed_at": "2026-03-03T03:55:45+05:30", "data": {"plan": "basic"}}
+{"event_id": "evt_ae9f07e7c7", "customer_id": "C01398", "op": "update", "changed_at": 1772490397000, "data": {"name": "Liam Rahim"}}
+{"event_id": "evt_58331f39c0", "customer_id": "C02364", "op": "insert", "changed_at": "2026-03-01T00:06:44Z", "data": {"name": "Uma Banerjee", "email": "  uMa.banerJee87@Shop.examPlE", "country": "SG", "plan": "enterprise"}}
+{"event_id": "evt_a6b1298c81", "customer_id": "C00308", "op": "update", "changed_at": "2026-03-02T22:30:52Z", "data": {"plan": "enterprise", "country": "AU", "name": "Elena Okafor"}}
+{"event_id": "evt_d7c33cab1c", "customer_id": "C00106", "op": "insert", "changed_at": "2026-03-02T22:30:57Z", "data": {"name": "Ines Laurent", "email": "ines.laurent91@shop.example", "country": "FR", "plan": "pro"}}
+{"event_id": "evt_e05f7730b9", "customer_id": "C00813", "op": "update", "changed_at": "2026-03-02T22:32:26Z", "data": {"email": "victor.whitby88@shop.example"}}
+{"event_id": "evt_887830e30c", "customer_id": "C02140", "op": "update", "changed_at": "2026-03-02T22:31:51Z", "data": {"plan": "basic"}}
+{"event_id": "evt_5e74bc8cfc", "customer_id": "C01755", "op": "update", "changed_at": "2026-03-02T22:32:27Z", "data": {"country": "SG"}}
+{"event_id": "evt_aba065a511", "customer_id": "C01433", "op": "update", "changed_at": "2026-03-02T22:35:59Z", "data": {"email": "pRiyA.Thorne16@mail.EXAmple", "plan": " enterprise "}}
+{"event_id": "evt_4437734339", "customer_id": "C01280", "op": "update", "changed_at": "2026-03-02T22:36:05+00:00", "data": {"name": "Dev Hale "}}
+{"event_id": "evt_c070f550a8", "customer_id": "C02259", "op": "update", "changed_at": "2026-03-02T22:36:59+00:00", "data": {"plan": "enterprise"}}
+{"event_id": "evt_e010c20402", "customer_id": "C00194", "op": "delete", "changed_at": "2026-03-03T04:07:23+05:30", "data": {"plan": "enterprise"}}
+{"event_id": "evt_2464c73298", "customer_id": "C01274", "op": "update", "changed_at": "2026-03-02T22:38:52Z", "data": {"name": "  Hiro Iyer"}}
+{"event_id": "evt_403344e6e4", "customer_id": "C00381", "op": "update", "changed_at": "2026-03-02T22:39:13+00:00", "data": {"name": "Carla Kowal"}}
+{"event_id": "evt_c5d5b22698", "customer_id": "C02074", "op": "update", "changed_at": "2026-03-02T22:41:00Z", "data": {"name": "Dev Iyer"}}
+{"event_id": "evt_14743e2f7f", "customer_id": "C01272", "op": "update", "changed_at": "2026-03-03T04:15:44+05:30", "data": {"country": "au", "name": "Hiro Novak"}}
+{"event_id": "evt_892b93ce37", "customer_id": "C02014", "op": "update", "changed_at": "2026-03-03T04:16:24+05:30", "data": {"country": "AE"}}
+{"event_id": "evt_72e574c196", "customer_id": "C02031", "op": "update", "changed_at": "2026-03-02T22:50:12Z", "data": {"country": "FR"}}
+{"event_id": "evt_476577a445", "customer_id": "C00274", "op": "insert", "changed_at": 1772491952000, "data": {"name": "Tara Marlowe", "email": "tara.marlowe1@example.com", "country": "GB", "plan": "free"}}
+{"event_id": "evt_3462dba1f4", "customer_id": "C01420", "op": "update", "changed_at": "2026-03-02T22:52:30Z", "data": {"name": "Ben Sato"}}
+{"event_id": "evt_4069d026b8", "customer_id": "C00325", "op": "update", "changed_at": "2026-03-03T04:22:37+05:30", "data": {"email": "rosa.banerjee2@mail.example"}}
+{"event_id": "evt_a620d9fc9f", "customer_id": "C00871", "op": "update", "changed_at": "2026-03-02T22:54:40Z", "data": {"email": "  MirA.qUadE25@cOrp.ExamPle"}}
+{"event_id": "evt_e117a17c86", "customer_id": "C01714", "op": "update", "changed_at": "2026-03-02T14:54:31+05:30", "data": {"email": "eLena.hale50@MAil.examplE "}}
+{"event_id": "evt_7d0dbdd647", "customer_id": "C01169", "op": "update", "changed_at": "2026-03-02T22:56:06Z", "data": {"email": "dev.okafor41@mail.example"}}
+{"event_id": "evt_6191fac3c0", "customer_id": "C01837", "op": "update", "changed_at": 1772492203000, "data": {"country": "SG"}}
+{"event_id": "evt_8b877ea51e", "customer_id": "C02393", "op": "update", "changed_at": "2026-03-03T04:28:23+05:30", "data": {"email": "asha.sato88@corp.example"}}
+{"event_id": "evt_2227b19138", "customer_id": "C00578 ", "op": "update", "changed_at": "2026-03-02T23:00:17Z", "data": {"name": "Wen Kowal"}}
+{"event_id": "evt_618b1afe10", "customer_id": "C02041", "op": "update", "changed_at": "2026-03-03T04:30:59+05:30", "data": {"email": "ines.rahim75@shop.example"}}
+{"event_id": "evt_78d2086170", "customer_id": "C01988", "op": "update", "changed_at": "2026-03-02T23:00:39Z", "data": {"plan": " pro ", "name": "  Sam Laurent"}}
+{"event_id": "evt_d360dcb99e", "customer_id": "C01514", "op": "update", "changed_at": "2026-03-02T23:03:37Z", "data": {"name": "Rosa Iyer"}}
+{"event_id": "evt_c6f0e7f442", "customer_id": "C01083", "op": "update", "changed_at": "2026-03-02T23:03:43Z", "data": {"country": "AU"}}
+{"event_id": "evt_3006d877b2", "customer_id": "C01364", "op": "update", "changed_at": "2026-03-02T16:04:49-07:00", "data": {"name": "Noor Okafor"}}
+{"event_id": "evt_efbc04f55c", "customer_id": "C00975", "op": "insert", "changed_at": "2026-03-02T23:12:51Z", "data": {"name": "Priya Rahim ", "email": "priya.rahim30@shop.example", "country": "GB", "plan": "enterprise"}}
+{"event_id": "evt_4d6210b284", "customer_id": "C00090", "op": "insert", "changed_at": "2026-03-02T23:07:09Z", "data": {"name": "Uma Ferreira", "email": "uma.ferreira83@corp.example", "country": " GB", "plan": " enterprise "}}
+{"event_id": "evt_82236cbb01", "customer_id": "C01150", "op": "update", "changed_at": "2026-03-02T23:15:15Z", "data": {"name": "Victor Thorne"}}
+{"event_id": "evt_5fd6372456", "customer_id": "C01714", "op": "update", "changed_at": "2026-03-02T23:17:19Z", "data": {"country": "US"}}
+{"event_id": "evt_6637f80dfb", "customer_id": "C02355", "op": "insert", "changed_at": "2026-03-01T21:10:31Z", "data": {"name": "Mira Novak", "email": "mira.novak9@shop.example", "country": "SG", "plan": "free"}}
+{"event_id": "evt_885335951e", "customer_id": "C01644", "op": "update", "changed_at": "2026-03-03T04:48:04+05:30", "data": {"plan": "enterprise", "country": "GB"}}
+{"event_id": "evt_9e24fc1655", "customer_id": "C00640", "op": "insert", "changed_at": "2026-03-02T23:18:34Z", "data": {"name": "Grace Petrov", "email": "grace.petrov48@corp.example", "country": "FR", "plan": "pro"}}
+{"event_id": "evt_bbbdf54861", "customer_id": "C01916", "op": "update", "changed_at": "2026-03-03T04:49:14+05:30", "data": {"country": "sg ", "name": "Hiro Kowal"}}
+{"event_id": "evt_75610ef43d", "customer_id": "C01151", "op": "update", "changed_at": "2026-03-03T04:49:21+05:30", "data": {"country": "DE"}}
+{"event_id": "evt_ab7815377e", "customer_id": "C00156", "op": "update", "changed_at": "2026-03-02T23:20:09Z", "data": {"plan": "Free"}}
+{"event_id": "evt_4b17284993", "customer_id": "C00599", "op": "update", "changed_at": "2026-03-02T23:22:47Z", "data": {"name": "Mira Hale"}}
+{"event_id": "evt_69d4769a01", "customer_id": "C01081", "op": "insert", "changed_at": "2026-02-28T21:20:23-04:00", "data": {"name": "Asha Mbeki", "email": "asha.mbeki7@mail.example", "country": "FR", "plan": "free"}}
+{"event_id": "evt_03d1d08b12", "customer_id": "C01860", "op": "update", "changed_at": "2026-03-02T23:24:07Z", "data": {"plan": "Free"}}
+{"event_id": "evt_93168b1ef1", "customer_id": "C00537", "op": "update", "changed_at": "2026-03-03T04:57:30+05:30", "data": {"country": "FR"}}
+{"event_id": "evt_1f18682996", "customer_id": "C01348", "op": "update", "changed_at": "2026-03-02T23:25:01Z", "data": {"email": "wen.marlowe62@example.com"}}
+{"event_id": "evt_c55965829e", "customer_id": "C00865", "op": "update", "changed_at": "2026-03-02T23:28:42Z", "data": {"plan": "pro", "email": "grace.okafor76@shop.example"}}
+{"event_id": "evt_947935561f", "customer_id": "C00258", "op": "update", "changed_at": "2026-03-03T04:59:08+05:30", "data": {"country": "AE", "email": " beN.iyEr57@mAil.exAmplE  "}}
+{"event_id": "evt_48288d2b0d", "customer_id": "C02056", "op": "update", "changed_at": "2026-03-03T05:01:02+05:30", "data": {"name": "Yusuf Petrov", "plan": "basic"}}
+{"event_id": "evt_03601a8e6c", "customer_id": "C01147", "op": "update", "changed_at": "2026-03-02T23:33:26Z", "data": {"country": "DE"}}
+{"event_id": "evt_b303a88f69", "customer_id": "C02148", "op": "update", "changed_at": "2026-03-02T23:33:46Z", "data": {"email": "farid.hale93@corp.example", "name": "Wen Banerjee"}}
+{"event_id": "evt_db4c060972", "customer_id": "C00236", "op": "update", "changed_at": "2026-03-02T23:35:31Z", "data": {"plan": "enterprise", "email": "grace.laurent26@mail.example"}}
+{"event_id": "evt_16ef05ba0b", "customer_id": "C00861", "op": "update", "changed_at": "2026-03-02T23:37:27Z", "data": {"country": "IN"}}
+{"event_id": "evt_4e73032782", "customer_id": "C01825", "op": "update", "changed_at": "2026-03-02T23:37:31Z", "data": {"country": "IN"}}
+{"event_id": "evt_c15ea4d71b", "customer_id": "C00167", "op": "update", "changed_at": "2026-03-03T05:12:19+05:30", "data": {"plan": "free"}}
+{"event_id": "evt_4bf57a7862", "customer_id": "C01942", "op": "update", "changed_at": "2026-03-02T23:45:27Z", "data": {"plan": "free"}}
+{"event_id": "evt_2949aa4338", "customer_id": "C00909", "op": "update", "changed_at": "2026-03-03T05:09:44+05:30", "data": {"email": "dev.laurent40@shop.example", "plan": "basic"}}
+{"event_id": "evt_f46706b15f", "customer_id": "C00779", "op": "update", "changed_at": "2026-03-02T23:45:29Z", "data": {"email": "mira.banerjee46@mail.example"}}
+{"event_id": "evt_bf0126c4e1", "customer_id": "C00744", "op": "update", "changed_at": "2026-03-03T05:18:13+05:30", "data": {"email": "LiAm.fErReirA95@eXaMple.com ", "country": "FR"}}
+{"event_id": "evt_fddcd0c18e", "customer_id": "C00636", "op": "update", "changed_at": "2026-03-03T05:33:39+05:45", "data": {"country": "in"}}
+{"event_id": "evt_c9815054e6", "customer_id": "C02087", "op": "update", "changed_at": "2026-03-02T23:49:05Z", "data": {"email": "sam.sATO3@mail.eXAmple "}}
+{"event_id": "evt_d41264a54a", "customer_id": "C00272", "op": "insert", "changed_at": "2026-03-03T05:20:47+05:30", "data": {"name": "Kavya Kowal ", "email": "  kavyA.KoWal47@examplE.com", "country": "SG", "plan": "pro"}}
+{"event_id": "evt_3a4a0fd0ba", "customer_id": "C01694", "op": "update", "changed_at": "2026-03-02T23:51:30Z", "data": {"email": "omar.petrov64@corp.example"}}
+{"event_id": "evt_b391b2cfa5", "customer_id": "C01442", "op": "update", "changed_at": "2026-03-02T23:52:46Z", "data": {"country": "us "}}
+{"event_id": "evt_3bfef665ae", "customer_id": "C00956", "op": "update", "changed_at": "2026-03-03T05:24:00+05:30", "data": {"name": "Rosa Banerjee"}}
+{"event_id": "evt_fb704df6bc", "customer_id": "C02319", "op": "update", "changed_at": "2026-03-02T23:53:35Z", "data": {"country": "IN"}}
+{"event_id": "evt_348aa70003", "customer_id": "C00588", "op": "update", "changed_at": "2026-03-02T23:54:28Z", "data": {"plan": "pro"}}
+{"event_id": "evt_19b5966b48", "customer_id": "C01254", "op": "update", "changed_at": "2026-03-02T23:55:20Z", "data": {"country": "IN"}}
+{"event_id": "evt_7d266a9d2b", "customer_id": "C01749", "op": "update", "changed_at": "2026-03-02T23:57:05Z", "data": {"plan": " enterprise "}}
+{"event_id": "evt_7979b8154c", "customer_id": "C01219", "op": "update", "changed_at": "2026-03-02T23:57:18Z", "data": {"country": "AU"}}
+{"event_id": "evt_aa1b5aa1b9", "customer_id": "C01183", "op": "update", "changed_at": "2026-03-02T23:59:42Z", "data": {"country": "FR", "name": "Quinn Novak"}}
+{"event_id": "evt_0440a7bf7d", "customer_id": "C01111", "op": "delete", "changed_at": "2026-03-03T08:59:58+09:00"}

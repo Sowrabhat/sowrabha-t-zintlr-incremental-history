@@ -26,6 +26,11 @@ def initialize(db):
     """)
 
 
+def reject_constant(token):
+    # Python's decoder otherwise accepts NaN and Infinity, outside JSON.
+    raise ValueError(f"Invalid JSON token: {token}")
+
+
 def replace_day(db, day, path):
     """Remove old contributions, then return the union of old and new customers."""
     old = db.execute("SELECT DISTINCT customer_id FROM events WHERE day = ?", (day,))
@@ -34,11 +39,17 @@ def replace_day(db, day, path):
     lines = malformed = invalid = 0
     with path.open("rb") as source:
         for raw in source:
-            if not raw.strip():
+            try:
+                text = raw.decode("utf-8")
+            except UnicodeDecodeError:
+                lines += 1
+                malformed += 1
+                continue
+            if not text.strip():
                 continue
             lines += 1
             try:
-                obj = json.loads(raw.decode("utf-8"))
+                obj = json.loads(text, parse_constant=reject_constant)
             except (ValueError, RecursionError):
                 malformed += 1
                 continue

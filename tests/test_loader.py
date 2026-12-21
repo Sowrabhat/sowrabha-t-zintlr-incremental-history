@@ -124,3 +124,9 @@ class LoaderTests(unittest.TestCase):
         result = subprocess.run([sys.executable, str(ROOT / "loader.py"), "--data", str(self.data),
                                  "--state", str(self.state), "--day", DAY1], capture_output=True)
         self.assertNotEqual(result.returncode, 0)
+
+    def test_strict_json_and_blank_unicode_lines(self):
+        self.write(DAY1, "\u2003", '{"data":{"name":NaN}}', 'Infinity', event("a", 0))
+        stats = run(self.data, self.state)
+        self.assertEqual((stats["lines_read"], stats["malformed_lines"], stats["invalid_events"]),
+                         (3, 2, 0))

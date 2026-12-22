@@ -377,3 +377,67 @@ class LoaderTests(unittest.TestCase):
                         (state / name).read_bytes(),
                         before[name]
                     )
+
+    def test_corrected_day_clears_old_error_counts(self):
+        with TemporaryDirectory() as folder:
+            data = Path(folder) / "data"
+            state = Path(folder) / "warehouse"
+            data.mkdir()
+
+            day = "2026-03-07"
+            path = data / f"changes_{day}.jsonl"
+
+            event = {
+                "event_id": "E1",
+                "customer_id": "C1",
+                "op": "insert",
+                "changed_at": "2026-03-07T09:00:00Z",
+                "data": None,
+            }
+
+            valid = json.dumps(event)
+
+            invalid = json.dumps({
+                **event,
+                "event_id": "E2",
+                "data": []
+            })
+
+            def read_summary():
+                return json.loads(
+                    (state / "summary.json").read_text(
+                        encoding="utf-8"
+                    )
+                )
+
+            lines = ["   ", "{bad", "[]", invalid, valid]
+
+            path.write_text(
+                "\n".join(lines) + "\n",
+                encoding="utf-8"
+            )
+
+            run(data, state)
+
+            before = read_summary()
+
+            self.assertEqual(before["lines_read"], 4)
+            self.assertEqual(before["malformed_lines"], 2)
+            self.assertEqual(before["invalid_events"], 1)
+            self.assertEqual(before["valid_events"], 1)
+
+            # Corrected file contains only the valid event.
+            path.write_text(
+                valid + "\n",
+                encoding="utf-8"
+            )
+
+            run(data, state, day=day)
+
+            after = read_summary()
+
+            self.assertEqual(after["lines_read"], 1)
+            self.assertEqual(after["malformed_lines"], 0)
+            self.assertEqual(after["invalid_events"], 0)
+            self.assertEqual(after["valid_events"], 1)
+            self.assertEqual(after["history_rows"], 1)

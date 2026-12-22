@@ -1,6 +1,6 @@
 import unittest
 
-from events import parse_time
+from events import parse_event, parse_time
 
 
 class EventTests(unittest.TestCase):
@@ -38,4 +38,31 @@ class EventTests(unittest.TestCase):
             with self.subTest(stamp=stamp):
                 with self.assertRaises(ValueError):
                     parse_time(stamp)
+
+    def test_clean_only_supplied_fields(self):
+
+        event = parse_event({
+            "event_id": " evt1 ",
+            "customer_id": " c1 ",
+            "op": " UPDATE ",
+            "changed_at": 0,
+            "data": {
+                "name": "  MiRa   Rao ",
+                "email": " MIRA@EXAMPLE.COM ",
+                "country": " in ",
+                "plan": "   ",
+                "extra": "ignore me",
+            },
+        })
+
+        self.assertEqual(event.event_id, "evt1")
+        self.assertEqual(event.customer_id, "C1")
+        self.assertEqual(event.op, "update")
+
+        self.assertEqual(event.data, {
+            "name": "MiRa Rao",
+            "email": "mira@example.com",
+            "country": "IN",
+            "plan": None,
+        })
                 

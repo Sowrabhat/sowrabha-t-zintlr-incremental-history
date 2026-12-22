@@ -1,6 +1,6 @@
 import json
 
-from events import parse_event
+from events import Event, FIELDS, parse_event, replay
 
 def initialize(db):
     """Create warehouse tables without clearing existing data."""
@@ -125,3 +125,86 @@ def replace_day(db, day, path):
     """, (day, lines, malformed, invalid))
 
     return touched
+
+def rebuild_customer(db, customer):
+    """Rebuild one customer's versions from unique events."""
+
+    rows = db.execute("""
+        WITH first_seen AS (
+            SELECT event_id, MIN(day) AS day
+            FROM events
+            WHERE customer_id = ?
+            GROUP BY event_id
+        )
+
+        SELECT event_id, op, changed_at, data, day
+        FROM events
+        JOIN first_seen USING (day, event_id)
+        ORDER BY changed_at, event_id
+
+    """, (customer,))
+
+    events = []
+    late = 0
+
+    for key, op, when, data, day in rows:
+
+        events.append(
+            Event(
+                key,
+                customer,
+                op,
+                when,
+                json.loads(data)
+            )
+        )
+
+        if when[:10] < day:
+            late += 1
+
+    db.execute(
+        "DELETE FROM history WHERE customer_id = ?",
+        (customer,)
+    )
+
+    db.execute(
+        "DELETE FROM counts WHERE customer_id = ?",
+        (customer,)
+    )
+
+    if not events:
+        return
+
+    versions, applied = replay(events)
+
+    db.execute("""
+        INSERT INTO counts (
+            customer_id, valid, late, applied
+        )
+        VALUES (?, ?, ?, ?)
+    """, (customer, len(events), late, applied))
+
+    for number, row in enumerate(versions, start=1):
+
+        values = [row[field] for field in FIELDS]
+
+        db.execute("""
+            INSERT INTO history (
+                customer_id,
+                version,
+                name,
+                email,
+                country,
+                plan,
+                tier,
+                valid_from,
+                valid_to
+            )
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+        """, (
+            customer,
+            number,
+            *values,
+            row["valid_from"],
+            row["valid_to"]
+        ))

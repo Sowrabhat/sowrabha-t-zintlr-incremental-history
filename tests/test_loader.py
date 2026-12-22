@@ -323,3 +323,57 @@ class LoaderTests(unittest.TestCase):
                 plans = [row["plan"] for row in csv.DictReader(f)]
 
             self.assertEqual(plans, ["pro"])
+
+    def test_missing_day_fails_and_preserves_outputs(self):
+        with TemporaryDirectory() as folder:
+            data = Path(folder) / "data"
+            state = Path(folder) / "warehouse"
+            data.mkdir()
+
+            day = "2026-03-07"
+            event = {
+                "event_id": "E1",
+                "customer_id": "C1",
+                "op": "insert",
+                "changed_at": "2026-03-07T09:00:00Z",
+                "data": {"name": "Mira", "plan": "pro"},
+            }
+
+            path = data / f"changes_{day}.jsonl"
+
+            path.write_text(
+                json.dumps(event) + "\n",
+                encoding="utf-8"
+            )
+
+            run(data, state)
+
+            before = {
+                name: (state / name).read_bytes()
+                for name in OUTPUTS
+            }
+
+            # Simulate a missing delivery using the temporary file.
+            path.unlink()
+
+            result = subprocess.run(
+                [
+                    sys.executable,
+                    str(ROOT / "loader.py"),
+                    "--data", str(data),
+                    "--state", str(state),
+                    "--day", day,
+                ],
+                capture_output=True,
+                text=True,
+            )
+
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn(day, result.stderr)
+
+            for name in OUTPUTS:
+                with self.subTest(file=name):
+                    self.assertEqual(
+                        (state / name).read_bytes(),
+                        before[name]
+                    )

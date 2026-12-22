@@ -8,7 +8,8 @@ from warehouse import (
     initialize,
     replace_day,
     rebuild_customer,
-    load
+    load,
+    summary,
 )
 
 class WarehouseTests(unittest.TestCase):
@@ -271,3 +272,99 @@ class WarehouseTests(unittest.TestCase):
                 rows,
                 [(1, "free"), (2, "pro")]
             )
+
+    def test_summary_across_days(self):
+
+        db = sqlite3.connect(":memory:")
+
+        self.addCleanup(db.close)
+
+        initialize(db)
+
+        day1 = "2026-03-01"
+        day2 = "2026-03-02"
+
+        def event(key, customer, op, when, **data):
+
+            return json.dumps({
+                "event_id": key,
+                "customer_id": customer,
+                "op": op,
+                "changed_at": when,
+                "data": data,
+            })
+
+        first = event(
+            "E1", "C1", "insert",
+            "2026-03-01T09:00:00Z",
+            plan="free"
+        )
+
+        rows1 = [
+            first,
+            event(
+                "E2", "C2", "insert",
+                "2026-03-01T10:00:00Z",
+                plan="free"
+            ),
+            "{bad",
+            "{}",
+            "   ",
+        ]
+
+        rows2 = [
+            first,
+            event(
+                "E3", "C1", "update",
+                "2026-03-01T11:00:00Z",
+                plan="pro"
+            ),
+            event(
+                "E4", "C1", "update",
+                "2026-03-02T09:00:00Z",
+                plan=" PRO "
+            ),
+            event(
+                "E5", "C2", "delete",
+                "2026-03-02T10:00:00Z"
+            ),
+        ]
+
+        with TemporaryDirectory() as folder:
+
+            p1 = Path(folder) / f"changes_{day1}.jsonl"
+            p2 = Path(folder) / f"changes_{day2}.jsonl"
+
+            p1.write_text(
+                "\n".join(rows1),
+                encoding="utf-8"
+            )
+
+            p2.write_text(
+                "\n".join(rows2),
+                encoding="utf-8"
+            )
+
+            load(db, [(day2, p2)])
+            load(db, [(day1, p1)])
+
+            result = summary(db)
+
+            load(db, [(day2, p2)])
+
+            self.assertEqual(summary(db), result)
+
+        self.assertEqual(result, {
+            "days_loaded": [day1, day2],
+            "lines_read": 8,
+            "malformed_lines": 1,
+            "invalid_events": 1,
+            "duplicate_events": 1,
+            "valid_events": 5,
+            "late_events": 1,
+            "events_applied": 4,
+            "events_no_change": 1,
+            "customers_live": 1,
+            "customers_deleted": 1,
+            "history_rows": 3,
+        })

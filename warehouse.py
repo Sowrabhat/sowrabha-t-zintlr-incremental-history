@@ -228,3 +228,51 @@ def load(db, paths):
         for customer in sorted(touched):
 
             rebuild_customer(db, customer)
+
+def summary(db):
+    """Return cumulative statistics for all loaded deliveries."""
+
+    days = [
+        row[0] for row in db.execute(
+            "SELECT day FROM days ORDER BY day"
+        )
+    ]
+
+    lines, malformed, invalid = db.execute("""
+        SELECT
+            COALESCE(SUM(lines), 0),
+            COALESCE(SUM(malformed), 0),
+            COALESCE(SUM(invalid), 0)
+        FROM days
+    """).fetchone()
+
+    valid, late, applied = db.execute("""
+        SELECT
+            COALESCE(SUM(valid), 0),
+            COALESCE(SUM(late), 0),
+            COALESCE(SUM(applied), 0)
+        FROM counts
+    """).fetchone()
+
+    versions, customers, live = db.execute("""
+        SELECT
+            COUNT(*),
+            COUNT(DISTINCT customer_id),
+            COUNT(CASE WHEN valid_to IS NULL THEN 1 END)
+        FROM history
+    """).fetchone()
+
+    return {
+        "days_loaded": days,
+        "lines_read": lines,
+        "malformed_lines": malformed,
+        "invalid_events": invalid,
+        "duplicate_events": lines - malformed - invalid - valid,
+        "valid_events": valid,
+        "late_events": late,
+        "events_applied": applied,
+        "events_no_change": valid - applied,
+        "customers_live": live,
+        "customers_deleted": customers - live,
+        "history_rows": versions,
+    }

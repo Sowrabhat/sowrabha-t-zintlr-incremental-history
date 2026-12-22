@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+warehouse/
+*.sqlite*
+current.csv
+history.csv
+summary.json
+.DS_Store

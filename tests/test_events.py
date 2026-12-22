@@ -20,3 +20,22 @@ class EventTests(unittest.TestCase):
                     parse_time(stamp),
                     "2026-03-04T10:22:31Z"
                 )
+    def test_bad_timestamps(self):
+
+        invalid_timestamps = [
+            None,
+            True,
+            1.0,
+            "123",
+            1001,
+            "2026-03-04",
+            "2026-02-30T00:00:00Z",
+            "2026-03-04T11:10:00",
+            "2026-03-04T12:00:00+01:60",
+        ]
+
+        for stamp in invalid_timestamps:
+            with self.subTest(stamp=stamp):
+                with self.assertRaises(ValueError):
+                    parse_time(stamp)
+                

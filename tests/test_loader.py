@@ -94,3 +94,65 @@ class LoaderTests(unittest.TestCase):
                         snapshot(),
                         before
                     )
+
+    def test_one_day_per_run_equals_all_at_once(self):
+
+        data = ROOT / "data"
+
+        days = sorted(
+            path.stem.removeprefix("changes_")
+            for path in data.glob("changes_*.jsonl")
+        )
+
+        self.assertGreater(len(days), 1)
+
+        with TemporaryDirectory() as folder:
+
+            full = Path(folder) / "full"
+            daily = Path(folder) / "daily"
+
+            def run_loader(state, *args):
+
+                subprocess.run(
+                    [
+                        sys.executable,
+                        str(ROOT / "loader.py"),
+                        "--data",
+                        str(data),
+                        "--state",
+                        str(state),
+                        *args,
+                    ],
+                    check=True,
+                    stdout=subprocess.DEVNULL,
+                )
+
+            run_loader(full)
+
+            loaded = []
+
+            for day in reversed(days):
+
+                run_loader(daily, "--day", day)
+
+                loaded.append(day)
+
+                stats = json.loads(
+                    (daily / "summary.json").read_text(
+                        encoding="utf-8"
+                    )
+                )
+
+                self.assertEqual(
+                    stats["days_loaded"],
+                    sorted(loaded)
+                )
+
+            for name in OUTPUTS:
+
+                with self.subTest(file=name):
+
+                    self.assertEqual(
+                        (daily / name).read_bytes(),
+                        (full / name).read_bytes(),
+                    )

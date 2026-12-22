@@ -150,4 +150,49 @@ class HistoryTests(unittest.TestCase):
         )
 
         self.assertIsNone(rows[0]["valid_to"])
+
+    def test_delete_reinsert_and_upsert(self):
+
+        rows, applied = self.build_history(
+            ("delete", {}),
+            ("insert", {"name": "Mira", "plan": "Pro"}),
+            ("delete", {"plan": "ignored"}),
+            ("delete", {}),
+            ("insert", {"name": "Mira", "plan": "Pro"}),
+            ("delete", {}),
+            ("update", {"plan": "Free"}),
+        )
+
+        self.assertEqual(len(rows), 3)
+        self.assertEqual(applied, 5)
+
+        first, second, current = rows
+
+        self.assertEqual(
+            first["valid_from"], parse_time(1000)
+        )
+
+        self.assertEqual(
+            first["valid_to"], parse_time(2000)
+        )
+
+        self.assertEqual(first["plan"], "pro")
+
+        self.assertEqual(
+            second["valid_from"], parse_time(4000)
+        )
+
+        self.assertEqual(
+            second["valid_to"], parse_time(5000)
+        )
+
+        self.assertEqual(second["name"], "Mira")
+
+        self.assertEqual(
+            current["valid_from"], parse_time(6000)
+        )
+
+        self.assertIsNone(current["valid_to"])
+        self.assertIsNone(current["name"])
+        self.assertEqual(current["plan"], "free")
                 

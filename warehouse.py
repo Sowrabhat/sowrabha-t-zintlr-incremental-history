@@ -1,3 +1,7 @@
+import json
+
+from events import parse_event
+
 def initialize(db):
     """Create warehouse tables without clearing existing data."""
 
@@ -44,3 +48,80 @@ def initialize(db):
         );
 
     """)
+
+def reject_constant(value):
+    raise ValueError(f"Invalid JSON number: {value}")
+
+
+def replace_day(db, day, path):
+    """Replace one delivery inside the caller's transaction."""
+
+    old = db.execute(
+        "SELECT DISTINCT customer_id FROM events WHERE day = ?",
+        (day,)
+    )
+
+    touched = {row[0] for row in old}
+
+    db.execute(
+        "DELETE FROM events WHERE day = ?",
+        (day,)
+    )
+
+    lines = malformed = invalid = 0
+
+    with path.open("rb") as source:
+
+        for raw in source:
+
+            try:
+                text = raw.decode("utf-8")
+
+                if not text.strip():
+                    continue
+
+                obj = json.loads(
+                    text,
+                    parse_constant=reject_constant
+                )
+
+            except (ValueError, RecursionError):
+                obj = None
+
+            lines += 1
+
+            if not isinstance(obj, dict):
+                malformed += 1
+                continue
+
+            try:
+                event = parse_event(obj)
+
+            except (ValueError, OverflowError):
+                invalid += 1
+                continue
+
+            touched.add(event.customer_id)
+
+            db.execute("""
+                INSERT INTO events
+                    (day, event_id, customer_id,
+                     op, changed_at, data)
+                VALUES (?, ?, ?, ?, ?, ?)
+                ON CONFLICT(day, event_id) DO NOTHING
+            """, (
+                day,
+                event.event_id,
+                event.customer_id,
+                event.op,
+                event.changed_at,
+                json.dumps(event.data)
+            ))
+
+    db.execute("""
+        INSERT OR REPLACE INTO days
+            (day, lines, malformed, invalid)
+        VALUES (?, ?, ?, ?)
+    """, (day, lines, malformed, invalid))
+
+    return touched

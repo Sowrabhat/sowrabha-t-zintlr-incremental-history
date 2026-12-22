@@ -259,3 +259,67 @@ class LoaderTests(unittest.TestCase):
                         (state / name).read_bytes(),
                         (clean / name).read_bytes(),
                     )
+
+    def test_same_timestamp_uses_event_id_order(self):
+        with TemporaryDirectory() as folder:
+            data = Path(folder) / "data"
+            state = Path(folder) / "state"
+            data.mkdir()
+
+            utc = "2026-03-01T09:00:00Z"
+
+            events = [
+                {
+                    "event_id": "E2",
+                    "customer_id": "C1",
+                    "op": "update",
+                    "changed_at": utc,
+                    "data": {"plan": "pro"},
+                },
+                {
+                    "event_id": "E10",
+                    "customer_id": "C1",
+                    "op": "insert",
+                    "changed_at": "2026-03-01T14:30:00+05:30",
+                    "data": {"plan": "free"},
+                },
+            ]
+
+            path = data / "changes_2026-03-01.jsonl"
+
+            path.write_text(
+                "".join(json.dumps(event) + "\n" for event in events),
+                encoding="utf-8",
+            )
+
+            stats = run(data, state)
+
+            self.assertEqual(stats["events_applied"], 2)
+
+            with (state / "history.csv").open(
+                encoding="utf-8", newline=""
+            ) as f:
+                rows = list(csv.DictReader(f))
+
+            self.assertEqual(len(rows), 2)
+
+            first, second = rows
+
+            self.assertEqual(first["version"], "1")
+            self.assertEqual(first["plan"], "free")
+            self.assertEqual(first["valid_from"], utc)
+            self.assertEqual(first["valid_to"], utc)
+            self.assertEqual(first["is_current"], "false")
+
+            self.assertEqual(second["version"], "2")
+            self.assertEqual(second["plan"], "pro")
+            self.assertEqual(second["valid_from"], utc)
+            self.assertEqual(second["valid_to"], "")
+            self.assertEqual(second["is_current"], "true")
+
+            with (state / "current.csv").open(
+                encoding="utf-8", newline=""
+            ) as f:
+                plans = [row["plan"] for row in csv.DictReader(f)]
+
+            self.assertEqual(plans, ["pro"])

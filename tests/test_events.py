@@ -129,4 +129,25 @@ class HistoryTests(unittest.TestCase):
         )
 
         self.assertIsNone(rows[2]["valid_to"])
+
+    def test_no_change_after_cleaning(self):
+
+        rows, applied = self.build_history(
+            ("insert", {"plan": "pro"}),
+            ("update", {"plan": " PRO "}),
+            ("update", {}),
+        )
+
+        self.assertEqual(len(rows), 1)
+
+        self.assertEqual(applied, 1)
+
+        self.assertEqual(rows[0]["plan"], "pro")
+
+        self.assertEqual(
+            rows[0]["valid_from"],
+            parse_time(0)
+        )
+
+        self.assertIsNone(rows[0]["valid_to"])
                 

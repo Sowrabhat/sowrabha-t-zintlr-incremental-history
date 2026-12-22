@@ -1,3 +1,4 @@
+import csv
 import json
 import subprocess
 import sys
@@ -5,6 +6,8 @@ import unittest
 
 from pathlib import Path
 from tempfile import TemporaryDirectory
+
+from loader import run
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -155,4 +158,104 @@ class LoaderTests(unittest.TestCase):
                     self.assertEqual(
                         (daily / name).read_bytes(),
                         (full / name).read_bytes(),
+                    )
+
+    def test_corrected_day_preserves_shared_event(self):
+
+        def event(key, customer):
+
+            return json.dumps({
+                "event_id": key,
+                "customer_id": customer,
+                "op": "insert",
+                "changed_at": "2026-03-01T09:00:00Z",
+                "data": {"plan": "free"},
+            }) + "\n"
+
+        with TemporaryDirectory() as folder:
+
+            root = Path(folder)
+
+            data = root / "data"
+            state = root / "state"
+            clean = root / "clean"
+
+            data.mkdir()
+
+            day1 = data / "changes_2026-03-01.jsonl"
+            day2 = data / "changes_2026-03-02.jsonl"
+
+            shared = event("E1", "C1")
+
+            day1.write_text(
+                shared + event("E2", "C2"),
+                encoding="utf-8"
+            )
+
+            day2.write_text(
+                shared,
+                encoding="utf-8"
+            )
+
+            before = run(data, state)
+
+            self.assertEqual(
+                before["duplicate_events"], 1
+            )
+
+            self.assertEqual(
+                before["late_events"], 0
+            )
+
+            day1.write_text(
+                event("E3", "C3"),
+                encoding="utf-8"
+            )
+
+            self.assertEqual(
+                run(data, state),
+                before
+            )
+
+            after = run(
+                data,
+                state,
+                day="2026-03-01"
+            )
+
+            self.assertEqual(
+                after["duplicate_events"], 0
+            )
+
+            self.assertEqual(
+                after["late_events"], 1
+            )
+
+            for name in ("current.csv", "history.csv"):
+
+                with (state / name).open(
+                    encoding="utf-8",
+                    newline=""
+                ) as file:
+
+                    ids = [
+                        row["customer_id"]
+                        for row in csv.DictReader(file)
+                    ]
+
+                self.assertEqual(
+                    ids,
+                    ["C1", "C3"],
+                    name
+                )
+
+            run(data, clean)
+
+            for name in OUTPUTS:
+
+                with self.subTest(file=name):
+
+                    self.assertEqual(
+                        (state / name).read_bytes(),
+                        (clean / name).read_bytes(),
                     )

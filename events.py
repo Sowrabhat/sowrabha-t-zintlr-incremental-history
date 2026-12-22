@@ -95,3 +95,43 @@ def parse_event(obj):
         when,
         patch
     )
+def replay(events):
+    """Build versions for one customer from ordered unique events."""
+
+    versions = []
+    live = None
+    applied = 0
+
+    for event in events:
+
+        if event.op == "delete":
+            if live is None:
+                continue
+
+            row = None
+
+        else:
+            if event.op == "update" and live is not None:
+                row = live.copy()
+            else:
+                row = dict.fromkeys(FIELDS)
+
+            row.update(event.data)
+
+            if row == live:
+                continue
+
+        if live is not None:
+            versions[-1]["valid_to"] = event.changed_at
+
+        if row is not None:
+            versions.append({
+                **row,
+                "valid_from": event.changed_at,
+                "valid_to": None,
+            })
+
+        live = row
+        applied += 1
+
+    return versions, applied

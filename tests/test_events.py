@@ -1,6 +1,6 @@
 import unittest
 
-from events import parse_event, parse_time
+from events import parse_event, parse_time, replay
 
 
 class EventTests(unittest.TestCase):
@@ -65,4 +65,68 @@ class EventTests(unittest.TestCase):
             "country": "IN",
             "plan": None,
         })
+
+class HistoryTests(unittest.TestCase):
+
+    def build_history(self, *changes):
+
+        events = []
+
+        for i, (op, data) in enumerate(changes):
+
+            events.append(parse_event({
+                "event_id": f"evt{i}",
+                "customer_id": "C1",
+                "op": op,
+                "changed_at": i * 1000,
+                "data": data,
+            }))
+
+        return replay(events)
+
+    def test_partial_update_and_null(self):
+
+        rows, applied = self.build_history(
+            ("insert", {
+                "name": "Mira",
+                "country": "in",
+                "plan": "Free"
+            }),
+            ("update", {
+                "country": None,
+                "plan": "Pro"
+            }),
+            ("insert", {
+                "name": "Mira"
+            }),
+        )
+
+        self.assertEqual((len(rows), applied), (3, 3))
+
+        self.assertEqual(rows[0]["country"], "IN")
+
+        self.assertEqual(rows[1]["name"], "Mira")
+
+        self.assertIsNone(rows[1]["country"])
+
+        self.assertEqual(rows[1]["plan"], "pro")
+
+        self.assertIsNone(rows[2]["plan"])
+
+        self.assertEqual(
+            rows[0]["valid_to"],
+            parse_time(1000)
+        )
+
+        self.assertEqual(
+            rows[1]["valid_from"],
+            parse_time(1000)
+        )
+
+        self.assertEqual(
+            rows[1]["valid_to"],
+            rows[2]["valid_from"]
+        )
+
+        self.assertIsNone(rows[2]["valid_to"])
                 

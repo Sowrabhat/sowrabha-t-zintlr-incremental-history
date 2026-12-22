@@ -208,3 +208,23 @@ def rebuild_customer(db, customer):
             row["valid_from"],
             row["valid_to"]
         ))
+
+def load(db, paths):
+    """Replace deliveries and rebuild affected customers
+    in one transaction."""
+
+    with db:
+
+        db.execute("BEGIN IMMEDIATE")
+
+        touched = set()
+
+        for day, path in paths:
+
+            touched.update(
+                replace_day(db, day, path)
+            )
+
+        for customer in sorted(touched):
+
+            rebuild_customer(db, customer)

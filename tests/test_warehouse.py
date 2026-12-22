@@ -4,7 +4,12 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from warehouse import initialize, replace_day, rebuild_customer
+from warehouse import (
+    initialize,
+    replace_day,
+    rebuild_customer,
+    load
+)
 
 class WarehouseTests(unittest.TestCase):
 
@@ -179,3 +184,90 @@ class WarehouseTests(unittest.TestCase):
         """).fetchone()
 
         self.assertEqual(counts, (3, 1, 3))
+
+    def test_failed_reload_rolls_back(self):
+
+        db = sqlite3.connect(":memory:")
+
+        self.addCleanup(db.close)
+
+        initialize(db)
+
+        day = "2026-03-01"
+
+        first = json.dumps({
+            "event_id": "E1",
+            "customer_id": "C1",
+            "op": "insert",
+            "changed_at": "2026-03-01T09:00:00Z",
+            "data": {"plan": "free"},
+        })
+
+        second = json.dumps({
+            "event_id": "E2",
+            "customer_id": "C1",
+            "op": "update",
+            "changed_at": "2026-03-01T10:00:00Z",
+            "data": {"plan": "pro"},
+        })
+
+        with TemporaryDirectory() as folder:
+
+            path = Path(folder) / f"changes_{day}.jsonl"
+
+            path.write_text(
+                first + "\n",
+                encoding="utf-8"
+            )
+
+            load(db, [(day, path)])
+
+            self.assertFalse(db.in_transaction)
+
+            before = list(db.iterdump())
+
+            path.write_text(
+                first + "\n" + second + "\n",
+                encoding="utf-8"
+            )
+
+            db.execute("""
+                CREATE TEMP TRIGGER fail_second_version
+                BEFORE INSERT ON history
+                WHEN NEW.version = 2
+                BEGIN
+                    SELECT RAISE(
+                        ABORT, 'simulated failure'
+                    );
+                END
+            """)
+
+            with self.assertRaisesRegex(
+                sqlite3.IntegrityError,
+                "simulated failure"
+            ):
+                load(db, [(day, path)])
+
+            self.assertFalse(db.in_transaction)
+
+            self.assertEqual(
+                list(db.iterdump()),
+                before
+            )
+
+            db.execute(
+                "DROP TRIGGER fail_second_version"
+            )
+
+            load(db, [(day, path)])
+
+            rows = db.execute("""
+                SELECT version, plan
+                FROM history
+                ORDER BY version
+            """).fetchall()
+
+            self.assertEqual(
+                rows,
+                [(1, "free"), (2, "pro")]
+            )
